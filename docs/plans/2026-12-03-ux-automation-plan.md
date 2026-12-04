@@ -1,5 +1,16 @@
 # UX overhaul and QA automation: multi-stage plan
 
+## Status (2026-12-04)
+
+Shipped upstream as minimal PRs, each with a linked issue, all merged to the fork's `develop`:
+
+- clipboard shift-click open: PR #32 / issue #31
+- stage 1a add-space cap affordance: PR #34 / issue #33
+- stage 1b hotkey opt-in for fresh installs: PR #36 / issue #35 (with the follow-up hardening: install class captured once, absent keys seeded every launch so future modules inherit it)
+
+Fork release process: `scripts/fork-release.sh [--install]` — tags `<version>-<yyyymmdd>-<iteration>`, builds the release-optimized dev bundle ad hoc (no Developer ID on this machine: hardware service and network filter are not embedded), pushes the tag, creates the GitHub release on espetro/hop with the zip artifact, and refreshes ~/Applications/Hop.app (first install keeps the previous app as Hop-upstream-backup.app). First release: `2.6.0-20261204-1`.
+
+
 Basis: research rounds of 2026-12-03 (onboarding friction, organizer, shortcut defaults, agent control plane, file shelf, vortex/daily-notch imports). Stage: planning, no implementation approved beyond what each stage gates say. Owner decisions in docs/spec.md that conflict with a stage are listed in it explicitly; the stage starts only after Anton signs off on the reversal.
 
 ## Stage 0: QA automation infrastructure
