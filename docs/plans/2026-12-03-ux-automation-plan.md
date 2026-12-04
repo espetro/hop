@@ -7,6 +7,14 @@ Shipped upstream as minimal PRs, each with a linked issue, all merged to the for
 - clipboard shift-click open: PR #32 / issue #31
 - stage 1a add-space cap affordance: PR #34 / issue #33
 - stage 1b hotkey opt-in for fresh installs: PR #36 / issue #35 (with the follow-up hardening: install class captured once, absent keys seeded every launch so future modules inherit it)
+- stage 5 hopctl CLI with validate/verify: PR #38 / issue #37
+- stage 6 prompter agent verbs: PR #40 / issue #39
+- stage 7a file shelf (files and folders park beside apps): PR #42 / issue #41
+- stage 2 (partial) position memory in PanelTabsModel: PR #44 / issue #43 — the shared catalog UI component half remains
+
+Fork releases: `2.6.0-20261204-1` (stages 1a/1b + clipboard), `2.6.0-20261204-2` (stages 5/6/7a), both installed to ~/Applications/Hop.app. NOTE: fork-release.sh only installs when `--install` is the FIRST argument; release 2 was installed manually from the zip.
+
+Remaining: stage 2 catalog UI component, stage 3 organizer, stage 4 onboarding, stage 0 QA harness, stage 8 secrets broker, stage 9 timer/streak. PanelView.swift organizer structure: modulesTable at ~4548 renders one column per tab plus addColumnStub; chips drag via chipDragGesture -> applyChipDrop -> placeModule -> applyDrop/move; deactivation is hidden-in-place (setModuleHidden), the inactive bucket is legacy-only (liftInactiveIntoHidden).
 
 Fork release process: `scripts/fork-release.sh [--install]` — tags `<version>-<yyyymmdd>-<iteration>`, builds the release-optimized dev bundle ad hoc (no Developer ID on this machine: hardware service and network filter are not embedded), pushes the tag, creates the GitHub release on espetro/hop with the zip artifact, and refreshes ~/Applications/Hop.app (first install keeps the previous app as Hop-upstream-backup.app). First release: `2.6.0-20261204-1`.
 
