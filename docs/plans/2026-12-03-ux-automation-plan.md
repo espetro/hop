@@ -11,6 +11,7 @@ Shipped upstream as minimal PRs, each with a linked issue, all merged to the for
 - stage 6 prompter agent verbs: PR #40 / issue #39
 - stage 7a file shelf (files and folders park beside apps): PR #42 / issue #41
 - stage 2 (partial) position memory in PanelTabsModel: PR #44 / issue #43 — the shared catalog UI component half remains
+- stage 8 (partial) secrets substitution/scrubbing core: PR #46 / issue #45 — listener, approval flow and keychain wiring remain
 
 Fork releases: `2.6.0-20261204-1` (stages 1a/1b + clipboard), `2.6.0-20261204-2` (stages 5/6/7a), both installed to ~/Applications/Hop.app. NOTE: fork-release.sh only installs when `--install` is the FIRST argument; release 2 was installed manually from the zip.
 
