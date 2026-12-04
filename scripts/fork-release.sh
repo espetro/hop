@@ -24,7 +24,7 @@ git rev-parse --verify --quiet "refs/tags/$TAG" >/dev/null && { echo "tag $TAG e
 # Release-optimized dev build (~40s at -Osize per the spec's measurement),
 # ad hoc signed, this machine only. Never --install here: the upstream install
 # path guards /Applications and demands notarisation the fork cannot do.
-HOP_RELEASE_BUILD=1 HOP_BUILD_OUTPUT=dist ./scripts/build-app.sh
+HOP_RELEASE_BUILD=1 HOP_BUILD_OUTPUT=dist ./scripts/build-app.sh --dev
 
 APP="dist/Hop Dev.app"
 [[ -d "$APP" ]] || { echo "❌ $APP not produced"; exit 1; }
