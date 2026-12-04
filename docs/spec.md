@@ -989,6 +989,22 @@ reminder banners. The collectors are not SwiftUI views, so they listen for
 switched: the panel, the stored-module helpers, the end of onboarding, and once
 at launch after the migrations have run.
 
+## Timer drum and streak math
+
+**The drum is linear, clamped, and snapping** (`TimerDrum`): one minute per
+24pt of drag, a hard end at 180 minutes, whole-minute snapping on release
+because a free-spinning control can never be aimed. Coasting decays with a
+quarter-second halflife and stops at the ends or below a creep threshold —
+a drum that creeps forever feels broken, and one that overshoots its end
+lies about its range. Quick starts are the values a timer is actually set
+for: 5, 10, 15, 25, 45, 60.
+
+**Streak math is calendar-pure** (`StreakMath`): a day is not missed until
+it is over, so today's absence does not break a live streak. Day keys are
+rebuilt from raw year/month/day fields because `isLeapMonth` nil-vs-false
+makes `==` true while `hashValue` differs — a Set mixing the two forms
+silently never matches.
+
 ## Secrets
 
 **A secret never appears in command text** (`SecretScrubbing`): `{{name}}`
