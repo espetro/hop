@@ -23,6 +23,11 @@ Fork release process: `scripts/fork-release.sh [--install]` — tags `<version>-
 
 Basis: research rounds of 2026-12-03 (onboarding friction, organizer, shortcut defaults, agent control plane, file shelf, vortex/daily-notch imports). Stage: planning, no implementation approved beyond what each stage gates say. Owner decisions in docs/spec.md that conflict with a stage are listed in it explicitly; the stage starts only after Anton signs off on the reversal.
 
+## Status (2026-12-05, final)
+
+All stages shipped. Upstream PRs: #32 clipboard shift-open, #34 add-space affordance, #36 hotkey opt-in, #38 hopctl, #40 prompter verbs, #42 file shelf, #44 placement memory, #46 secrets scrubbing core, #48 drum/streak logic, #50 catalog component, #52 organizer, #54 onboarding compression, #56 convert verb, #58 secrets broker, #60 drum/heatmap UI, #62 QA harness — each with a linked issue.
+The XCUITest spike resolved as outcome two: semantic driving is the regression net, real-event chain is a scoped manual checklist once per release.
+
 ## Stage 0: QA automation infrastructure
 
 Everything after this stage is verified through it, so it comes first and is small on purpose.
