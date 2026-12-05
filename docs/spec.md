@@ -8887,3 +8887,15 @@ Reusing the reminder path was rejected — the timer is not a list operation.
 The streak heatmap renders twelve weeks of tracker activity as a weekday grid, colored by intensity quartiles of minutes logged, with current and longest streak beside it.
 Sessions crossing midnight contribute to each day they touched, open intervals count to now.
 It lives in the tracker's settings section rather than the row list: it is an ambient stats surface, the list's lean silhouette is a feature of its own, and it appears only when history exists.
+
+## QA harness
+
+The regression net is semantic: a `qa` verb namespace on the protocol-2 bridge, gated to debug builds and the dev bundle — a release binary answers every qa verb with `qa_unavailable`, because semantic driving is exactly the power an impostor client would want.
+
+- `qa.open` opens the panel; `qa.capture <path>` renders the visible window to PNG in-process — no Screen Recording permission, no screencapture.
+- `qa.press <control>` drives semantic control ids: `timer.preset.<minutes>` and `module.<key>.on/off`, where a press on a missing or disabled control fails exactly the way a user would fail.
+- `qa.drag <module> <tab> <index>` arranges module chips through the same `PanelTabsModel` mutations the gesture recognizer commits, written to the same storage.
+- `qa.state` is the verification half: tab layout, module placement, hidden set, onboarding step — encoded into the result itself, with everything else one `hopctl state` away in the published snapshot.
+
+`scripts/qa-harness.zsh` is the runner: one artifact folder per run, driving scenarios through hopctl against the dev bundle's isolated storage.
+The XCUITest spike resolves as outcome two: semantic driving is the net, and the real-event chain (true hovers, true drags, true modifier holds) is a scoped manual checklist once per release.
