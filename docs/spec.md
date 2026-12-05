@@ -961,6 +961,18 @@ theme the space has not got: an uninstaller and an eyedropper are not what a
 wrench does. Only the DEFAULT moved. A panel already saved keeps the icon it
 has, and the icon picker is where anyone who wants another one gets it.
 
+**The organizer is the Android pattern** (2026-12-05): visible-only columns
+on top — a hidden module keeps its place in the model but holds no slot on
+screen — and the categorized catalog tray below, showing exactly the modules
+that are off, grouped as the settings sidebar groups. Tap the tray switch to
+bring one back: through position memory when the module has one, the end of
+the first space when not. The power button on a placed chip is the remove
+half; drag remains for arrangement. Drops resolve in visible coordinates and
+`applyDropAtVisibleIndex` maps them back into the full list — a hidden
+module never leaps ahead of one the user can see. Shelves are their own row
+type in the tray, since a hidden shelf is no catalog module and otherwise
+has no surface at all.
+
 **The catalog is one component** (`ModuleCatalogRows`): grouped rows drawn
 the same in the organizer and the onboarding — a compact preview hook the
 host draws into, the enable state, the permission cost as glyph chips
