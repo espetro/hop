@@ -117,17 +117,30 @@ enum QAHarness {
     /// rendering needs no Screen Recording permission and no screencapture —
     /// the window draws itself into a bitmap, the bitmap writes itself out.
     static func capture(to path: String) -> AgentResultV2 {
-        guard let window = NSApp.windows.first(where: { $0.isVisible && $0.contentView != nil }),
+        // Diagnostics ride in the rejection: when capture fails the artifact
+        // of the failure is the failure itself, and "which windows even
+        // existed" is the whole question.
+        func rejected(_ code: String, _ detail: String) -> AgentResultV2 {
+            var result = AgentResultV2(status: "rejected", code: code, entityIDs: [])
+            result.entityIDs = [detail]
+            return result
+        }
+        let visible = NSApp.windows.filter { $0.isVisible && $0.contentView != nil }
+        guard let window = visible.max(by: { $0.frame.width * $0.frame.height < $1.frame.width * $1.frame.height }),
               let content = window.contentView
-        else { return .rejected("no_visible_window") }
+        else {
+            let inventory = NSApp.windows.map { "win(\($0.isVisible ? "visible" : "hidden"),\($0.frame.width)x\($0.frame.height))" }.joined(separator: ",")
+            return rejected("no_visible_window", inventory)
+        }
+        let wh = "\(content.bounds.width)x\(content.bounds.height) layer:\(content.layer != nil)"
         let scale = window.backingScaleFactor
         let pixelsWide = Int((content.bounds.width * scale).rounded(.up))
         let pixelsHigh = Int((content.bounds.height * scale).rounded(.up))
-        guard pixelsWide > 0, pixelsHigh > 0,
-              let rep = NSBitmapImageRep(bitmapDataPlanes: nil, pixelsWide: pixelsWide, pixelsHigh: pixelsHigh,
+        guard pixelsWide > 0, pixelsHigh > 0 else { return rejected("capture_empty_window", wh) }
+        guard let rep = NSBitmapImageRep(bitmapDataPlanes: nil, pixelsWide: pixelsWide, pixelsHigh: pixelsHigh,
                                          bitsPerSample: 8, samplesPerPixel: 4, hasAlpha: true, isPlanar: false,
                                          colorSpaceName: .deviceRGB, bytesPerRow: 0, bitsPerPixel: 0)
-        else { return .rejected("capture_failed") }
+        else { return rejected("capture_bitmap_failed", wh) }
         rep.size = content.bounds.size
         if content.layer == nil {
             // Cell-backed views draw straight into the bitmap.
@@ -136,14 +149,14 @@ enum QAHarness {
             // Layer-backed — every SwiftUI window is: cacheDisplay renders
             // nothing, so the layer tree goes into the bitmap's context by
             // hand, scaled to the backing store.
-            guard let graphics = NSGraphicsContext(bitmapImageRep: rep) else { return .rejected("capture_failed") }
+            guard let graphics = NSGraphicsContext(bitmapImageRep: rep) else { return rejected("capture_context_failed", wh) }
             NSGraphicsContext.saveGraphicsState()
             NSGraphicsContext.current = graphics
             graphics.cgContext.scaleBy(x: scale, y: scale)
             content.layer?.render(in: graphics.cgContext)
             NSGraphicsContext.restoreGraphicsState()
         }
-        guard let png = rep.representation(using: .png, properties: [:]) else { return .rejected("capture_failed") }
+        guard let png = rep.representation(using: .png, properties: [:]) else { return rejected("capture_encode_failed", wh) }
         let url = URL(fileURLWithPath: (path as NSString).expandingTildeInPath)
         do {
             try FileManager.default.createDirectory(at: url.deletingLastPathComponent(), withIntermediateDirectories: true)
