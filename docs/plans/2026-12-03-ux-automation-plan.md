@@ -27,6 +27,8 @@ Basis: research rounds of 2026-12-03 (onboarding friction, organizer, shortcut d
 
 All stages shipped. Upstream PRs: #32 clipboard shift-open, #34 add-space affordance, #36 hotkey opt-in, #38 hopctl, #40 prompter verbs, #42 file shelf, #44 placement memory, #46 secrets scrubbing core, #48 drum/streak logic, #50 catalog component, #52 organizer, #54 onboarding compression, #56 convert verb, #58 secrets broker, #60 drum/heatmap UI, #62 QA harness — each with a linked issue.
 The XCUITest spike resolved as outcome two: semantic driving is the regression net, real-event chain is a scoped manual checklist once per release.
+Final release 2.6.0-20261205-6 installed and verified end to end on the dev machine: convert wrote a real jpeg, qa.press set the timer, qa.capture produced a correctly-oriented panel PNG, the secrets approval surfaced approval_required, and the app survived the crash-guard window.
+Two live-caught defects shipped fixed in that release: hidden-module sets crash JSONSerialization (uncatchable ObjC exception), and a default-mode timer never fires inside a modal runloop — the approval timeout now sits in common modes.
 
 ## Stage 0: QA automation infrastructure
 
