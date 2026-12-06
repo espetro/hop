@@ -167,6 +167,6 @@ enum QAHarness {
             try FileManager.default.createDirectory(at: url.deletingLastPathComponent(), withIntermediateDirectories: true)
             try png.write(to: url)
             return .applied()
-        } catch { return .rejected("capture_write_failed") }
+        } catch { return .rejected("capture_write_failed: \(error.localizedDescription)") }
     }
 }
