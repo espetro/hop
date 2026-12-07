@@ -37,51 +37,48 @@ func mcpTools() -> [MCPTool] {
     func intProp(_ description: String) -> [String: Any] { ["type": "integer", "description": description] }
 
     return [
-        MCPTool(name: "hop_timer_start", description: "Start a countdown timer in Hop",
-                schema: object(["seconds": intProp("Duration in seconds, 1-86400")], ["seconds"]),
-                map: { args in num(args, "seconds").map { ["timer", "start", String($0)] } }),
-        MCPTool(name: "hop_timer_pause", description: "Pause the running timer", schema: object([:]),
-                map: { _ in ["timer", "pause"] }),
-        MCPTool(name: "hop_timer_reset", description: "Reset the timer", schema: object([:]),
-                map: { _ in ["timer", "reset"] }),
-        MCPTool(name: "hop_todo_add", description: "Add a task to Hop's todo list",
-                schema: object(["text": stringProp("Task text"), "note": stringProp("Optional note")], ["text"]),
-                map: { args in str(args, "text").map { ["todo", "add", $0] } }),
-        MCPTool(name: "hop_todo_complete", description: "Mark a todo done by UUID",
-                schema: object(["id": stringProp("Todo UUID")], ["id"]),
-                map: { args in str(args, "id").map { ["todo", "complete", $0] } }),
-        MCPTool(name: "hop_tracker_start", description: "Start tracking time on a task",
-                schema: object(["task": stringProp("Task name")], ["task"]),
-                map: { args in str(args, "task").map { ["tracker", "start", $0] } }),
-        MCPTool(name: "hop_tracker_stop", description: "Stop the running tracking session", schema: object([:]),
-                map: { _ in ["tracker", "stop"] }),
-        MCPTool(name: "hop_convert_image", description: "Convert image files through Hop's converter",
-                schema: object(["paths": ["type": "array", "items": ["type": "string"], "description": "Image paths"],
-                                "format": stringProp("png|jpeg|tiff (default png)")], ["paths"]),
-                map: { args in
-                    guard let paths = args["paths"] as? [String], !paths.isEmpty else { return nil }
-                    var out = ["convert", "image"] + paths
-                    if let format = str(args, "format") { out += ["--format", format] }
-                    return out
-                }),
-        MCPTool(name: "hop_secret_set", description: "Store a secret in the login keychain through Hop",
-                schema: object(["name": stringProp("Key name"), "value": stringProp("Secret value"),
-                                "lifetimeHours": ["type": "number", "description": "Optional expiry in hours"]],
-                               ["name", "value"]),
-                map: { args in
-                    guard let name = str(args, "name"), let value = str(args, "value") else { return nil }
-                    var out = ["secret", "set", name, "--value", value]
-                    if let hours = args["lifetimeHours"] as? Double { out += ["--lifetime", String(hours)] }
-                    return out
-                }),
-        MCPTool(name: "hop_secret_list", description: "List stored secret names — never values",
-                schema: object([:]), map: { _ in ["secret", "list"] }),
-        MCPTool(name: "hop_secret_delete", description: "Delete a secret by name",
-                schema: object(["name": stringProp("Key name")], ["name"]),
-                map: { args in str(args, "name").map { ["secret", "delete", $0] } }),
-        MCPTool(name: "hop_secret_get", description: "Fetch a secret value. First use per session prompts the user in Hop; denial and timeout are sticky for the session.",
-                schema: object(["name": stringProp("Key name")], ["name"]),
-                map: { args in str(args, "name").map { ["secret", "get", $0, "--session", mcpSessionID] } }),
+        MCPTool(name: "hop_timer", description: "Timer and stopwatch control",
+                schema: object([
+                    "action": ["type": "string", "enum": ["start", "pause", "reset", "stopwatch_start", "stopwatch_stop"]],
+                    "seconds": intProp("Duration in seconds (for start action)"),
+                ], ["action"]),
+                map: { args in MCPDomainToolMap.timer(args) }),
+        MCPTool(name: "hop_todo", description: "Task management",
+                schema: object([
+                    "action": ["type": "string", "enum": ["add", "complete", "delete"]],
+                    "text": stringProp("Task text (for add)"),
+                    "id": stringProp("Task UUID (for complete/delete)"),
+                ], ["action"]),
+                map: { args in MCPDomainToolMap.todo(args) }),
+        MCPTool(name: "hop_tracker", description: "Time tracking",
+                schema: object([
+                    "action": ["type": "string", "enum": ["start", "stop"]],
+                    "task": stringProp("Task name (for start)"),
+                ], ["action"]),
+                map: { args in MCPDomainToolMap.tracker(args) }),
+        MCPTool(name: "hop_convert", description: "File conversion",
+                schema: object([
+                    "action": ["type": "string", "enum": ["image"]],
+                    "paths": ["type": "array", "items": ["type": "string"]],
+                    "format": stringProp("Output format: png|jpeg|tiff"),
+                ], ["action", "paths"]),
+                map: { args in MCPDomainToolMap.convert(args) }),
+        MCPTool(name: "hop_secret", description: "Keychain secret management",
+                schema: object([
+                    "action": ["type": "string", "enum": ["set", "get", "list", "delete"]],
+                    "name": stringProp("Key name"),
+                    "value": stringProp("Secret value (for set)"),
+                    "lifetimeHours": ["type": "number", "description": "Optional expiry in hours"],
+                ], ["action"]),
+                map: { args in MCPDomainToolMap.secret(args, sessionID: mcpSessionID) }),
+        MCPTool(name: "hop_tool", description: "Tool/plugin management",
+                schema: object([
+                    "action": ["type": "string", "enum": ["list", "enable", "disable", "install", "remove", "validate"]],
+                    "toolID": stringProp("Tool identifier"),
+                    "path": stringProp("Path to tool package or directory"),
+                    "sha256": stringProp("Expected SHA-256 for install verification"),
+                ], ["action"]),
+                map: { args in MCPDomainToolMap.tool(args) }),
     ]
 }
 
@@ -90,6 +87,13 @@ func mcpTools() -> [MCPTool] {
 /// first answer is approval_required while the user reads the prompt, and
 /// the grant — or the denial — is visible within the timeout either way.
 func mcpPerform(_ positional: [String], directory: URL) -> [String: Any] {
+    // The hop_tool domain tool maps to "tool <verb>" positional args.
+    // Handle them via the shared tool command path so MCP and CLI agree.
+    if positional.first == "tool" {
+        let (outcome, _) = performToolCommand(arguments: Array(positional.dropFirst()), directory: directory, timeout: 15)
+        return outcome
+    }
+
     guard let command = try? HopctlCommand.command(arguments: positional) ?? nil else {
         return ["error": ["code": "invalid_invocation", "detail": "tool arguments did not map to a valid hopctl verb"]]
     }
