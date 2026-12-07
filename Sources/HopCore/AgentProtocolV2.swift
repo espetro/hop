@@ -28,7 +28,16 @@ public struct AgentRequestV2 {
         case qaCapture(path: String)
     }
     public let id: UUID
+    public let verbName: String
+    public let fields: [String: Any]?
     public let command: Command
+
+    public init(id: UUID, verbName: String, fields: [String: Any]? = nil, command: Command) {
+        self.id = id
+        self.verbName = verbName
+        self.fields = fields
+        self.command = command
+    }
 
     public static func identifier(_ data: Data) throws -> UUID {
         guard data.count <= 65_536,
@@ -157,7 +166,7 @@ public struct AgentRequestV2 {
         default:
             parsed = .audio(try AgentAudioCommand.parse(command))
         }
-        return AgentRequestV2(id: id, command: parsed)
+        return AgentRequestV2(id: id, verbName: verb, fields: command, command: parsed)
     }
 
     private static func fields(_ value: [String: Any], required: Set<String>, optional: Set<String> = []) throws {
