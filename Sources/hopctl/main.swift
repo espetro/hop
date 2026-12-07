@@ -121,6 +121,12 @@ if positional.first == "mcp" {
     _ = runMCPServer(directory: directory)
 }
 
+if positional.first == "tool" {
+    // The tool/plugin family has its own parser — it speaks a subset of the
+    // agent bridge plus three verbs that are purely local file operations.
+    _ = runToolCommand(arguments: Array(positional.dropFirst()), cli: cli)
+}
+
 if positional.first == "capabilities" {
     guard let data = try? Data(contentsOf: directory.appendingPathComponent("agent-capabilities.json")),
           let object = try? JSONSerialization.jsonObject(with: data) as? [String: Any]
