@@ -1,0 +1,39 @@
+# Hop fork release tooling — mise tasks (like npm scripts but cross-platform)
+# Run: mise run <task>  (or just: mise <task> if ~/.config/mise/config.toml has shell alias)
+
+[tools]
+# scripts/check-release (own-ci) requires Node 22 on POSIX.
+node = "22"
+
+[env]
+# Override in .env.local or export HOP_* before running
+# HOP_RELEASE_BUILD=1  — force release config for dev build
+# HOP_NOTARIZE=1       — notarize dev build (needs .env with notary creds)
+# HOP_ALLOW_PROD=1     — allow --prod install (Anton only)
+
+[tasks]
+# Build tasks
+"build:dev" = { description = "Build Hop Dev.app (debug, arm64-only, ad-hoc signed)", run = "scripts/build-app.sh --dev" }
+"build:dev:release" = { description = "Build Hop Dev.app (release config, arm64-only)", run = "HOP_RELEASE_BUILD=1 scripts/build-app.sh --dev" }
+"build:dev:notarized" = { description = "Build & notarize Hop Dev.app (needs .env creds)", run = "HOP_NOTARIZE=1 scripts/build-app.sh --dev" }
+"build:prod" = { description = "Build production Hop.app (universal, release, Developer ID)", run = "HOP_ALLOW_PROD=1 scripts/build-app.sh --prod" }
+
+# Install tasks
+"install:dev" = { description = "Install Hop Dev.app to ~/Applications", run = "scripts/build-app.sh --install --dev" }
+"install:dev:notarized" = { description = "Install notarized Hop Dev.app", run = "HOP_NOTARIZE=1 scripts/build-app.sh --install --dev" }
+
+# Release tasks
+"release:fork" = { description = "Tag, build, zip, push tag, create GH release on espetro/hop", run = "scripts/fork-release.sh" }
+"release:fork:install" = { description = "Same as release:fork but also install to ~/Applications", run = "scripts/fork-release.sh --install" }
+
+# Check tasks
+"check" = { description = "Run all checks (lint, typecheck, test)", run = "scripts/checks.sh --auto" }
+"check:swift" = { description = "Swift build + test only", run = "swift build && swift test" }
+"check:format" = { description = "Format check", run = "swift format lint --recursive --strict Sources Tests" }
+"check:format:fix" = { description = "Apply formatting", run = "swift format format --recursive --in-place Sources Tests" }
+
+# Clean
+"clean" = { description = "Clean build artifacts", run = "rm -rf .build dist && swift package clean" }
+
+# Dev helpers
+"run:dev" = { description = "Build and launch Hop Dev", run = "scripts/build-app.sh --install --dev --open-sound" }
