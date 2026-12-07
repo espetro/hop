@@ -1,0 +1,7435 @@
+version = 1
+
+[entries.aboutAwake]
+value = "开启时阻止 Mac 休眠。选择时长或 ∞。在设置中可允许合盖运行––屏幕熄灭，Mac 继续工作。"
+source_hash = "13fd0286ec4e93e618209c8e900b6b51387c24a6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.aboutClipboard]
+value = "保存最近复制的文本。点击一行可再次复制。保存数量在设置中调整。"
+source_hash = "f8783a2d1b1e03b3d2a4c62c05a0c4576eb5631f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.aboutFooter]
+value = "作者 Anton Shakirov"
+source_hash = "a03de05e78693a8ddf6cc904598b8e7b09c4c01c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.aboutHowBody]
+value = """
+hop 住在菜单栏里。点击图标打开面板，⌃ ⌥ M 用键盘打开同一个面板。
+
+面板由模块组成：计时器、剪贴板、窗口分区等等。每个模块放在一个空间上（顶部的标签页），显示哪些、放在哪里由你决定：设置 → 模块与标签页，或在面板里右键点击模块。
+
+每个模块在本窗口里都有自己的页面，写着它的选项和用途，并在快捷键页面上有自己的按键。
+
+没有账户，没有服务器，没有任何东西离开这台 Mac。"""
+source_hash = "9f62eb527b8f8e7e699803102eccc6200a856593"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.aboutHowTitle]
+value = "hop 如何运作"
+source_hash = "9247027839a94269996424894beae36685f2f110"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.aboutProductPage]
+value = "产品页面"
+source_hash = "9ae00634a948160a77aa791050f8e1e01e3bc29b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.aboutSocial]
+value = "关注 hop"
+source_hash = "0001e11fa5ca94beef85a8d13ac9f482b2d5236d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.aboutSupport]
+value = "反馈与支持"
+source_hash = "14e7f85608e57064df44c52751b553ccb0644ee5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.aboutSystem]
+value = "系统数据直接来自 macOS。每 2 秒更新，仅在此页打开时。颜色阈值在设置中调整。"
+source_hash = "e2cae286a3601fefc4ddbe3aeaf9c258f53dce6f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.aboutTabGeneral]
+value = "概览"
+source_hash = "dfe2db74975e0aa9f6fdd4d61dedcb7328502456"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.aboutTabMore]
+value = "其他"
+source_hash = "e7c95b4c28243c79cd41d964c2c889a4d29d25da"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.aboutTabNews]
+value = "新功能"
+source_hash = "05f39e0a8f624bf070dbf8b22e3405b125d5e0dd"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.aboutTabTimer]
+value = "计时器"
+source_hash = "35c66bc16aacc03688179726efac86812a2de618"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.aboutTimer]
+value = "一个简单的计时器。拖动数字设置时间（时、分、秒分别调整），或选择预设。结束提醒可以设置。"
+source_hash = "1205432ff2a71b82b7ef6bc9baf9acd7f4adb128"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.aboutTitle]
+value = "关于"
+source_hash = "5780daf6db0b013dbf82807c9f85abba683b0820"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.agentHarnessAdd]
+value = "添加"
+source_hash = "58d1bbce297de3c304a9fefc3b483181872a5c6b"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.agentHarnessAdded]
+value = "已添加 — 重启代理以加载它"
+source_hash = "d29cd335d5336be1f40d7541de9303033ea8c632"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.agentHarnessCopyConfig]
+value = "复制配置以手动粘贴"
+source_hash = "d4a11980b56db219df64f03bd7ec4888e21d5e9f"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.agentHarnessManual]
+value = "其配置文件不是纯 JSON — 复制该块并粘贴进去"
+source_hash = "a77b74ca28b7e4527d6e03ffc146f0699bd4f53d"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.agoFormat]
+value = "%@前"
+source_hash = "c96ff138796059b77cddbdcea2e6ffb6876d7187"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.alarmStopLabel]
+value = "警报重复秒数（0 = 一次）"
+source_hash = "a94953e337fc616d52381e22b56a64fa5d3dbb0e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.annotateClear]
+value = "清除"
+source_hash = "168cbb2ea52b9e34d271accecfa7d7951e948a99"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.annotateClickMode]
+value = "点击穿透"
+source_hash = "73c1c4197f3173913e1690644497e9e81a01a7b1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.annotateDrawMode]
+value = "启动即绘制"
+source_hash = "f2519e0085a8878058f2a99126031a92c570336c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.annotateExit]
+value = "退出"
+source_hash = "de3ac21778e51de199438300e1a9f816c618d33a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.annotateLabel]
+value = "屏幕绘制"
+source_hash = "353348971a6bde237ee943a675560444f4fd7d4a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.annotateStart]
+value = "开始"
+source_hash = "2b020927d3c6eb407223a1baa3d6ce3597a3f88d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.appIconLabel]
+value = "Dock 图标"
+source_hash = "3413fb8c755593b38a7a8b2faf4aca2c78ac1af9"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.appsAddApp]
+value = "添加应用"
+source_hash = "2b677d4ac14be33983b65d96e437e9d5b98d8fd5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.appsAddShelf]
+value = "添加一个应用网格"
+source_hash = "c4cae2b2ecdc46b7142cd4e08774dc210ff0a666"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.appsDeleteConfirm]
+value = "删除这个网格？应用本身不受影响。"
+source_hash = "f42f85d7a56769bb62ad4b24855b383f563c99d9"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.appsDone]
+value = "完成"
+source_hash = "e5fd9cfe0e8039111d54b588e77b2bb0cad41c3a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.appsEditGrid]
+value = "编辑"
+source_hash = "9ead47a82a0d25985f22f10651d1f93b3abba317"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.appsEditingHint]
+value = "拖动排序，✕ 移除"
+source_hash = "5b9a717c7d7507724eb3ba25dc66d8bfae780a86"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.appsEmpty]
+value = "还没有应用，按 + 或从访达拖入"
+source_hash = "603848ac26674ee4b066fb27b024929faed9d17a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.appsLabel]
+value = "应用"
+source_hash = "8025087a9e2e8d0e95e2da2152e8be2f55276616"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.appsNamePlaceholder]
+value = "输入名称"
+source_hash = "d1e01bf6987f44739bb51c4305938fdc72750975"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.appsPerRow]
+value = "每行图标数"
+source_hash = "3e083d738debfced36aa31c508d58a12669b0e2f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.appsRemoveApp]
+value = "从网格中移除"
+source_hash = "8e86cd859a5aa4c8134d117ff7f76226f2b46fee"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.appsRemoveShelf]
+value = "移除网格"
+source_hash = "ef062c174903b0df59fbcaea24b85992ccc4182c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.appsShowNames]
+value = "图标下方的名称"
+source_hash = "ab1aa730f9da9b7b8738d0d3346cf5b79977d789"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.archiveDenied]
+value = "无权访问该文件夹"
+source_hash = "e3063880a6cc8c94fc3129ecf6a2413bbfa6552b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.archiveDestDesktop]
+value = "桌面"
+source_hash = "532c67fe1b5afae15d2d08fba7a78de0f63cc4b5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.archiveDrop]
+value = "拖入压缩包即可解压"
+source_hash = "3684ed6067d7f0918eef06fafce899cb98b8d860"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.archiveDropHint]
+value = "文件或文件夹 – 则打包"
+source_hash = "bd669b592f5b37f58caae55a68013ea00e15bfd0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.archiveEmpty]
+value = "里面是空的"
+source_hash = "6f2b742bc23d7a724a76bca287106b75630f3a08"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.archiveFailed]
+value = "没成功"
+source_hash = "fd256870a232b536a44a897c13bcfef434191cb3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.archiveGettingHelper]
+value = "下载辅助程序"
+source_hash = "fb39880612320ce90c79dc46c8b4dc799cd6141c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.archiveHelperFailed]
+value = "辅助程序不可用"
+source_hash = "c5d04cb21f0381f7e2fda854753537c9eeca893b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.archiveLabel]
+value = "文件压缩包"
+source_hash = "f36d2ca361d48f791e7936bc0c0d50bb4c352443"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.archiveMakeDefault]
+value = "默认用 Hop 打开 rar"
+source_hash = "44100be450ad45e5d6e83aeedaccc7d1fa938d8c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.archivePacked]
+value = "已打包"
+source_hash = "7aca22de0b050687b471256624fbefc0b93a1ef5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.archivePacking]
+value = "打包中…"
+source_hash = "fc3086fa9f449fb9778a7476876f0c0563a28023"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.archivePasteHint]
+value = "⌘ V 也可以"
+source_hash = "88e9d5f71cdebc1d9dc9e5956552da4701abffe3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.archiveQueueClear]
+value = "清空列表"
+source_hash = "52c01b9bac8c4896a46ea9fded5f422ab9575178"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.archiveRestoreSystemHandlers]
+value = "将旧的非 rar 关联交还给归档实用工具"
+source_hash = "9a34a3690178cba83f5364c6ddea9f69a814701c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.archiveRunExtract]
+value = "解压"
+source_hash = "9a106745b32b1bc24d96df74906aa49ca0a5bab7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.archiveRunPack]
+value = "压缩"
+source_hash = "6acd621280932e6f3f2f8783e06992590b6c7a53"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.archiveUnpacked]
+value = "已解压"
+source_hash = "07fdcf51303bcf8c8d3ac455d70b2ec691ce2f8e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.archiveUnpacking]
+value = "解压中…"
+source_hash = "dfcaf5d1af042c968f08cdc5eeb16fee88282ab2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.autoUpdateLabel]
+value = "自动更新"
+source_hash = "cc84d0f706878e27aaba75c03f9925f3ccf6db3a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.automationAgentsNote]
+value = "一键将 mcp 服务器写入代理自身的配置文件 — claude code、claude desktop、codex、cursor、zed、vs code、opencode、gemini。无任何数据发送至任何处；即为上文所述的同一 hopctl mcp。"
+source_hash = "4be733b71c0712e40055fbcb2f85ed17a30ee26c"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.automationAgentsTitle]
+value = "连接代理"
+source_hash = "ffa4fbfdea7c1c7669e831a9312a752e8bae7bdf"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.automationBridgeNote]
+value = "AI 代理、脚本或快捷指令通过此文件夹中的两个 JSON 文件读取并驱动 hop：agent-state.json 记录 hop 正在做什么，每几秒整体重写一次；agent-commands.json 用于告知它该做什么。无服务器、无账号、无任何数据离开 Mac。"
+source_hash = "72b4682a82c0ec29de24c9e2e9fb31a365a23d62"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.automationBridgeTitle]
+value = "代理桥接"
+source_hash = "ad5e7b9fbe438ae28e82b6cf9f986e59e6f10d97"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.automationCliInstall]
+value = "安装"
+source_hash = "89fb511ffe93ee7826661ca1e3bb468dc1ad0ff2"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.automationCliInstalled]
+value = "已安装"
+source_hash = "85841abddb12dc3591a5990c6527df65a5e63c87"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.automationCliNote]
+value = "~/.local/bin 中的符号链接将 hopctl 放入 shell 和代理的 PATH 中 — 无需 sudo，且链接会随应用安装位置而变动。"
+source_hash = "520843bfebffc4efc9fcf69044e5e9d40fb23f8a"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.automationCliTitle]
+value = "PATH 中的 hopctl"
+source_hash = "7e2525f4a8ff417456a0d343998818c1660834bc"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.automationCopied]
+value = "已复制"
+source_hash = "3b3488380c9f9d375d64c00829ebfca68fb613e3"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.automationCopy]
+value = "复制"
+source_hash = "f84e2e2dadd87384fb55f25886926b777e8378f1"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.automationHopctlLinkNote]
+value = "链接到 PATH 一次即可直接调用 hopctl；不链接时，上方的完整路径效果完全相同。"
+source_hash = "fa7792f2ee8e623b078fd220246f5e4b5bf664ab"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.automationHopctlNote]
+value = "CLI 随应用内置并共同签名：计时器、待办、时间追踪、转换、密钥 — hopctl --help 列出所有动词。它使用与文件相同的协议，因此无需安装其他任何东西。"
+source_hash = "c1c1487260aaee866ba747a92184afe0be8699c8"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.automationHopctlTitle]
+value = "hopctl，命令行工具"
+source_hash = "b14ccb1789d0d8324e8d27df912ffcfe231797a7"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.automationLinksNote]
+value = '与 URL 相同的动词，供快捷指令和脚本使用：open "hop://timer/start?minutes=16" — hop://timer/start?minutes=16、hop://todo/add?text=…、hop://window/snap?position=center。完整列表见手册。'
+source_hash = "c7192cee0f3e02f10751df513f362a73dd3a145e"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.automationLinksTitle]
+value = "hop:// 链接"
+source_hash = "ad60af9f7af2e9cee0ec2f4e587da4e5f034e56f"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.automationMcpNote]
+value = "hopctl mcp 通过 stdio 提供模型上下文协议 — 一个进程即一个授权会话，因此代理可能使用的密钥会随请求它的客户端一同消亡。将此块粘贴到代理的 mcp 配置中："
+source_hash = "5020e412e640bfe0e3ac8d88d1b2b20cdc7ec0f7"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.automationMcpTitle]
+value = "mcp，面向 claude code 及其他代理"
+source_hash = "a2bb4a8ad94dea22d34bf474a5ba6cc7e30ec898"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.automationReveal]
+value = "显示"
+source_hash = "658c8286c17e402644eec9626209c3581b823860"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.automationTab]
+value = "自动化"
+source_hash = "f415700d4d0ce1c81810fe7553e3eea2bed16231"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.awakeCuesLabel]
+value = "防休眠开关提示音"
+source_hash = "451e2254d973a54296de596837fb2a4a9e65167c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.awakeKeepDisplay]
+value = "屏幕常亮"
+source_hash = "6f261f17873e494595b9fd46f2bb87fbfddee1e2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.awakeKeepDisplayNote]
+value = "防休眠开启时屏幕保持常亮"
+source_hash = "c225862478dbb6df93dc149c89f3dac0ee6a3942"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.awakeLid]
+value = "合盖继续运行"
+source_hash = "54a7eefb7bdc1fcef7b9dd11a76b784680c3ec1a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.awakeLidNote]
+value = """
+合盖后 Mac 继续运行
+需要管理员密码"""
+source_hash = "da182e3fe67b35c0735824350770f374db24cb21"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.awakeOff]
+value = "防休眠"
+source_hash = "93d34b45d5ed7ffb4aaccf5c35c91ee7d8821ca8"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.axisNow]
+value = "现在"
+source_hash = "c9bc849a968f2432684aca234f30596c5a91654f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.back]
+value = "返回"
+source_hash = "61bb8d29b5be7db307cb29005bff087ebe300454"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.blurAround]
+value = "区域外"
+source_hash = "70065e6a13d2644c0f415b56cd6eb05aa3a0c21c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.blurDim]
+value = "变暗"
+source_hash = "4815cec87d4111dde699d9b8c05f36aba801d041"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.blurInside]
+value = "区域内"
+source_hash = "c681b648af32dd41766b217c5454bcc060f544a9"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.blurPixels]
+value = "像素"
+source_hash = "09bc7b2dcc9a510f4ab3a40c47f7a4cb77954356"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.blurStrength]
+value = "强度"
+source_hash = "57a4e7ca7f6cbd2eaf2a37fa426511c4055c84e7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.catalogAgentNote]
+value = "代理可通过 CLI 驱动此模块"
+source_hash = "1c5db1e313776e31987abd23a45f620ebd284ed6"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.catalogTrayTitle]
+value = "更多模块 — 点击一个以添加回去"
+source_hash = "f771136918b6535fdb83874d52287690660d30d4"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.checkUpdates]
+value = "检查并更新"
+source_hash = "5b6fd547c775c8a5035a4b12c4ff24fd0c29df40"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.clipRowHint]
+value = "点击复制，右键查看更多"
+source_hash = "aa2dfc82493a3a9c4626f6c773a4ded9ef5585a0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.clipSaveToFile]
+value = "保存为文件"
+source_hash = "a9a85a8afa528e6162537cd2218253586f263002"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.clipVisibleRows]
+value = "可见行数"
+source_hash = "176d17186cc6a5f7c528f4df390d786087e03ac2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.clipboardClear]
+value = "清空"
+source_hash = "168cbb2ea52b9e34d271accecfa7d7951e948a99"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.clipboardCopied]
+value = "已复制"
+source_hash = "3b3488380c9f9d375d64c00829ebfca68fb613e3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.clipboardEmpty]
+value = "复制的文本会出现在这里"
+source_hash = "0ddd52debfc1c4e6acbc5d62565bc07959c062f7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.clipboardLimit]
+value = "剪贴板容量"
+source_hash = "a2fc9bb6af713440a68c8b4abb4ac5b35248b8dd"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.clipboardLimitNote]
+value = "保留最近多少条记录"
+source_hash = "9884276d0f9640944aa465a6be8935660442b265"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.clipboardNoResults]
+value = "无匹配结果"
+source_hash = "e6f1d34932f276da863ecb4bb32e8467ee9d7d9f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.colRed]
+value = "红色"
+source_hash = "78988010b890ce6f4d2136481f392787ec6d6106"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.colYellow]
+value = "黄色"
+source_hash = "96de5543d183d7de52ac5fa21c46fc811f673f89"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.colorEmpty]
+value = "还没有颜色"
+source_hash = "d81ff3568b6977d5c526fcda79a1ea6a30a7f31f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.colorLabel]
+value = "颜色取色器"
+source_hash = "9f72794b237f26dfc876bf49d304bff29d8d2f74"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.colorLimit]
+value = "保留的颜色数"
+source_hash = "b63468f482b261314d04a8e4f96833ab9173e5eb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.colorPick]
+value = "取色"
+source_hash = "4c2e8554e331d42c11b4f804c340783b34447b3c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.colorPicking]
+value = "取色中…"
+source_hash = "51c6ea3ab9c6f3934a1ae97e3a0b84bc3271a29d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.coloredIndicators]
+value = "菜单栏图标上的彩色标记"
+source_hash = "67f872e3877d24454d484c761e09d59a8914d3f6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.coloredIndicatorsNote]
+value = "图标角上的标记用颜色表示状态；关闭后全部为单色，用形状区分"
+source_hash = "5d12570246bee1b33c57255b4886e255e2ff164b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convApproxNote]
+value = "输出大小为估算值"
+source_hash = "1a10ecb6caa80b6b1549322afdbc70a2a6c59076"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convAudioOnlyHint]
+value = "唯一的输出格式––macOS 没有内置 MP3/FLAC 编码器"
+source_hash = "700557fdc060e0f291756cd955e70ca7a2567a71"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convAutoClearLabel]
+value = "转换完成后隐藏"
+source_hash = "f18c7d4dd5d806ee938ba1919231f1f2b53f244e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convCanAudio]
+value = "音频"
+source_hash = "a06a492959ce12b3f0292406ec84177d07ae19b1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convCanDocuments]
+value = "文档"
+source_hash = "ec96667ac8c50460893f4a00d5fdb401283145dd"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convCanImages]
+value = "图片"
+source_hash = "19f49d852660fe0a079cbf95c3efb34ba88de911"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convCanLink]
+value = "链接"
+source_hash = "4f0aa52d656a3d75867f784b7e9c5d23bf1321c0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convCanPages]
+value = "网页"
+source_hash = "4a40739e989f340f729bdb89bd7d55ef19928312"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convCanVideo]
+value = "视频"
+source_hash = "ffbaf58f1231628f9ac2a583f038b51719006ec6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convCantLine]
+value = "不支持：MP3 · MKV · WebM · OGG––macOS 没有相应编码器；AVI/MKV 无法读取"
+source_hash = "007e90aae7c1536551ba32f1b59b37ee42a82897"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convClear]
+value = "清空"
+source_hash = "168cbb2ea52b9e34d271accecfa7d7951e948a99"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convClearDone]
+value = "清除已完成"
+source_hash = "1482d029c773c4dd6f703217a297ecc05a3bf19d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convCompressLabel]
+value = "压缩"
+source_hash = "e4c94651c6dfed693ca8e5c7ebc8e201be81fb74"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convCompressOnly]
+value = "压缩"
+source_hash = "e4c94651c6dfed693ca8e5c7ebc8e201be81fb74"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convConvert]
+value = "转换"
+source_hash = "20a70aaf7e25faabeb80d477937f0a1a2d3ba60d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convConverting]
+value = "正在转换…"
+source_hash = "d63f48cd1ab561944e7cec91e2f988093a3d8213"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convDestDownloads]
+value = "Downloads"
+source_hash = "a862c2b21b5e1337de2b76d5e43ae1375117d34d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convDestLabel]
+value = "保存到"
+source_hash = "faddd31265e62cd0312f82a7295bfaf681aa9155"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convDestSame]
+value = "原文件旁"
+source_hash = "9f38f30bbcaf09b252376ff13f1e9caa29eef3cf"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convDocNote]
+value = "word 的分栏、脚注等版式会被简化；pdf → md / docx 提取的是带标题的文字，不是版式"
+source_hash = "f1dea4b98657baa74664f0d928295b6b9e9e1a30"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convDrop]
+value = "把图片、PDF、文档、视频或音频拖到这里"
+source_hash = "c4b899f72eff22c12526885fbfc132a4da899d33"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convFileFailed]
+value = "转换失败：系统无法读取此文件"
+source_hash = "053c1a2f02c95ec55a803db7d9a81a34548e1fd2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convFitBars]
+value = "黑边"
+source_hash = "5a599b482fc1e63bd71d7b6548e3e73d040e6d78"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convFitBlur]
+value = "模糊"
+source_hash = "a9b74ac8513ee8b5afb229690237d3f48d34d22d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convFitCrop]
+value = "裁剪"
+source_hash = "ad2b6e09a5c3d48c625b57a6aa00128e1cf2377e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convFitLabel]
+value = "适配"
+source_hash = "9c20b9ba55a293ba051d5b5d90b9f0d26026f5b9"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convFormatLabel]
+value = "格式"
+source_hash = "785987648f85190cfde9eadc69fc7c46fe8a7433"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convFrameLabel]
+value = "画幅"
+source_hash = "39d88b573c35d2ff144e946255bd2194366a771f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convIWorkNote]
+value = "由 Pages、Numbers 和 Keynote 自己导出––需要安装对应应用，首次导出时 macOS 会询问权限"
+source_hash = "b6632eeff11c445898cd64ff5f19e1e7612d5487"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convModeCompress]
+value = "压缩"
+source_hash = "89d6bb15c7a80cd824938d827ddf0502bb0bdefa"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convModeLabel]
+value = "模式"
+source_hash = "e78fe7049341b36116d8054f5a3e00d01f245fcc"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convPageRenderNote]
+value = "页面会真正排版，因此会去取它引用的图片、字体和样式"
+source_hash = "092d7133bf71023af2259747922e91ccbd11c27e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convPageTextNote]
+value = "文字和结构会保留；版式、分栏和图片不会"
+source_hash = "210119f6efdbc1e1ebdc6b8df94125fd025bb363"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convPresetHint]
+value = "画幅、分辨率和压缩按平台的建议设置"
+source_hash = "f9f7ac49314a6f274f03a75630fdc27f56a3a1bb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convPresetLabel]
+value = "用于"
+source_hash = "43eef9a62abb8b1e1654f8a890aae054abffa82b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convQualityLabel]
+value = "质量 %"
+source_hash = "8c245297506d90eb22e544d443747d8a7e40248c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convQualityOriginal]
+value = "原始"
+source_hash = "d73ef92426f2b11dfc4aed4d4bfc41c49ee1087c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convRepackFailed]
+value = "辅助程序下载失败––请检查网络"
+source_hash = "65245c1a6507abacf859fc5db3114a62de527d45"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convRepackFetching]
+value = "正在下载辅助程序"
+source_hash = "4d24a6a1fab6982ac996901073de95ef7e368679"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convRepackNote]
+value = "mkv 和 webm 会先重新封装成 mp4––一个很小的辅助程序只下载一次"
+source_hash = "7d781097214e18992a48908ea120374200ccdcd9"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convResolutionLabel]
+value = "分辨率"
+source_hash = "4680cad3c1a29b7083c5adaa4db79da78e4162f8"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convReveal]
+value = "在访达中显示"
+source_hash = "9ca3fd6c97c27af02f671597ab4c4a90c5f61add"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convScaleLabel]
+value = "缩放"
+source_hash = "60020d1b19707b587574a1c80412af51ea9e12b3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convSqueezeHint]
+value = "用 HEVC 取代 H.264––明显更小"
+source_hash = "04b5b56bd6323737c658e9d6d6aa80efe9a2768e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convUnsupported]
+value = "无法转换"
+source_hash = "cb4f26ae5026847b78390ac03ba31f284f2d5681"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.convertLabel]
+value = "转换与压缩"
+source_hash = "f62fbc2f01552615094c6c3905c892c01e2e2c0e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.coolingApply]
+value = "应用"
+source_hash = "69f45da1683c501696ebfa086d25192af3807dc6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.coolingAutomatic]
+value = "macOS"
+source_hash = "cd6fdcbf5a860d174ac10af745972501941dc684"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.coolingAutomaticHint]
+value = "macOS 决定风扇转速。"
+source_hash = "59c07d9485af69661d0c61e8d489b5160b79ef8b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.coolingCurve]
+value = "CPU 温度"
+source_hash = "586b20a8b0da04de859ac6e01761ed324a1b8a93"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.coolingCurveHint]
+value = "Hop 在这两个 CPU 温度之间调节转速：第一个温度为最低，第二个温度为最高。"
+source_hash = "4b58265d60f5c24e5a6eab6d583d73ca1d83062e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.coolingExternal]
+value = "由其他程序控制"
+source_hash = "4940419e4ad9d6ae1c7c34c75efe927c9358b6e8"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.coolingFan]
+value = "风扇"
+source_hash = "2899441143e28aee7287e8da3d7211258f5edbd3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.coolingFixed]
+value = "固定转速"
+source_hash = "e903a2494a04ddc239626876c1e417889f1b37a8"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.coolingMaximum]
+value = "最大转速"
+source_hash = "e77a31599e99d15e380047e8783cdf95abc7d2b4"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.coolingTitle]
+value = "散热"
+source_hash = "37ed05d8d43ed3535574c085e598ffd2720e9f86"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.copyLabel]
+value = "复制"
+source_hash = "f84e2e2dadd87384fb55f25886926b777e8378f1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.cycleTemplatesLabel]
+value = "工作-休息循环预设"
+source_hash = "f779314e8ae0266925c78a06af9adbc6b4a778f7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.cyclesLabel]
+value = "循环"
+source_hash = "d4c0183e024c2bf55e78e79f6bd452a97ece2d16"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.defaultHandlerDone]
+value = "已由 Hop 打开"
+source_hash = "220856df3328e4056f256cdd19f42701457b41c2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.digitsLargeLabel]
+value = "大"
+source_hash = "5296d5cced2aa1cf19afd9cf498d89f0d85481f2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.digitsSizeLabel]
+value = "数字大小"
+source_hash = "d6dbe04f0f001c1288f37f21e294abc7d1db0579"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.digitsSmallLabel]
+value = "小"
+source_hash = "89f6229a11ac4ebaa553c1a3ea96d78fa7483735"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.displayStyleLabel]
+value = "计时器格式"
+source_hash = "ae64ec7665d7a94c0282dd43d1a1381e1222796b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docAnnotateFull]
+value = """
+在实时屏幕上作画的一层，每块显示器都有：讲到哪里就指到哪里，不必再描述位置，通话对面能看见每一处标记出现。
+
+• {sym:pencil.tip} 工具 – 铅笔、会消失的墨迹、马克笔、箭头、直线、方框、椭圆、编号步骤、文字、放大镜、模糊和橡皮，各占一个字母。只有裁切不在这里：没有文件可裁。放大镜和模糊读取下面实时的屏幕。
+
+• 会消失的墨迹 – 抬手约两秒后自行消退的一笔：用来指点，而不是留下标记。
+
+• 两种模式 – 拿起工具就等于接管屏幕：四周出现黄色边框。这一排开头的箭头把屏幕交还回去，下面的应用又能点击和滚动，而标记留在原处。⌃⌥P 用键盘完成这两件事。
+
+• 面板 – 拖到哪里就留在哪里；两种模式下都接受点击，上面有撤销、重做、清除、复制、保存和退出。
+
+• 保存和复制 – 连同画一起的屏幕；面板会先退出画面。
+
+• 通话时 – 这一层刻意不对屏幕采集隐藏，这正是它的意义。只有共享整块屏幕时对方才看得到：共享单个窗口时只合成那个窗口。
+
+• 屏幕录制 – macOS 会询问一次：保存和复制取走下面的画面，放大镜和模糊在使用期间实时读取下面的屏幕。
+
+• 按住时绘图 – 按住 fn ⌃即可直接在屏幕上绘图，松开后笔迹淡出。按键、颜色和粗细可在设置中更改."""
+source_hash = "f26fa10aacaae50d4dd6aa53c1cd89eee41d3ef1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docAppsFull]
+value = """
+把每天要开十次的程序放进网格，离菜单栏只有一次点击：一行九个图标，拖动就能排序，想分几个网格就分几个。
+
+• 添加 – 在网格上按 +，选择应用，或从 finder 拖入。
+
+• 排列 – 拖动图标，黄色竖线显示它将插入到哪两个图标之间，其余图标自动让位，就像主屏幕一样。每行九个，最多八行。
+
+• 编辑 – 第二个按钮进入编辑模式：图标轻轻摇摆，每个图标带一个 ✕，网格也可以自己命名。「完成」退出该模式。
+
+• 名称 – 编辑时可关闭图标下方的名称，只留图标。
+
+• 想要多少网格都行 – 在设置里或模块表格下方添加，删除时点它在表格里的方块上的 ✕。新网格是空的，并会这样写着。"""
+source_hash = "7c7cebb968782d2db16cd527402b818940b27059"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docArchiveFull]
+value = """
+解压 zip、rar、7z、tar、tar.gz、tar.bz2、tar.xz 和 gz。也能把文件和文件夹打包成 zip、tar.gz 或 7z，结果放到桌面、原文件旁边，或你指定的文件夹。
+
+• {sym:archivebox} 窗口 – 模块那一行会打开它，拖放就在这个窗口里进行：面板一开始拖动就会关闭，因此永远做不了放置目标。⌘ V 也可以，一次多个文件 –– 在 Finder 里复制，然后粘贴到这里。
+
+• 列表和按钮 – 加进来的文件都会列出来，在你按下「解压」（或「压缩」）之前什么都不会发生。列表里的压缩包会被解压；其余文件会打包成一个压缩包，所以混合的一批就是压缩。
+
+• 结果放在哪 – 默认放到桌面，因为结果要出现在你本来就在看的地方。放在原件旁边，或任何你选的文件夹，在同一个窗口里点一下即可。
+
+• 格式 – zip、rar、7z、tar、tar.gz、tar.bz2、tar.xz 和 gz。遇到 rar 和 7z 时会在第一次下载 7-Zip 小助手（约 6 MB），并且只有签名校验通过才会安装。Hop 能解 rar，但从不创建它：这个格式是专有的。
+
+• 压缩格式 – zip、tar.gz 或 7z，只有当列表要被压缩时才显示：正在打开的压缩包本来是什么就出来什么。已有的名字绝不会被覆盖：新的按 Finder 的方式编号，而一堆散落的文件会放进一个以压缩包命名的文件夹里。
+
+• 从 Finder 打开 – 在“设置 → 其他模块”中，只能把 rar 交给 Hop，而且 Apple 应用已接管时绝不会替换。通过 Finder 打开的压缩包始终解压到原文件旁边，不受窗口目标文件夹设置影响。成功时不会弹出窗口，只有失败才会显示；旧版留下的关联也可在这里交还给归档实用工具。"""
+source_hash = "5531f97336cdcbc22a1f531d80645352bd6e1a90"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docClipboardFull]
+value = """
+复制过的东西都留在这里：文字、链接、文件路径，以及文件本身。任何一条都能放回剪贴板、直接粘进当前窗口，或者以 txt、md、pdf、docx 存到桌面。密码不会保存：密码管理器会把复制的内容标记为隐藏，隐藏的内容不进历史。
+
+• 找回 – 点击某行把它放回剪贴板;复制按钮复制,插入按钮直接粘贴到当前应用。
+
+• 文件 – 复制的文件以完整路径保存;点击该行会把文件本身放回剪贴板:在 Finder 里粘贴出文件,在文本框里粘贴出路径。
+
+• {sym:square.and.arrow.down} 保存为文件 – 一条记录可以存成 txt、md、pdf 或 docx,文件名取自文本本身。在剪贴板设置里打开,格式和“是否询问名称与文件夹”也在那里;不询问时,文件直接落到桌面。
+
+• 隐私 – 记录只保存在这台 Mac 上;隐藏内容(密码管理器)永不保存。
+
+• 历史大小 – 保留多少条最近记录,在剪贴板设置里定。
+
+• {sym:arrow.up.left.and.arrow.down.right} 展开 – 标题旁的箭头把列表拉长到 20 条，再点收回 5 条。
+
+• 清空 – 一次抹掉全部历史。
+
+打开历史记录的快捷键默认关闭。可在设置 → 快捷键中指定。⌘1–⌘9 复制对应结果；方向键选择，回车键复制。escape 关闭窗口。"""
+source_hash = "78a532d534c291bf6639a91a6c4fe639993185fa"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docColorFull]
+value = """
+在屏幕上取任意一个颜色，用 hex、rgb、hsl 三种写法之一复制。
+
+• {sym:eyedropper} 取色 – 放大镜会放大光标下方的画面，单个像素也容易点准。按 esc 取消，不会复制任何内容。不需要录屏权限：系统放大镜只返回一个颜色。
+
+• 一次给出三种写法 – 列表里每个颜色都并排显示 hex、rgb 和 hsl，每一个都是按钮：点 hex 复制 hex，点 rgb 复制 rgb。顺序保持取色时的先后，列表不会在光标下重新排列。
+
+• 列表可设置 – 保留多少颜色、滚动前显示几行，在设置 → 其他模块里，和剪贴板同样的两个选项。
+
+• 它们也是剪贴板记录 – 取到的颜色同时留在剪贴板历史里，可以像其他复制内容一样搜索。"""
+source_hash = "c0e6661cd505c39232fd4ad5bb4932aebe1d22c6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docConverterDocs]
+value = """
+文档 – markdown、word 文件和 pdf 互相转换，就在同一个窗口、同一批任务里。
+
+• md → pdf – 由 Hop 自己排版：标题、列表、引用、代码块和链接，落在带正常页边距的 A4 页面上。markdown 引擎是我们自己写的，所以结果看起来是精心排过的，而不是浏览器打印稿。
+
+• word → pdf 或 md – .docx、.doc、.rtf：文字、标题、强调、列表、简单表格和图片都能过来。分栏、脚注和页眉页脚不行：那是版式，转换器对此如实说明。
+
+• pdf → md / docx – 把 pdf 组切换到 md。pdf 保存的是版式而不是结构，所以这是带标题猜测的文字提取：以文字为主的文档效果不错，杂志式版面则会变成散文。没有文字层的扫描页用 Vision 识别，与「文字识别」模块用的是同一套。
+
+• md → docx – 当文档必须以 word 能打开的形式交付时。 其中的链接会变成纯文本：系统自带的 word 写入器没有地方保存网址。
+
+• 离线 – 全部原生：没有转换服务，不捆绑办公套件，也不需要下载任何东西。"""
+source_hash = "32e7b6280754fe291cc17ec4bb5857f35d606b9c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docConverterFull]
+value = """
+在各种格式之间转换文件：heic、png、jpeg、avif、mp4、mov、mp3、wav、flac、docx、rtf、md、pages 和 pdf。可以改分辨率、压缩程度和画面比例，一次最多 500 个文件，动手之前就能看到结果大概多大。
+
+图片 – 输入 JPEG、PNG、HEIC、TIFF、GIF、RAW;输出 JPEG / PNG / HEIC,以及现代网页格式(AVIF)。格式、缩放和质量可调。
+
+PDF – 通过重绘页面压缩(约 150 dpi):文件缩小数倍，但页面会变成图片––文字无法再选中或复制。由质量控制。
+
+视频 – 输入 MP4、MOV、M4V;输出 MP4 或 MOV,质量为原始 / 1080p / 720p / 540p。容器保持原样,mp4 出来还是 mp4,小视频也绝不会被放大。
+
+画幅 – 片子可以按去处重新构图:9:16 用于 reels 和快拍,4:5 或 1:1 用于信息流,16:9 用于其余场合。形状不同的画面会居中裁切、加黑边适配,或叠在自身的模糊副本之上––裁切、黑边还是模糊,由你决定。
+
+压缩 – 1 到 100 的滑杆决定 hop 编码时的码率,所以压缩视频真的会变小。开始前给出的体积是算术:码率乘时长,与最终文件相差不过几个百分点。
+
+音频 – MP3、WAV、FLAC、AAC → M4A(AAC)。系统没有 MP3 编码器,所以不会输出 MP3。
+
+用于 – 一个按钮就把片子调成投放地要的样子：画幅、短边 1080，以及平台自己在 1080p30 下建议的压缩强度（reels 和信息流 5 Mbps，youtube、shorts 和 tiktok 8 Mbps）。改动这三项中的任何一项，按钮就熄灭––它本身不保存任何设置。
+
+MKV 和 WebM – macOS 都打不开，所以 hop 先把它们重新封装成 MP4：画面原样复制，只需一秒，之后上面所有设置就像对任何 mp4 一样生效。为此会一次性下载一个很小的辅助程序。视频为 vp8 的 webm 根本装不进 MP4，hop 会直说，而不是悄悄重新编码。
+
+iWork – pages、numbers 和 keynote 的文稿由 pages、numbers、keynote 自己导出：可选 pdf，或各自的 office 格式（docx、xlsx、pptx）。需要装有对应应用，首次导出时 macOS 会询问权限；缺少应用的文件只会自己失败，其余批次照常进行。结果与在应用里选「导出为…」完全一致，公式也一样。
+
+文档 – 输入 MD、DOCX、DOC、RTF 和 TXT；输出 PDF、MD 或 DOCX。
+
+大小估算很诚实：图片和 PDF 会试转换第一个文件；视频和音频按时长和码率计算。
+
+全部本地处理,文件不会离开 Mac。结果保存到 Downloads、原文件旁或自选文件夹 – 原文件不动。
+
+• 文件行 – 缩略图、文件名和各自的“现在 → 之后”体积,视频行还会说明它将变成什么,“718p → 404p”;完成后圆圈变成绿色对勾。进度条按真正写入的字节前进而不是一跳一跳,声音提示这一批已完成,“在访达中显示”会打开文件夹并选中文件。
+
+• ↗ – 面板里的转换器一行会打开此窗口；关掉窗口队列也不会丢。"""
+source_hash = "1e0d1d91112734aa667ee072ee7a7fff7ab9c26a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docGeneral]
+value = """
+hop––形容动作干脆利落的小词。轻轻一点，所需的一切都在这里。要装哪些由你决定：打开想用的模块，其余的保持关闭，再分到最多四个标签里：
+
+• 计时器 – 预设、工作-休息循环，鼠标或键盘设置时间。
+
+• 防休眠 – Mac 保持运行不入睡,合盖也可以
+
+• 监控 – 实时系统数据，阈值可自定义。
+
+• 剪贴板 – 复制历史，即刻粘贴。
+
+• 转换器 – 批量压缩和转换图片、PDF、视频、音频和文档.
+
+• 窗口布局 – 把窗口吸附到半屏、四分之一和三分之一.
+
+• 时间跟踪 – 任务，需要时可归入项目，显示今天、本周或全部的数字；每一段时间都列在里面，可以修改。
+
+• 待办 – 简单的清单；已完成的会沉到底部。
+
+• vpn – 这台 Mac 知道的所有 vpn，各有各的开关；关掉就一直关着，厂商的窗口只在你要求时才打开。
+
+• 应用 – 一格一格摆放你常用的程序，每行三到九个图标，想要几格就有几格。
+
+• 卸载应用 – 把应用连同它散落在二十多处的东西一起带走，也可以只清理缓存、安装包和残留而不卸载任何东西。
+
+• 顶栏 – 上方的图标在空间之间切换（最多四个，在设置中管理）；{sym:gearshape} 齿轮打开设置，⏻ 退出应用。
+
+• 网速 – 一键用 macOS 自带 networkQuality 测网速(Apple 服务器).
+
+• 默认关闭 – 种子、颜色取色器、文字识别、文件压缩包和键盘锁。任何模块都在设置 → 模块与标签里打开，也在那里关掉。
+
+• 权限 – 本窗口里单独的一个标签页：每项权限做什么用、macOS 是否已授予，以及 Hop 从不做的事。启动时不申请任何权限。
+
+• 菜单栏 – 星号就是 hop：闪烁的铃铛表示计时结束；角上的标记在下方说明。
+
+• 使用手册 – 这段文字和每个模块的说明都在设置 → 使用手册里，每个模块的页面也会在设置下方重复它自己的那部分。
+
+• 你自己的 ai 助手也能操作 hop – claude code、codex 或任何脚本。让它添加带提醒的任务、启动计时器、开始计时、锁定键盘或排布窗口，它只需写一个小小的 json 文件，hop 会立刻执行。hop 也会把当前状态写进另一个文件，方便助手先读取再决定。两个文件就在 hop 的数据旁边，详见 docs/automation.md。
+
+• 截屏 – 区域、窗口或整块屏幕，随后打开编辑器：标注、模糊、背景与水印
+
+• 在屏幕上绘制 – 覆盖一切的图层，用于通话与录制，墨迹会自行淡去"""
+source_hash = "ac1284a962fbf5a11128ff55166b9912c29d2d51"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docKeylockFull]
+value = """
+所有按键失效 1、5 或 15 分钟，或者一直到你说停，好在 Mac 继续工作时擦键盘：亮度、音量和媒体键也一起失效，用鼠标或 esc + shift 就能解开。
+
+• {sym:keyboard} 如何开始 – 没有单独的开始按钮：点一个时长就是开始。1、5、15 分钟，或者 ∞ –– 一直锁到你亲自解除。
+
+• 锁定期间 – 全屏遮罩会说明当前状态，菜单栏里的星形会变成键盘图标，一眼就能看出按键为何没反应。所有按下、松开和修饰键都会被吞掉，包括亮度、音量和媒体那一行。什么都不会被记录：事件被丢弃，而不是被读取。
+
+• 四种退出方式，都不是快捷键 – 遮罩上的「完成」按钮、面板里的解锁按钮、直接打开 Hop 面板，或者在鼠标够不到时长按 esc + shift 五秒。解除时会有一声短提示音。
+
+• 电源键 – 短按和其他按键一样被吞掉，但长按仍然会强制关机：那由硬件处理，根本不会到达任何应用。Touch ID 也照常工作。
+
+• 辅助功能权限 – 与窗口管理器所用的是同一项：系统级拦截按键正归它管。没有它按键仍会照常触发，所以 Hop 会先申请，再承诺锁定。"""
+source_hash = "a619ca4aeeb7e529daa2e518844a5be0e8b1e832"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docMonitorColors]
+value = """
+颜色：白色或绿色 – 正常，黄色 – 负载偏高，红色 – 危险。温度、负载、磁盘和电池的阈值在设置中调整，°C/°F 也在那里。
+
+图表 – 监控设置里的开关把每行变成实时图表：行下方的填充区域展示所选时间窗口内数值的变化。"""
+source_hash = "2497fb421e55f3c08b1def83f5335c76c630366b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docMonitorRows]
+value = """
+一眼看全 Mac 正在做的事：处理器、内存、磁盘、电池和温度。
+
+cpu – 处理器负载和芯片最热点的温度。
+
+gpu – 图形负载和温度。如果 Mac 没有单独的图形传感器，显示的是与处理器共用的芯片的温度。
+
+内存 – 已用/总量，与活动监视器一致。
+
+网络 – 当前速度：↓ 下载，↑ 上传。"""
+source_hash = "cbb0113755be056c8a1393ca7fef4e1e1b1f96d2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docMonitorRows2]
+value = """
+磁盘 – 已用/总量、百分比和 SSD 温度。
+
+电池 – 电量和温度。健康 – 相对出厂的剩余容量（95% = 保持新电池的 95%）；循环 – 完整充放电次数。
+
+电源 – 适配器功率及当前充电/耗电。充电数字低于适配器功率是正常的：一部分电供 Mac 本身运行，电池得到剩余部分；超过约 80% 后充电电流会自动下降以保护电池。
+
+运行 – Mac 自上次重启以来的运行时长。"""
+source_hash = "e12def52b51d201bc08ed21a066abe015daba878"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docNetworkFull]
+value = """
+每个联网的程序都会出现在这里，并列出它连过的地址，每个地址都可以允许或拦截。过滤器在连接的第一个数据包就做出决定，从不查看连接内容。
+
+• 在面板中 – 这一行显示你设置的拦截数量。点击它，或点击旁边的设置图标，打开设置窗口。
+
+• 已允许还是已拦截 – 程序旁的标签说明它的状态；点击可以切换，彻底断开整个程序的网络，或重新放行。打开一个程序可以看到它的所有地址：每个地址都有自己的标签，所以可以只拦截一台服务器，比如许可证验证，其余流量照常通过。地址规则优先于程序标签，而«跟随程序»会把地址交还给程序。
+
+• 分组 – «已联网»列出已经上线的程序，«对所有程序»保存对所有程序生效的拦截地址，«尚未联网»列出其余已安装的应用，这样可以在程序第一次联网之前就拦截它。修改后一行会留在原位，之后才联网的程序加在最下面。
+
+• 排序 – ⋯ 菜单可以按出现时间、按名称或按最近排序程序。
+
+• 添加规则 – 在程序联网之前就设好规则：从列表或应用程序文件夹选择程序，填写地址，留空则作用于整个程序。
+
+• 询问 – 在模块设置中打开«询问新连接»后，右上角的卡片会询问没有规则覆盖的连接：拦截还是允许，只针对这个地址还是这个程序的所有地址。默认关闭。
+
+• 从文件载入规则 – ⋯ 菜单可以载入地址列表（每行一个，或 hosts 文件），并为所有程序拦截这些地址；每行也可以写明程序：`com.example.app license.example.com`。同一菜单还能把规则存为文件。
+
+• 开启与关闭 – 模块默认开启。在设置中关闭后会停止过滤：你设置的拦截失效，网络仍然可用。重新开启后，同样的规则再次生效。
+
+• 第一次使用时，macOS 会请你在系统设置中允许 hop 的网络过滤器。如果过滤器停止运行，网络仍然可用：在它恢复之前不会拦截任何连接。
+
+• 不经 hop 关闭 – 如果在系统设置中关闭了过滤器，或 macOS 将它关闭，这一行会显示过滤器已关闭，窗口会提供重新开启的按钮。hop 不会自行开启它。
+
+• 限制 – hop 拦截的是整台服务器，而不是其中某个页面：加密连接内部什么也看不到，hop 也不解密任何内容。"""
+source_hash = "777f728b911799225a44d4b5c5de4d955e0bcf10"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docOcrFull]
+value = """
+从屏幕上或任何图片里取出文字和二维码：暂停的视频、加了保护的 pdf、不让选中的对话框、游戏画面都行。换行会保留，所以表格和代码仍然读得懂，复制之前还能改。
+
+• {sym:text.viewfinder} 两种开始的方式 – 「在屏幕上框选」交给你 macOS 自带的十字准星去圈定区域；窗口也接受拖进来的图片，或用 ⌘ V 粘贴的图片。各种印刷和绘制的文字都行：暂停的视频、受保护的 pdf、无法选中的对话框、游戏画面。二维码和条形码在同一次识别中一起读出。
+
+• 结果看得见 – 窗口会把文字显示出来，而不是悄悄归档。可以修改、选中某一行，或用复制按钮；无论如何文字都已经在剪贴板历史里，之后可以搜索。
+
+• 保留换行 – 表格或代码片段依然可读，不会被压成一行。
+
+• 识别 – 由 macOS 内置的 Vision 引擎完成，就在你自己的电脑上：什么都不会上传，也不需要联网。
+
+• 语言 – 无需选择：识别会自行判断文字系统，因此日文、中文、韩文、俄文、阿拉伯文的页面，或几种文字混在一起的页面，都能照原样读出。
+
+• 录屏权限 – macOS 会询问一次，因为框选区域就意味着读取像素；而拖进来的图片完全不需要权限。按 esc 取消框选，不会复制任何内容。"""
+source_hash = "37d94223d7b8f0b881c1792b15f2f2d6263736b9"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docShotFull]
+value = """
+一张可以先改好再发出去的截图：先截区域、窗口或整块屏幕，再用自带的编辑器写标注、画图形、加放大镜、模糊和水印。
+
+• {sym:camera.viewfinder} 怎么截 – 拖出一个框截取区域，或者截取单个窗口、整块显示器；上一次的区域可以用专门的按键重复。指针上有十字细线，第一个像素之前就看得见所在的行和列，拉框时还显示像素尺寸。
+
+• 怎么标注 – 箭头、直线、方框、椭圆、自由笔、马克笔、编号步骤、文字和橡皮，各占一个字母。模糊遮住不该看的地方，放大镜放大一角，裁切去掉其余部分。
+
+• 改主意了 – 箭头可以重新拿起一处标注：移动它、拉动控制点、重写文字、删除。⌘z 回退，⇧⌘z 前进。
+
+• 外框和水印 – 图片可以放在带阴影和圆角的背景上，或者放进带地址的浏览器外框；自己的文字或图片做成水印，放在一角或铺满整张图。
+
+• 存到哪里 – 保存会把 png 或 jpg 写到桌面，文件夹可以改；保存之后会说出文件名和文件夹，点那张卡片就在访达里打开它。复制则把图片放进剪贴板。文件名可以提前输入。
+
+• 屏幕录制 – macOS 会询问一次：给屏幕拍照正是这项权限管的事。"""
+source_hash = "8d87e40ec8277b07c4fa1646cc4a9dcb444f12b0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docSoundFull]
+value = """
+选择输入和输出设备并调整音量。“系统默认”跟随 macOS 中选择的设备。
+
+输出混音器为每个应用单独设置音量、静音和设备。100% 对应 Mac 当前的总体音量。指定设备断开后，播放会等待该设备重新连接，不会自动切换到扬声器。
+
+请手动启用 Hop Mix 输入混音器。使用系统麦克风并选择应用音源，然后在接收应用中将 Hop Mix 选为麦克风。关闭“声音”窗口会停止采集。
+
+置顶可将音源保持在上方。未使用的音源位于“其他音源”中，该区域初始为折叠状态。只能隐藏未启用的音源。可通过该区域内的菜单恢复，恢复不会启用音源。
+
+麦克风测试最多录音 10 秒。录音仅保存在内存中，关闭“声音”窗口后删除。"""
+source_hash = "f9c1bfc58db14c644fc250cbe39864f2bf5efeed"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docSpeedFull]
+value = """
+下载、上传，以及有负载时的响应能力（RPM），由 macOS 自带的 networkQuality 对着苹果的服务器测出，上一次的结果留在面板里。
+
+• 怎么读 – ↓ 下载、↑ 上传.
+
+• 响应 – 满负载下网络每分钟能完成多少来回:低于 100 通话和串流会卡,800+ 极佳。见结果的悬停提示。
+
+• 数字为何波动 – 测试会拉起并行流，过程数字浮动，最终值是它稳定下来的容量。
+
+• 为何与 speedtest.net 不同 – hop 先测下载，再测上传，一次只测一个方向。speedtest.net 和其他面向用户的测速都是这样做的，这也是运营商所售卖的数字。hop 调用的系统工具在没有特别要求时会同时加压两个方向，因为它还要给出上面的 rpm：响应性问的是一条繁忙线路，而繁忙的线路两个方向都忙。家庭线路的上传是窄的一半，所以在下载全速占用时，上传会低两到三倍。两种测法都对，只是回答的问题不同。
+
+• 过期 – 超过 30 分钟(或换了 Wi-Fi)的结果会变淡:该重新测了。
+
+• 下载参考 – 10 Mbps 够浏览和听歌，25 够 HD 视频，50+ 够 4K 和快速下载应用，100+ 大文件不用等。
+
+• 上传参考 – 5 Mbps 撑得起共享屏幕的通话，10+ 够 HD 视频通话和云备份，25+ 直播和大文件上传无压力。
+
+• 线路快但 RPM 低 – RPM 量的是负载下的延迟，不是速度。「线路忙」指此刻有别的东西在用网：正在下载文件、云备份在跑、家里有人看流媒体。这些时刻路由器队列（bufferbloat）会积压数据包。0–100 –– 线路繁忙时通话声音断断续续、失真，网页要等几秒；100–400 – 负载下只有短暂卡顿；400–800 – 几乎感觉不到负载；800+ – 即使旁边挂着种子，通话依然顺滑。如果你很少让线路满载，低 RPM 不碍事；解法是带智能队列（SQM）的路由器。"""
+source_hash = "298a776703ffd67099931c5feba4e0febf47c521"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docTimerFull]
+value = """
+计时器和秒表：倒数任意时长，从预设里选或者自己输入，也能按 25/5 这样的节奏做工作与休息的循环。
+
+• 预设 – 5 和 15 是休息,25 番茄钟,45 学时,60 一小时,90 深度工作周期。自定义预设在设置里。
+
+• 拖动 – 用鼠标拖动数字:在小时上改小时,分钟上改分钟,秒上改秒。
+
+• 键入 – 点击数字组(时、分或秒),它变黄后直接输入:数字从右侧滑入。
+
+• 恢复 – 计时中点预设会保存当前计时;{sym:arrow.uturn.backward} 取回并继续。
+
+• 提醒 – 声音、横幅或静音:在设置里选择。
+
+• 秒表 – 预设右侧的 {sym:stopwatch} 图标切换为从零正计时:开始、暂停、重置操作相同,计时也显示在菜单栏。
+
+• 共用菜单栏 – 若同时还在记录某个任务,两个计时轮流占用那一行:各五秒,交接时淡入淡出,数字前的小符号说明这是谁的时间。从面板停掉的那个仍保留位置,不会留下空缺。
+
+• {sym:playpause} 控制键 – 两个大圆：play 开始或继续（结束后重新开始），暂停保持倒计时，停止回到设定时间。
+
+• ±5 – «min» 胶囊加减五分钟，运行中也可用。
+
+• 完成 – 提示音只响一次；数字继续闪烁作为提醒，直到你重置。点击数字让计时器回到设定时间。"""
+source_hash = "73944031cb7f627ac2dd0837599358995758f244"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docTodosFull]
+value = """
+要做的事都在一张清单里：每个任务下面可以写说明，提醒会在你定的日期和时间到达，并按你选的星期重复。
+
+• 添加 – 点击“新建任务”行并输入。回车添加任务，并把空白字段留给下一条；在空字段按回车即关闭；⌘ 回车添加任务并关闭。
+
+• 勾选 – 点击圆圈完成任务；已完成的任务会沉到底部，变暗并划线。取消勾选会把任务放回它在未完成任务中的位置。次日已完成的任务会离开列表，写入旁边的 todos-archive.json – 设置里可以保留它们。
+
+• 重新排序 – 拖动某一行重新排序；未完成与已完成各自在自己的分组内排序。
+
+• {sym:xmark} 删除 – 将指针悬停在某行上以显示 ✕，点击后确认；⌘ 点击则立即删除。
+
+• 可见行数 – 在设置中将列表限制为 3…15 行（默认 10）；超出上限时会滚动，添加行始终可见。
+
+• 打开任务 – 点按一行即可展开，该行仍留在卡片上方：圆圈、星标和铃铛都在原处。第一行是完整标题，下面是描述，再下面是图标。return 换行；折叠箭头、⌘ return 或 escape 收起卡片，垃圾桶删除任务。无需保存：无论以哪种方式离开，输入的内容都会保留。
+
+• 提醒 – 铃铛设定日期和时间，方块让它在你选的星期重复。到点会有带稍后和完成的横幅、提示音，以及菜单栏里的标记，每一项都可在设置中关闭。行内本身带一个铃铛：提醒还没到时是实心的，响过之后变成空心，在你看到之前一直闪烁。
+
+• 星标 – 标记重要：在卡片里点星标加上，在行内点星标取消。设置中可让加星的任务浮到顶部。"""
+source_hash = "6d976fbefb9adfe694bfd068b728689b6a837312"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docTorrentFull]
+value = """
+基于开源引擎的种子客户端：下载种子和磁力链接，显示速度、连接数和剩余时间，只取你要的那些文件。做种到分享率 1 会自动停下。
+
+• 添加 – 把 .torrent 拖到卡片上,粘贴 magnet 链接,或从磁盘打开 .torrent。把 Hop 设为 .torrent 文件和 magnet 链接的默认程序,它们就会直接从浏览器或 Finder 在这里打开。
+
+• 选择文件 – 添加窗口会列出里面的内容;勾选想要的文件(可一次全选或全不选)后确认。多文件的种子会展开成按文件的列表,可实时切换,每个都有自己的进度。
+
+• {sym:arrow.down.circle} 下载 – 行内显示百分比、大小、速度和剩余时间;只有真正在收字节时下载图标才点亮。{sym:pause.fill} 随时暂停和继续。
+
+• {sym:checkmark.circle.fill} 完成并做种 – 完成的种子会继续向他人做种(分享);暂停该行即停止,继续即再次分享。
+
+• 在 ratio 1.0 停止 – 默认关闭;在设置里打开后,一旦你上传的和下载的一样多,做种就会自动停止。
+
+• 速度限制 – 在设置里限制下载和上传速度(KB/s);0 表示不限。可在 KB/s 与 MB/s 之间切换字段。
+
+• 磁盘空间 – 开始下载前,会用目标卷的可用空间和所选文件比对;放不下就不会开始。
+
+• 文件去哪 – 下载文件夹(默认 下载,可在设置里更改)。单文件种子直接放进去;多文件的会得到以种子命名的子文件夹。完成行上的 {sym:folder} 会在 Finder 里显示它。
+
+• {sym:xmark} 移除 – 删除种子但把文件留在磁盘上,或连同已下载的文件一起删除。"""
+source_hash = "319b810b2536559b41950e4e528a287b71687337"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docTrackerFull]
+value = """
+按任务记录时间：新建任务，把任务归到项目里，统计每项花了多少时间——今天、本周和总计。任何一段时间之后都能修改或删除。
+
+• 今天 / 本周 / 总计 – 列表上方的开关决定所有数字对应哪段时间，项目一行显示其任务之和。
+
+• 项目 – 「新建项目」在添加行的右侧；把任务拖到项目上就放进去，项目折叠着也行，拖到下面就拿出来。删除项目会连同它的任务和时间一起删掉，并先询问。
+
+• 记录 – 展开任务就能看到它收集的每一段时间：可以改时长或改发生的时刻，补一段没人按开始的工作，也可以删掉某条。手动修正也在同一个列表里，所以每行加起来始终等于上面的总计。
+
+• 开始 / 暂停 / ✓ – 左侧的圆形按钮开始一项任务；多项任务可以同时计时，各算各的时间。从那一刻起，这一行数的是正在进行的这一段，从零开始，暂停只是把它按住，并不结束它。数字旁边的 ✓ 结束这一段：它攒下的时间留在记录里，行里重新显示所选区间的合计，下一次开始又从零数起。只要这一段还开着，数字就是它，所以改合计要等 ✓。
+
+• 在菜单栏里 – 正在计时的任务也会把时间显示在上面。若同时还开着计时器,两者轮流占用那一行,各五秒,数字前的小符号说明你看到的是谁的时间。
+
+• 重命名 – 双击名称即可修改。
+
+• 编辑时间 – 点击总时长可直接输入（时:分:秒、时:分，或仅分钟），或在其上拖动以每步 ±1 分钟微调；更改会作为一次修正保存。
+
+• 忘记停止了？ – 当一项任务运行超过 8 小时，其下方会出现一行温和的提醒，并带有停止按钮。
+
+• 重新排序 – 上下拖动某一行即可重新排序。
+
+• {sym:xmark} 删除 – 将指针悬停在某行上以显示 ✕，点击后确认。
+
+• 可见行数 – 在设置中将列表限制为 3…15 行（默认 10）；超出上限时会滚动，8 小时提醒始终固定可见。
+
+• 打开任务 – 点按一行即可展开：完整名称、你自己的描述，以及表示重要的星标。卡片里的垃圾桶删除任务；已经记过时间的任务会先询问。点击行内的星标即可取消标记。设置中可让加星的任务浮到顶部。"""
+source_hash = "c3282d8cd0e0d8bcfa006f15fccc2235b5293356"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docUninstallFull]
+value = """
+卸载一个应用时，连同它留下文件的三十来个位置一起清掉：缓存、偏好设置、容器、启动代理、日志、安装收据。也可以只做清理、不卸任何应用：按应用列出的缓存、早就删掉的程序留下的残渣、旧安装包和废纸篓，大的排在前面。所有东西都进废纸篓，弄错了只需还原。
+
+• {sym:trash} 卸载应用 – 把应用拖到这一行，或从已安装列表里挑一个；每一行都写着它有多大，应用本体和数据分开列出。会翻查大约三十处：application support、缓存、偏好设置与 byhost 偏好、容器与组容器、application scripts、保存的窗口状态、http storages、webkit、日志、崩溃报告、cookies、自动保存、launch agents 与 daemons、特权助手、各类插件、安装回执、共享文件夹。
+
+• 已经进了废纸篓的应用同样能认出来：标识符从废纸篓里的包中读取，或者从写着它名字的残留里推断。
+
+• 什么都不会被直接删除 – 一切先进废纸篓，所以出错的代价是恢复一次，而不是丢一个文件。碰不到的会连同原因列出：容器、自动保存和 cookies 需要完全磁盘访问权限，窗口会替你打开对应的系统设置面板。
+
+• {sym:sparkles} 清理缓存 – 同一个窗口，不卸载任何东西：所有占着缓存的应用，大的在前；留在下载、桌面和文稿里的安装包；多年前删掉的应用留下的数据；还有废纸篓和它的大小。一个勾选拿走一整节。
+
+• 它有意不碰的东西 – 缓存和数据挤在同一个文件夹里的容器，比如某个即时通讯的二十多 GB。哪一半可以丢，只有应用自己知道，所以它只列出大小，没有勾选框。"""
+source_hash = "9f704f7786a6d0a721d241172c3b2e738696212b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docVpnFull]
+value = """
+macOS 知道的每一个 vpn 配置都能在面板里切换：指示灯告诉你哪条隧道是通的，隧道在但没有流量时也会提醒。不用添加什么：凡是在系统设置里注册过的，无论出自哪家，都会自己出现在这里。
+
+• 开关 –– 直接在面板里连接和断开。隧道连通时指示灯为绿色；隧道虽然连着却什么也回不来时，指示灯变成橙色。
+
+• 名称是一个按钮：需要时打开该 vpn 自己的窗口（换国家、改设置），你关掉窗口后 hop 会把这个应用退出。连接不会断––隧道由系统维持，而不是应用。 这样客户端就不用为了一周碰两次的开关整天待在程序坞和菜单栏里。
+
+• 圆点 – 面板关着时，菜单栏说的是同一件事：有隧道连通时为绿色，有隧道什么也不通时为橙色。可以在设置里关掉，列表和开关照常工作。"""
+source_hash = "14e6b5246f3b2f48574ae59d626f6cc2f797ea6e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.docWindowsFull]
+value = """
+当前窗口可以吸附到二分之一、四分之一、三分之一、三分之二、居中或全屏：在面板里点一下，或按它自己的快捷键，就在窗口所在的那块屏幕上。
+
+按钮作用于最近活跃应用的窗口。首次使用时 macOS 会请求「辅助功能」权限 – 没有它无法移动其他应用的窗口。
+
+布局 – 在设置里:完整 3×6 网格,或六个常用区域的紧凑单行。
+
+如果窗口没有严丝合缝,是因为该应用有最小窗口尺寸,macOS 无法压得更小。
+
+• 图标 – 每个按钮都是一个迷你屏幕：填充部分就是窗口要去的位置。第一行是最常用的 – 半屏、居中、全屏。"""
+source_hash = "69ce2079f36aeed609f42c46b3e18a261af3d690"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.donateAction]
+value = "支持"
+source_hash = "5bdcd3c0d4d24ae3e71b3b452a024c6324c7e4bb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.donateBody]
+value = "你的支持将帮助 hop 开发新功能，让它越来越好"
+source_hash = "56b7429fac3176695334cad1f83c30fb86b3fff3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.donateTitle]
+value = "支持 hop"
+source_hash = "6a1c2a6a35ea3481d85e7cb37d5ffd94431bbd3c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.dragToSet]
+value = "‹ 拖动设定 ›"
+source_hash = "9cda68483f51125b66b31886a2fc1368f764b6ae"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.dressAddress]
+value = "网址"
+source_hash = "c662180230cad14787d4ab7e77aa08681ce783fa"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.dressBackground]
+value = "背景"
+source_hash = "248a20b62efba8f4303c75830c83230f1b088f1e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.dressBrowser]
+value = "浏览器窗框"
+source_hash = "57be8baac5fe2402b87e0fe5b9a84700084fb7da"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.dressCorners]
+value = "圆角"
+source_hash = "bcf24017d05fd45d65dc9e6d013485259e3224be"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.dressLabel]
+value = "画框"
+source_hash = "39d88b573c35d2ff144e946255bd2194366a771f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.dressOwn]
+value = "自定义颜色"
+source_hash = "1e934cb4a1b78aaf54cbbde66eab42d0739b40aa"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.dressOwnGradient]
+value = "自定义渐变"
+source_hash = "bcc1ac0ed59a4eef18338496c0b5f126cfa45782"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.dressPadding]
+value = "边距"
+source_hash = "dd4355d9d6a2995312181255c8360adb304d044d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.dressShadow]
+value = "阴影"
+source_hash = "ed9d3d832af899035363a69fd53cd3be8f71501c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.featureAppsDetail]
+value = "常用程序，一键可达"
+source_hash = "df96b4e36e7c3b8567859f374a9fad3beb95d8b2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.featureArchiveFormats]
+value = "zip · rar · 7z · tar.gz 等"
+source_hash = "1c95a24f209f18315eda08e3b02147f4133e24e2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.featureEnable]
+value = "启用"
+source_hash = "9905c33933602ae804e94f7731ecb5faaf4d6770"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.featureHide]
+value = "隐藏"
+source_hash = "93c8c96b46419d184755f7cd8f257fd048d73e0d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.featureModulesBody]
+value = "勾选你想立刻出现在面板里的模块。"
+source_hash = "22347d287921cca7e54869050156a5dd19df2586"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.featureModulesConverter]
+value = "转换器现在也支持 md 文件 – 转换为 pdf 和 docx。"
+source_hash = "8f92b1260eefc4518c8640a0e3a515fc227b31be"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.featureModulesTitle]
+value = "新模块"
+source_hash = "8a01ccb4e1073135b13a7a6ad2edbfae428bfab2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.featureNewBadge]
+value = "新"
+source_hash = "c2a6b03f190dfb2b4aa91f8af8d477a9bc3401dc"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.featurePrompterTitle]
+value = "新模块：提词器"
+source_hash = "9cf76d4604fb419e20949e299d46579965b90442"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.featureSave]
+value = "保存"
+source_hash = "13a4a11319d31c1b323d5774f44240a9ffc984d0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.featureShowHere]
+value = "在面板中显示"
+source_hash = "d26c92356fbdfce0e25f0aacead733a908c66fc4"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.featureTorrentBody]
+value = "在 Hop 里直接下载 .torrent 文件和 magnet 链接"
+source_hash = "62741838bc8f2c1c25574303d8f4ccb8ba92adcc"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.featureTorrentTitle]
+value = "种子"
+source_hash = "9c51d50c90ab1a7a262490d7566d85be60c104d3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.featureTry]
+value = "试试"
+source_hash = "0aa14a4d2b59ca5f08bd5a14a19d42d7565a5306"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.featureUninstallDetail]
+value = "把应用连同它散落在二十多处的数据和缓存一起卸载，也能只清理缓存、安装包和残留而不卸载任何东西"
+source_hash = "66b5ecde01986402eaa38edcd4d5ab381dc9e73a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.fieldCommit]
+value = "保存"
+source_hash = "13a4a11319d31c1b323d5774f44240a9ffc984d0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.groupAppearance]
+value = "外观"
+source_hash = "85a7b4e8d512e9696237c4a7690cbe5d9a0bf323"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.guideLink]
+value = "详细说明"
+source_hash = "7c2f53fb4b0b06755437161b55b34d7e7b9a5e4e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.guideSearchEmpty]
+value = "手册中无匹配内容 — 请尝试其他词汇"
+source_hash = "bc16e42ef95aaa82dd737d89b4e5697c5de46984"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.guideSearchPlaceholder]
+value = "搜索手册"
+source_hash = "eb60428c0210ea66d85f7fc0ca0041c37a9b9bf6"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.guideTab]
+value = "使用手册"
+source_hash = "729eba63e813a11af5ba850e67dadb43e07f8c7e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hardwareApprovalHint]
+value = "在登录项与扩展中允许 Hop，然后返回此处。"
+source_hash = "5895ba1d152aada20dcbff8800fee3521be1869b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hardwareApprove]
+value = "打开设置"
+source_hash = "b32422ef634054bb9ac5887d995fbacc4169194c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hardwareBattery]
+value = "已停止：电量降至 10%。"
+source_hash = "fb462ff8c7429586a9a8d359479871d869cf43cf"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hardwareConnection]
+value = "风扇与合盖运行服务未响应。"
+source_hash = "17b693159ac3528a3ca0b0c973a02e97b53817de"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hardwareExpired]
+value = "已停止：会话已结束。"
+source_hash = "6b5c10600ae748004faac718fe7973d63120cb2d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hardwareFailure]
+value = "更改失败。请检查服务后重试。"
+source_hash = "49dbd89cd7bfb2e7602491f38700910e9a8fe55c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hardwareHeartbeat]
+value = "已停止：应用无响应。"
+source_hash = "d2470aa1ce754d0cfccdf21f5166e835130c73fb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hardwareInstall]
+value = "安装服务"
+source_hash = "d3e87c560c5bdecb933e2cbca1f3eda19890016a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hardwareInstallHint]
+value = "经管理员授权的服务控制风扇并保护合盖运行。"
+source_hash = "603494492382ecf924ca7581ef4551a2227aa09e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hardwareReconnect]
+value = "重新连接"
+source_hash = "4804f693a4525040addff5885d0281ff1dd03822"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hardwareRemove]
+value = "移除服务"
+source_hash = "0f92ebf005b00ba3072aa3bee01a310b4afd1be1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hardwareSensor]
+value = "已停止：温度传感器不可用。"
+source_hash = "3b0d474367a25995b3fdfb992084f350d5832122"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hardwareSignedRequired]
+value = "该服务需要签名的 Hop 版本。"
+source_hash = "e085c24b868c8fe02ccab2c199d9321714f770ea"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hardwareThermal]
+value = "已停止：macOS 报告严重温度压力。"
+source_hash = "b81fc6dbc0a5c256179297871ff4caded7c061dc"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hardwareUnsupported]
+value = "此 Mac 不支持风扇控制。"
+source_hash = "2e417a07c7aa38d26ca507d57bdca45e6bc643fb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hkAnnotatePass]
+value = "绘制：点击穿透到下方应用"
+source_hash = "7275fa53a6b384d5c81d14bcd09956d962c52b73"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hkAwake]
+value = "防休眠开/关"
+source_hash = "252e9349a27689bb04d9e6cfac6c1c0e8237eab0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hkColor]
+value = "取色器"
+source_hash = "a8226c9c3ff0b41cd8b48f82e9c17875ddef721f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hkDisable]
+value = "停用快捷键"
+source_hash = "6f2f10bf64e6d03f5394265b98649dd6217a8345"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hkPanel]
+value = "显示面板"
+source_hash = "c48eba67373b29ac9bbeb967f8c5402920f91dc6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hkRecord]
+value = "按下组合键…"
+source_hash = "fdf2ca05029cb877680958058eaf1501c2313d80"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hkShotRepeat]
+value = "截取与上次相同的区域"
+source_hash = "4be65dec5860d6bbc63df9af0b2cc5858afcb73f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hkShotScreen]
+value = "整个屏幕截图"
+source_hash = "302db3206d20d8c787f46c5d951eb080b0816d2d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hkShotWindow]
+value = "窗口截图"
+source_hash = "1a7c5b69c95b90189c60903e72a6391d240d57d1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hkTaken]
+value = "快捷键已被占用"
+source_hash = "5c64870012dd35a25ecff8ff588f9ea899b7b63a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hkTimer]
+value = "计时器：开始/暂停"
+source_hash = "81bc66c9df0bd751c5eb3697478211863a7c4951"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.holdDrawColour]
+value = "颜色"
+source_hash = "79d41a47e8fec55856a6a6c5ba53c2462be4852e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.holdDrawLabel]
+value = "按住时绘图"
+source_hash = "1423a1ff517a0b49cec126d29700962c5c41e3a5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.hotkeysLabel]
+value = "快捷键"
+source_hash = "12bd6d255073c0ee932694ba35d4e2ee8c523015"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.keylockBody]
+value = """
+锁定期间所有按键都不会响应。
+用鼠标点击下方的「完成」。"""
+source_hash = "34ae26a7297e2ce2a40bb3d306ea7cf67076db14"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.keylockBroken]
+value = "macOS 关掉了锁定，而且它没能保持开启，所以按键又能用了。"
+source_hash = "3a0bf7fe95838d189163caa05030c8019b9143c2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.keylockChord]
+value = "或按住 esc + shift 五秒"
+source_hash = "c3b25a75d99a9ce3295565bf06ce6fd4037415d3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.keylockDone]
+value = "完成"
+source_hash = "e5fd9cfe0e8039111d54b588e77b2bb0cad41c3a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.keylockLabel]
+value = "键盘锁定"
+source_hash = "86b3c275711761be3d0de494a812bab4c3a4411a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.keylockSecondsUnit]
+value = "秒"
+source_hash = "a0f1490a20d0211c997b44bc357e1972deab8ae3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.keylockStart]
+value = "锁定"
+source_hash = "e117797422d35ce52f036963c7e9603e9955b5c7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.keylockStop]
+value = "解锁"
+source_hash = "8ec4981102569463be3512984154c66c098b92c5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.keylockTitle]
+value = "键盘已锁定"
+source_hash = "4d20d04ad020cbb69812bab0e39e093f4bd725b7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.language]
+value = "语言"
+source_hash = "e11523c5ff23fc1600aca2d8ee5adb542c5ce4b3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.languageAuto]
+value = "系统"
+source_hash = "317f1e761f2faa8da781a4762b9dcc2c5cad209a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.launchAtLogin]
+value = "登录时启动"
+source_hash = "ee87e5db5956cd88629f69dbcf08b719cbc404cb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.legendDown]
+value = "下载"
+source_hash = "817248fb77fb5c2cef3f2c732ad257cb1fb9c5e4"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.legendLoad]
+value = "负载"
+source_hash = "5dbc716c4600097b85b9e51d6aeb77a4363b03ed"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.legendMemShare]
+value = "已用"
+source_hash = "192a56759d36454cc0b8c812e31845e9ed10b130"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.legendNow]
+value = "现在"
+source_hash = "c9bc849a968f2432684aca234f30596c5a91654f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.legendTemp]
+value = "温度"
+source_hash = "d969831eb8a99cff8c02e681f43289e5d3d69664"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.legendUp]
+value = "上传"
+source_hash = "bb73aaafa1596e5425dc514a361ad4ef658f2758"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.markImage]
+value = "图片"
+source_hash = "0e76292794888d4f1fa75fb3aff4ca27c58f56a6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.markLabel]
+value = "水印"
+source_hash = "0d6671ea2f5d5f8eccbe965f03ccb891a9e6640d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.markOpacity]
+value = "不透明度"
+source_hash = "4546f429052ef53e58284834db4fffb7bd2975fd"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.markSize]
+value = "大小"
+source_hash = "89368e1d68015693ab48ee189d0632cb5d6edfb3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.markSlant]
+value = "倾斜"
+source_hash = "8441e3f7413aae218e0e0fdca3b96def2edd604f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.markSpot]
+value = "位置"
+source_hash = "9da8f1fa7d3a9fd015ae3c831a765e25ae03e4d7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.markSpread]
+value = "间隔"
+source_hash = "b107bd2c9fddb56e3690c662547d62cdff4d5a7c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.markText]
+value = "文字"
+source_hash = "372ea08cab33e71c02c651dbc83a474d32c676ea"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.markTiled]
+value = "平铺"
+source_hash = "f755ffbe96717ccb349b47345752e6b2b14e741e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.memPressureNote]
+value = "内存：macOS 自己的内存压力信号也会给这一行上色，取两者中更严重的"
+source_hash = "a5bd6d45e2da84cabd9ad8f645ef5d112ae629ed"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.menuBarCountdown]
+value = "菜单栏显示计时器倒计时"
+source_hash = "a6d45b91142fba0e94f3534225e1fb9f584f21c0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.menuBarIconOnly]
+value = "菜单栏仅显示 Hop 图标"
+source_hash = "7b75f4e3a16f7354f8c941980401a5d358cebd19"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.menuCloseWindows]
+value = "关闭窗口"
+source_hash = "2e97f8eee74939a3ce345308aca091f1fac292f7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.menuDisableAwake]
+value = "关闭防休眠"
+source_hash = "873231e398943ba57ad6e84c2f8d0e463c99cd12"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.menuOpen]
+value = "打开"
+source_hash = "5fc7e38bffe00ca46add89145464a2eaf759d5c2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.menuQuit]
+value = "退出"
+source_hash = "f59118712ff45e3f8132cdd3ecfcfc6d3d2fa490"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.menuShareHop]
+value = "分享 hop…"
+source_hash = "a2d9eeb85de0742230296abb012dce141c077e27"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.menuStopStopwatch]
+value = "停止秒表"
+source_hash = "38f007d9bc9d37da402b8692b8029eb9c72310a9"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.menuStopTimer]
+value = "停止计时器"
+source_hash = "f71a5b9ad99544c29ec987a0ac4944ab0508d891"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.minUnit]
+value = "分"
+source_hash = "b6c935d4f3c7b220fa038613a1f9c1b56b255a86"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkArrow]
+value = "箭头"
+source_hash = "39a531d92bbe1cfd6268cd99d999880c84640b1d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkBlur]
+value = "模糊"
+source_hash = "a9b74ac8513ee8b5afb229690237d3f48d34d22d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkCopyFailed]
+value = "未复制"
+source_hash = "d6a0d9f74964a2af4e83e74b57caa68fd0abaed5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkCrop]
+value = "裁剪"
+source_hash = "ad2b6e09a5c3d48c625b57a6aa00128e1cf2377e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoArrow]
+value = "指向某处"
+source_hash = "1f7991f0a1b33b0885093d326cb7a1aed3a94192"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoBlur]
+value = "遮住覆盖的内容"
+source_hash = "bcd2e38a44bbaca4d5336058c7cb314eb9708587"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoClear]
+value = "一次清除所有标记"
+source_hash = "4a72f600caa3a1b80e5d8dc9602b6d5d206c5bbb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoColour]
+value = "工具画线的颜色"
+source_hash = "2ab690c750cff2a550758de75dc22cddda754a78"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoCopy]
+value = "把图片放进剪贴板"
+source_hash = "ab57a9eabf89a6c313f18db8287f70b764e8f929"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoCrop]
+value = "裁剪图片"
+source_hash = "024165c23f6af860bfa906e2cfbce5f3852ab4ae"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoCursor]
+value = "交回屏幕：点击重新进入应用"
+source_hash = "bc118041ce3da9db01bdc811adbe7c447fbd72f0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoDraw]
+value = "接管屏幕：点击用来画"
+source_hash = "056fb3f9c122e2f8946e3dea3e7b1e213349acf0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoEraser]
+value = "擦掉标记"
+source_hash = "1ae3a6ae06dbe29ce8ebf5df5a3c1ea8436b3cbe"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoFading]
+value = "会自行消失的墨迹"
+source_hash = "080e115adf2867df1bc30931b8479fe8d2f8ebd5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoLine]
+value = "一条直线"
+source_hash = "2b53f17ccaec3928ea032f53a0df8dc49c1c7e1d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoMagnifier]
+value = "覆盖处的放大镜"
+source_hash = "3f30c5b1f3f5ef526935fe863ca9e62d1c7a987c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoMarker]
+value = "宽而半透明的笔画"
+source_hash = "000e873a49c84256d3da10fbfa0a0f579c0dfa87"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoOval]
+value = "圈住某物"
+source_hash = "6f3359fb7eb38b0bc26b05c5b6a5fdba58615e6c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoPencil]
+value = "自由手绘"
+source_hash = "ecf612559754f9e295c207b5560f7b24dcbb2183"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoRect]
+value = "框住某物"
+source_hash = "2b0aefb52e71fda3e3e59655daded7f00356fa93"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoRedo]
+value = "把撤销的放回来"
+source_hash = "113568de97c0d247f3d8c8e795738c879df31c6b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoSave]
+value = "把图片保存到硬盘"
+source_hash = "4035c49f02255ac6d535a16b56a3ca4189054d89"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoSelect]
+value = "选取标记：移动、缩放、删除"
+source_hash = "f2185027c040cab6e63c26a4b469b77e4d2c116d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoSteps]
+value = "编号圆圈，点一次加一个"
+source_hash = "b8ef518b843dad68b52d02420031a6aba2c94d3e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoText]
+value = "在点击处写字"
+source_hash = "7655fcb10afd9eff543e729648180922655a0308"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoUndo]
+value = "撤销最后一个标记"
+source_hash = "9d40849e3f4ce84af8e3082eae20b9d9925de52c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkDoWidth]
+value = "工具画线的粗细"
+source_hash = "afba36163bee1dbe1b8109d61d5d032bcf125a2c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkEraser]
+value = "橡皮"
+source_hash = "fd761b6e2ada5dbe995912daf2eeb7d503f94298"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkFading]
+value = "消失墨迹"
+source_hash = "6094bd7b90cbe9ea739caf768a77db95a061d811"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkFold]
+value = "收起面板"
+source_hash = "81047807ce75f3446f1152e9f2060510026bbbd5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkLine]
+value = "直线"
+source_hash = "264f39cab871e4cfd65b3a002f7255888bb5ed97"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkMagnifier]
+value = "放大镜"
+source_hash = "87b96748f7e6a051fda80038b40a5b3b6a05dba4"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkMarker]
+value = "荧光笔"
+source_hash = "af764f988057e4e1486d7b7d9d555715df9f942a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkOval]
+value = "椭圆"
+source_hash = "181b45bdf7b262b55379b675b2742aa23591e1d1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkPencil]
+value = "铅笔"
+source_hash = "d2fc512490a15036460b5489401439d6da5407fa"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkPressAgain]
+value = "再按一次打开设置"
+source_hash = "5c9dce9a793fca702aa24473efb0e4ed50a18dcb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkRect]
+value = "矩形"
+source_hash = "bf945223e89cce48dcfe24ca3d2596a85d6a90cc"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkRedo]
+value = "重做"
+source_hash = "4d64c2287901f3bbbfe4054df3721517c5bb6e82"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkSaveFailed]
+value = "未保存"
+source_hash = "28f3bc79bcab8ff06878292e31faac115cb7d1bc"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkSaved]
+value = "已保存"
+source_hash = "c75c31dffb082ca7bb0e1f2fc12f0461cbd1fc9c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkSelect]
+value = "选择"
+source_hash = "81448fe273247b533b9f018e96c158cab7901247"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkSteps]
+value = "步骤"
+source_hash = "6578912eabc4ebb2adc8227a6f64b4aff57456fa"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkText]
+value = "文字"
+source_hash = "372ea08cab33e71c02c651dbc83a474d32c676ea"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkUndo]
+value = "撤销"
+source_hash = "5c6fa26f4938297f3faec24b512673f0ba5875d3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkUnfold]
+value = "展开面板"
+source_hash = "dac7b3bd038b31c2a6d9f6a239205b713c851589"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.mkWidth]
+value = "粗细"
+source_hash = "70bec8a9bf5ecd2e6b37316e112b3f4c615ad4d3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.moduleDisable]
+value = "关闭模块"
+source_hash = "678850d04adc6d4df7c5fb1dd63b143ba6ad8922"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.moduleEnable]
+value = "启用模块"
+source_hash = "87224a30c2189026fbd0ea2f5dc3154d0758bc3b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.moduleHowTitle]
+value = "如何使用"
+source_hash = "b0fee7ae1132cac2870617775a15a448d474838c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.moduleMoveTo]
+value = "把模块移到标签页"
+source_hash = "129841b00480b0ebe7bf7a9e3ecdfe14f62089af"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.moduleOffAwake]
+value = "正在阻止睡眠 – 关闭后 Mac 可以重新进入睡眠"
+source_hash = "33e735e00b09b5242cbaa778c66723b41895520c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.moduleOffCountdown]
+value = "计时器正在运行 – 关闭后倒计时会停止"
+source_hash = "23654a9a36b3ae0b8ad3bf70858b4ddf279384e8"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.moduleOffJob]
+value = "有任务正在处理 – 它仍会在自己的窗口中完成"
+source_hash = "fd3831ced8f1dd0497a4b28803d20a67ef02c10f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.moduleOffReminders]
+value = "已设置提醒 – 关闭后提醒不会再响"
+source_hash = "ebac50749ea591fe7f9b08cb217204f89a35149c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.moduleOffTorrent]
+value = "正在下载 – 关闭后会暂停，并且不会自动继续"
+source_hash = "0be4bba903d7a6c3701b76b9710580e7d0f69c3b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.moduleOffTracker]
+value = "任务正在计时 – 关闭后当前时段会记入历史"
+source_hash = "3d654ed6a8aef2c8dfe03106c4701cbe116046f6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.moduleTurnOff]
+value = "关闭"
+source_hash = "ff5e957e94bc46dab9d4d7ba1eb3edc4f2062a39"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.modulesLabel]
+value = "模块"
+source_hash = "4580485d482a9037af94f68af98adf23819cbdf4"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.modulesTableHint]
+value = "电源按钮用于关闭模块：它保留原位，停止运行并从面板中消失。拖动列可重排标签页，拖动模块可在列之间或列内移动。"
+source_hash = "9438ae8c65614114644541a8d4cf6f98985913e8"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.monitorColorLabel]
+value = "彩色高亮"
+source_hash = "ae28024d24005f9a08576384016e664dfbfe15de"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.monitorDetailedLabel]
+value = "详细监控（图表）"
+source_hash = "15ff88b84e8f8fa08c91238b42ceae6be163be0b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.monitorWindowLabel]
+value = "图表时间窗"
+source_hash = "27886a70800b2ba4faf81bac1ebaa4540a7b390e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.muteAllLabel]
+value = "应用声音"
+source_hash = "03067e101a91ec1371bc9372deddbeac9cf9ca2e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.muteAllNote]
+value = "通知仍会有声音（若已开启）"
+source_hash = "baed02992812fddaed77355780d0bea74ce14130"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkAdd]
+value = "添加"
+source_hash = "58d1bbce297de3c304a9fefc3b483181872a5c6b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkAddRule]
+value = "添加规则"
+source_hash = "22eb98a3af72555c745e82a45e210564421923ec"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkAddTitle]
+value = "新规则"
+source_hash = "0b13a685e4942b88922bda008064c3acb653fa31"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkAddressHint]
+value = "例如 license.example.com，留空表示整个程序"
+source_hash = "4ce5b17ae7ef764063f3c89944fa778721b2562d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkAddressesCount]
+value = "地址：%d"
+source_hash = "cdb654a4d5c2297da64c6fc069bf4077266758c5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkAllow]
+value = "允许"
+source_hash = "6452e7c5a42f97b00af1a210afc7d4de315e57ec"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkAllowAddress]
+value = "允许这个地址"
+source_hash = "2000ac3ab4853b96ae43b0849bffa889ff22a8c1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkAllowProgram]
+value = "允许这个程序联网"
+source_hash = "137ee2e734b28e1af17d71c3df18a90e9c95af73"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkAllowed]
+value = "已允许"
+source_hash = "c3de44d531c00ca3e0383de27927f390a0f419ac"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkAnyProgram]
+value = "所有程序"
+source_hash = "f36a16c388451fde1151a17feb44098549ff711e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkAskMore]
+value = "还在等待：%d"
+source_hash = "899ad1bf1ddf19fe2685eecc87116cf4a7f70686"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkAskWholeProgram]
+value = "对这个程序的所有地址"
+source_hash = "cdd495cbceba597bb6603a8f1a1abdbb75e72420"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkBlock]
+value = "拦截"
+source_hash = "0214b4b355d11ca8f2ce45a968c264651bdfbf83"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkBlockAddress]
+value = "拦截这个地址"
+source_hash = "cc911a4df7aba0709646ee64c88008ca1a134611"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkBlockProgram]
+value = "切断这个程序的网络"
+source_hash = "5ba3521bdb10adadbc5607c07d935a1b82918926"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkBlocked]
+value = "已拦截"
+source_hash = "df88b84d816d3358b3793a61b73d80e93913e627"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkChooseApp]
+value = "选择程序…"
+source_hash = "6979a31a8dda65259ee3d50de53aac4380b392dd"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkEmpty]
+value = "还没有连接。打开过滤器，照常使用 Mac：每个联网的程序都会出现在这里"
+source_hash = "8a6dbc78f928be7c4298ca02d11cec1bdc0aa08d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkExport]
+value = "将规则存为文件…"
+source_hash = "56e8123111d12db32cbcee25b40d8affc73790bd"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkFailed]
+value = "过滤器未能启动"
+source_hash = "fead6d4e4d9c3927c862a9b5f853f3599a11b02e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkFilterAll]
+value = "全部"
+source_hash = "d87c448044defb778f33158d8ccf94a20531d600"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkFilterBlocked]
+value = "已拦截"
+source_hash = "df88b84d816d3358b3793a61b73d80e93913e627"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkFilterHelp]
+value = "开启时规则生效，关闭时全部放行"
+source_hash = "b83542bed96b23f93389c148e60618be2f3607c6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkFilterIsOff]
+value = "过滤已关闭"
+source_hash = "2c01327a998548716685165ca1924a7862ef0a01"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkFilterRecent]
+value = "最近一小时"
+source_hash = "580ee57e8dd949ed44103765b8e41cfa0733351b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkFilterSwitch]
+value = "过滤器"
+source_hash = "4bb4ca75941b7bbc5bc6a12be44b22fc9c8d234e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkFollowProgram]
+value = "重新跟随程序的开关"
+source_hash = "919e8686580e450627b6f13fde9355d428a2cfd2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkFollowShort]
+value = "跟随程序"
+source_hash = "824efe91ac5d71830bfca07561bc5d327361463e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkImport]
+value = "从文件载入规则…"
+source_hash = "ec503917301db4b9fc253649f693103ad0c3f9ef"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkImportEmpty]
+value = "文件中没有找到规则"
+source_hash = "f145cddb5ca969a5e240cbf85dbc98523b6f2e94"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkImported]
+value = "已添加规则：%d"
+source_hash = "df0a42542b9c8befa98cec4973dd640484d3317d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkInstalling]
+value = "正在安装过滤器…"
+source_hash = "2f64e0113684dcb3b88f67fa5c00453e5919d502"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkLabel]
+value = "流量拦截"
+source_hash = "4406edaa5bc591e0ec12426563b0e12116b141a2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkNeedsApproval]
+value = "需要授权"
+source_hash = "e0c3e24048debe3aed17344e1fd5c4c57abfb47c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkNothingFound]
+value = "没有匹配项"
+source_hash = "90226a1418b7b508766c0dcbd18eb7b87205b182"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkOffAllowsAll]
+value = "过滤器已关闭：所有程序都能联网，规则在开启后生效"
+source_hash = "5947f1254e3e056faa6e31758c7a4f5b27aee5ae"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkOpenSettings]
+value = "打开系统设置"
+source_hash = "90e2a0d899b18de76b1056f716132d0ad7a9ee41"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkOpenWindow]
+value = "打开程序列表"
+source_hash = "b1f607bfe4e61b4dc74345f745561ac5d0eedf90"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkRemoveRule]
+value = "移除"
+source_hash = "db99845855b2ecbfecca9a095062b96c3e27703f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkRuleAddress]
+value = "地址"
+source_hash = "c662180230cad14787d4ab7e77aa08681ce783fa"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkRuleProgram]
+value = "程序"
+source_hash = "81d9aeea0e1a408d65b6660a176c5de83dc98e7b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkRuleWhat]
+value = "操作"
+source_hash = "4a89f88f705629cef7e1ba9a26c6da3a12e5ce08"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkRulesCount]
+value = "拦截：%d"
+source_hash = "84305099199cc9fee0754eb10ba4f61cfd237ba4"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkSearch]
+value = "搜索程序和地址"
+source_hash = "62b0e12b37367c7e742d5e4ac45f2bc8d35a4d1c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkSectionAny]
+value = "对所有程序"
+source_hash = "a8209777e20efcc0a36503182992018c6b363bab"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkSectionOthers]
+value = "尚未联网"
+source_hash = "e1a8cad3b7b6e86d5a64b9e4a661a57219774b55"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkSectionSeen]
+value = "已联网"
+source_hash = "c037c4d8d51a683f35ddf305485d9d038ea4de16"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkSetupTitle]
+value = "允许网络过滤器"
+source_hash = "dba2b5c60ae769b2443dffc77e7874ce9f4b3c32"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkSortAppearance]
+value = "按出现顺序"
+source_hash = "4b2cc125b31885b414b608b50affa124de5f66e4"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkSortName]
+value = "按名称"
+source_hash = "2c5bb516b1987dabf813c98e4515eda07d81aaa5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkSortRecent]
+value = "最近的在前"
+source_hash = "54e2eb8e99353317b44a3ac3d3ad1c0a3b7dbc18"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkSortTitle]
+value = "排序"
+source_hash = "98c4b8f6e2d770a0f2b54233669d65ff6eddc472"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkStepAllow]
+value = "打开 %@ 并点按允许"
+source_hash = "25295cb2e53781df6fdc85650e8e48fc1554c0b5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkStepOpen]
+value = "打开系统设置"
+source_hash = "90e2a0d899b18de76b1056f716132d0ad7a9ee41"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkStepPath]
+value = "通用 → 登录项与扩展 → 网络扩展"
+source_hash = "8924e3dc75ed224836cdcefe48564135046a6b17"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkStopped]
+value = "网络过滤器已停止"
+source_hash = "e10b7b0ac43ef202ef7653777981fd97216f58d6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.networkSwitchOn]
+value = "打开过滤器"
+source_hash = "0128559d9dc4b511b7eb617491a20514d711155e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news110Lock]
+value = "键盘锁会验证按键是否真的静默，权限丢失不再无声无息"
+source_hash = "f6c36ed55d2b9c128a449922c59e0c4fe033fdd1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news110Permissions]
+value = "hop 现在有了 apple 许可，而 macos 把权限绑定在签名上 – 旧的权限已清空，请重新逐个授予"
+source_hash = "985acc4ef3d10ab8dec18ef68181bd593fff6d9d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news110Settings]
+value = "设置变成带侧边栏的窗口，每个模块都有自己的页面"
+source_hash = "b90ed5459e85bbffe6d18104f49379a581bf38ab"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news191Permissions]
+value = "对 macos 来说新签名就是新应用：之前授予 hop 的权限都清空了，需要时它会重新申请"
+source_hash = "14b783e95c5e968f039393669245d81e8d8212e2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news191Signed]
+value = "hop 已用 apple developer id 签名并通过 apple 公证 – macos 现在直接打开，不再弹出安全警告"
+source_hash = "f66924fd51287aa93be837ceef72bf6890bb94f6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news19IWork]
+value = "pages、numbers 和 keynote – 一批文件可导出为 pdf、docx、xlsx 或 pptx"
+source_hash = "4e89dfce41688b6cb341c4a41a67be8bec1a0059"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news19Presets]
+value = "转换器里的预设 – reels、feed、tiktok、shorts 和 youtube 自动设定画幅与质量"
+source_hash = "b96c37c3c7d67a05ad891e7b69f7ca9398c534da"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news19Remux]
+value = "mkv 和 webm – 先重新封装成 mp4，再和其他文件一样转换"
+source_hash = "1fd77292c20e1d9abb9b61be763c6fe30ef27332"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news19Tracker]
+value = "计时器里的项目与历史 – 任务可以归入项目，每个任务的时间片段都能查看和修改"
+source_hash = "dcc56ce1364d87e2ab3b325bd66e6dcf4f99b6e5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news19Vpn]
+value = "vpn – 连接状态同步更快，图标上的圆点随之更新"
+source_hash = "dc1bf25f0f246cb12c57a69e3b5d260fe41d19a8"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news20Adds]
+value = "转换器现在还能处理 html 文件和网页地址，跟踪器可以同时计算多个任务的时间"
+source_hash = "1f561bfe0d9672573abb543e00ff4881d8d4b46c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news20Ahead]
+value = "2.0 是一大步，后面还有：两个新模块已在开发中"
+source_hash = "18fbfef6053bbb85f3cda06f6a52bd233eb9102b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news20Lighter]
+value = "hop 运行更高效，对机器也更省"
+source_hash = "3b6a22506a8eb88b49d7e1655038b62f2fc76fad"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news211Hold]
+value = "按住 fn ⌃即可直接在屏幕上绘图，松开后笔迹淡出。按键、颜色和粗细可在设置中更改"
+source_hash = "76292789ddae107680029cb020146b46eb23a946"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news21Draw]
+value = "在屏幕上直接作画：一边讲给对面听，一边在实时画面上指出每一处"
+source_hash = "033f8daad50af59893d73590642cceb3e5e79f03"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news21More]
+value = "新增语言：塞尔维亚语、阿拉伯语、希伯来语、波斯语和乌尔都语"
+source_hash = "9af5e4de3be3022b1a59da6e49a8f18c439fe893"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news21Shot]
+value = "带编辑器的截图：写标注、画图形、加放大镜、盖水印，然后复制或保存"
+source_hash = "d9750316cf30f7c14afb7db20ac9be048bde4e00"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news22Mac27]
+value = "hop 已适配 macOS 27"
+source_hash = "61dc20954bc738b2d9717f82f140083682755e81"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news22More]
+value = "以及其他小改进"
+source_hash = "ce41a61ecef79af3cfe8290b485d817710b7f1e2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news22Network]
+value = "新模块“流量拦截”：看清哪些程序在联网、连到哪里，一键切断任何一个"
+source_hash = "c13ab75ee6f8f9810e74cbbdfcd9eaa7a982702f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news23Clipboard]
+value = "剪贴板：右键点击条目即可存为文件"
+source_hash = "29e0f7959125c043e315c14d87b5e5ceb991e4df"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news23Leftovers]
+value = "hop 会找到并清除未完全删除的应用留下的残留"
+source_hash = "42918c93df07cd3a88aff5c365238acf23e0b895"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news23Mac]
+value = "macOS 27：兼容性改进"
+source_hash = "f6b91e23ae5a2b3667b29a80457eaf0aafb60975"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news23More]
+value = "其他错误修复与改进"
+source_hash = "cf03dacde6080686a04d934c13c27881ab65fb3b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news24AI]
+value = "AI：任务、计时器和时间记录，执行操作前需确认"
+source_hash = "8584aecd1fa21aed123806b2a46f4029dfe56745"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news24Icon]
+value = "菜单栏：仅显示 Hop 图标，隐藏指示标记和倒计时"
+source_hash = "08747e404d312092f9d989d47aec4de5f230b5f2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news24Mixer]
+value = "音频混音器：分别设置应用输出和音量；将麦克风和应用音频合并为一个 Hop Mix 输入"
+source_hash = "ee377365cf02917d8c3bf5387ea2e6530bd91b8b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news24Torrents]
+value = "种子：从列表移除、同时删除原始 .torrent 文件，或删除包括已下载文件在内的全部内容"
+source_hash = "546adb3a3e351ecd29fdfd469ed222895601c4c7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.news24Windows]
+value = "从 Dock 关闭窗口后，Hop 仍在菜单栏运行"
+source_hash = "16dd96211b555b0d090e95eff4262ee3aefc3f63"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.newsAllReleases]
+value = "全部版本"
+source_hash = "63f772fe57389e36d8aa366bf74d60362b3c7320"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.newsDisableNetwork]
+value = "关闭"
+source_hash = "08a500a72516861ae3c4fc51db7f00d805bcc3af"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.newsEnableNetwork]
+value = "打开"
+source_hash = "59e6076ba63356e1c7b74a09c339ed7ddbd8503a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.newsGotIt]
+value = "好"
+source_hash = "8fdb7e2fa84f4faf0d9b92f466df424ec47a165b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.newsMore]
+value = "更新内容"
+source_hash = "05f39e0a8f624bf070dbf8b22e3405b125d5e0dd"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.newsNotNow]
+value = "以后再说"
+source_hash = "81a1064e8992fd79f542bcb78d02b8c61a3bede4"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.notifBody]
+value = "计时结束"
+source_hash = "a594fc4e88a6860e7782f059d141ef7b85f5d80c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.notifTitle]
+value = "时间到"
+source_hash = "337853b41d680a9627ea9e3071b38287c85b9f6b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.notifTorrentDownloaded]
+value = "已下载 %@"
+source_hash = "02d532992ed32a00a5c9bca5a586c6eac522add2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.notifTorrentDownloadedSeeding]
+value = "已下载 %@ · 继续做种"
+source_hash = "2b2332d3d6e3398133cec8e0dcef9210a05c330f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.notifTorrentSeedingFinished]
+value = "做种结束 · 已回传 %@"
+source_hash = "3cb7271eff87ead5a3da6426ebe045e9a33b5846"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.ocrCopied]
+value = "已复制"
+source_hash = "3b3488380c9f9d375d64c00829ebfca68fb613e3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.ocrFailed]
+value = "没成功"
+source_hash = "fd256870a232b536a44a897c13bcfef434191cb3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.ocrHint]
+value = "文字或二维码"
+source_hash = "151a13316e71e286676990a1da43155d60ea1999"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.ocrLabel]
+value = "文字识别"
+source_hash = "050f4f3eb869d3bd02c85fa76f6260df3749a0f2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.ocrNeedsPermission]
+value = "需要录屏权限"
+source_hash = "275d3b77dbe3723139dcfe1186bc4dc14a9f22a7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.ocrNothing]
+value = "没有可识别的内容"
+source_hash = "6d1084f0600f9da7387a11f304c5e25f11f1daef"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.ocrOpenLink]
+value = "打开链接"
+source_hash = "a354cad89061bd5f66512d201f32676196282a01"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.ocrOpenSettings]
+value = "打开设置"
+source_hash = "b32422ef634054bb9ac5887d995fbacc4169194c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.ocrPaste]
+value = "拖入或粘贴图片"
+source_hash = "8e89544fa9b333290539ff115612cdafec43d9e6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.ocrPreparing]
+value = "正在加载识别语言"
+source_hash = "f8fb34dd9572feb601343c987a7c269a12c3b176"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.ocrPreparingDetail]
+value = "更新后第一次最多需要半分钟"
+source_hash = "cb469c8cb8c5b1247eaa30a3470a30d3cb91e8ef"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.ocrRead]
+value = "在屏幕上框选"
+source_hash = "a127cd54025ce7f6e897f7a21ef66d7910ce0c0a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.ocrReading]
+value = "识别中…"
+source_hash = "a21aea0e4a0877dfc3adc4413948b5796370b0db"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.ocrSelecting]
+value = "选择区域…"
+source_hash = "41955c3ec8277698628b071b5428773d93e95e22"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.ocrWindowDrop]
+value = "把图片拖到这里，或用 ⌘ V 粘贴"
+source_hash = "230863bbb1b8cfa4e1e1715d931a91aebe06ba6e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.ocrWindowEmpty]
+value = "识别出的文字会显示在这里"
+source_hash = "454360f06f2d2fe078e150c07552cab28c306ddc"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.ocrWindowInHistory]
+value = "已经在剪贴板历史里"
+source_hash = "9ad6cad3938eca063a01313da6fc443619c3d2bf"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.okLabel]
+value = "确定"
+source_hash = "7a85f4764bbd6daf1c3545efbbf0f279a6dc0beb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onFinish]
+value = "结束提醒"
+source_hash = "5bd8325c2488e93e61be9dc7aa3b410f6023579f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbBack]
+value = "返回"
+source_hash = "61bb8d29b5be7db307cb29005bff087ebe300454"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbChooseHint]
+value = "您的工具，按所在空间分组：开关切换，点击卡片查看完整视图，拖拽至另一空间"
+source_hash = "6476db6a5614429a4237d5e4e4f5e7351509e977"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.onbChooseTitle]
+value = "hop 能为您做什么"
+source_hash = "c5edf8bd892ce386b0a526dac8364fafc99d2f22"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.onbContinueSetup]
+value = "继续设置"
+source_hash = "4c3d2953bfda0451a8341e0973e74c91e0671389"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.onbDoneBody]
+value = "点菜单栏里的星号，或者按 ⌃ ⌥ M。在设置里可以打开或关掉任何模块，并把它们排成你想要的顺序。"
+source_hash = "bf7636dfa2a77d45d0b9d68ff117f7aa608b0564"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbDoneTitle]
+value = "hop 已经在运行了"
+source_hash = "e3f16c6f9c8e2cef20c808f0a15e2f59f2f9c539"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbFreeBody]
+value = "永久免费，靠捐助维持"
+source_hash = "b3f1bf1699bb68b899633e36e23c8586c9932dba"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbGroupDesk]
+value = "日常"
+source_hash = "1a3c36fc82d7f2fd554d504ae7b4285f5d32df4c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbGroupFiles]
+value = "文件"
+source_hash = "a1f13b3bc20a296e08c212be9c56c706c10abc4f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbGroupHint]
+value = "需要什么就打开什么。这些之后都能在设置里关掉。"
+source_hash = "faa074c1b562219c843814ff30e87419d9158fb5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbGroupMac]
+value = "Mac 本身"
+source_hash = "33cc0a24aa48c6f5688d01a6b58440d1765f2846"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbGroupMarkup]
+value = "截图与标注"
+source_hash = "a6a72f6a96a7191d41e61a7c22f7dd2b5c3f0623"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbGroupNetwork]
+value = "网络"
+source_hash = "c112e88173d4d3c5c1409a17bee4837673523991"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbGroupScreen]
+value = "屏幕与剪贴板"
+source_hash = "2f11d8bde42f7f249f4cac744169250c43185eb3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbGroupTime]
+value = "时间"
+source_hash = "714eea0f4c980736bde0065fe73f573487f08e3a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbLayoutBody]
+value = "面板有多个标签页。把模块拖到其他标签页，或拖动整列来调整顺序。现在或以后在设置中都可以更改。"
+source_hash = "93c7835a0fb427e6106d60d6b27048db2529c886"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbLayoutTitle]
+value = "把模块放到你想要的位置"
+source_hash = "f105152b6b50ab2055677a7768ec6c17bc97e543"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbNext]
+value = "下一步"
+source_hash = "edee9402d198b04ac77dcf5dc9cc3dac44573782"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbPermBody]
+value = "macOS 一次只授予一项，hop 只申请已打开模块真正需要的权限。授予后 hop 会重启，并回到这一步。"
+source_hash = "dca3a7c64ff70ce47b664b22622098ebce6a08e1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbPrivacyNoAnalytics]
+value = "不收集你的任何数据"
+source_hash = "18ec25e964ebe2970fceb369581e07a43077d72a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbPrivacyNoServer]
+value = "无需注册，也不用账号"
+source_hash = "e38df47a74b25d8884d9ca221efcb93f01a61d29"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbPrivacyOpenSource]
+value = "开源"
+source_hash = "53429897161b13d7ad0740311a113a4e7893fb81"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbPrivacyTitle]
+value = "你的数据留在你这里"
+source_hash = "3da238cd94b18541bbb88d6addd27d8aa6156cbe"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbSampleOcr]
+value = """
+14:30 开会，4 号会议室
+带上打印好的合同
+wi-fi：guest-4821"""
+source_hash = "504687645fd87e0d3699577454692874f4cb8074"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbSampleTaskA]
+value = "回复邮件"
+source_hash = "f7344b09e4a7a5507c4cf70d1e088e7202a9dd84"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbSampleTaskB]
+value = "做页面排版"
+source_hash = "8110f7fa3f40574d51804cf9afb8e8349a06deb1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbSampleTrackA]
+value = "设计评审"
+source_hash = "ba7dd81be67f9a2292d41d076d28cb038d0b2791"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbSampleTrackB]
+value = "写发布说明"
+source_hash = "b815e32fe7f946d0cfeef44173659def489277a8"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbSetupTitle]
+value = "选择主题，并决定 hop 是否开机启动"
+source_hash = "7243e3735ba5178e339979e425b70001521e439c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbSoundBody]
+value = "分别设置应用的输出和音量。用 Hop Mix 合并人声与音乐。"
+source_hash = "a91262176d2d50a3d6fe73194b3939cbdc4be699"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbSoundTitle]
+value = "音频混音器"
+source_hash = "9870819c9e008e0c9a5aa41e25aacc4017a4e016"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbWelcomeBody]
+value = "你需要的工具，都在菜单栏的同一个地方。"
+source_hash = "dda885866f450139d50914abc26095dc7c0ead38"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onbWelcomeSetup]
+value = "一分钟，按你的习惯设置好"
+source_hash = "9a4ef67d46028a2b6e3f3a7a3063c71d111542cc"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.onboardStart]
+value = "开始"
+source_hash = "2b020927d3c6eb407223a1baa3d6ce3597a3f88d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.paletteEmpty]
+value = "无匹配 — 请尝试其他词汇"
+source_hash = "3a5ece314f6a1395f53d964ae2e0540450b38174"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.palettePlaceholder]
+value = "输入命令或搜索…"
+source_hash = "f94eaed2b4f4074490954aae10082a652f2fecfc"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.paletteSearchEverywhere]
+value = "搜索所有内容"
+source_hash = "0d7613bbd6b917eb8fbd3cf438ca29512a7481df"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.paletteTitle]
+value = "命令面板"
+source_hash = "ce7daf3a85f7b61b636cd9d1e8cd892f84083761"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.pauseMediaHint]
+value = "计时结束时暂停正在播放的音乐或视频"
+source_hash = "36b59440f0fcf987abded024d04dda6c42ec4ee9"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.pauseMediaLabel]
+value = "结束时暂停媒体"
+source_hash = "b499d2a5a18aecc68334e03c5c10b0f7324b69d0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permAccessibilityBody]
+value = "粘贴到下层应用、移动窗口、键盘锁、按住按键时绘图。"
+source_hash = "c57345d352ab7b553fd598ec4f3334ddfe3d6e4f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permAccessibilityTitle]
+value = "辅助功能"
+source_hash = "aba958d679002b2ea30b22ec01506535572da93a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permAdminBody]
+value = "由 macOS 询问一次，仅用于合盖模式。"
+source_hash = "40370bf7490a9321c54e7f896e3ba28fedfba544"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permAdminTitle]
+value = "管理员密码"
+source_hash = "208fccd4c9416a58a198b4bc6b0516275e468788"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permGrant]
+value = "授予权限"
+source_hash = "dad551e6744127c3c3a42789e225ad6d78e222bc"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permGranted]
+value = "已授权"
+source_hash = "fc8a86cd0e0346dc2f2597a0409e8fc3b0c7393f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permLoginBody]
+value = "把 hop 登记到 macOS 的登录项。"
+source_hash = "b48bf2f39bf9a15024ec4e733e524dec41ad73a7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permLoginTitle]
+value = "登录时启动"
+source_hash = "ee87e5db5956cd88629f69dbcf08b719cbc404cb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permNetworkBody]
+value = "更新、两个可选组件、torrent 节点和测速，仅此而已。"
+source_hash = "baf5a6be19e47a7f9831b1b5b16962887dd4fd34"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permNetworkTitle]
+value = "网络"
+source_hash = "c112e88173d4d3c5c1409a17bee4837673523991"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permNeverBody]
+value = "没有分析统计，没有遥测，没有账号，也不会把崩溃报告发到任何地方。剪贴板历史、时间跟踪和待办清单只留在这台 Mac 上。只有你把文件拖到 Hop 上或自己选择时才会碰文件；在你真正使用需要某项权限的功能之前，不会申请它。"
+source_hash = "6c9ff388b4aaeb9a3c87b8d041bf0eb6a2911651"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permNeverTitle]
+value = "Hop 从不做的事"
+source_hash = "00d9f343750e52e48fb8e343ee2cb475d702b776"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permNoAccess]
+value = "hop 还没有辅助功能权限"
+source_hash = "af2f4f15aa751b5b5a9cfcdfb606cb7c2aa7ebeb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permNotGranted]
+value = "未授权"
+source_hash = "1604a818ef32399756d18d6dde6454deb592a2e7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permNotifyBody]
+value = "计时结束提醒和 torrent 完成提示。"
+source_hash = "38f66a8b7e83c51fc671e3e6a19c610763d2e2fb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permNotifyTitle]
+value = "通知"
+source_hash = "1b60d2ed7158736cbc1353d72a6dc44a6772147f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permPledgeBody]
+value = "Hop 没有服务器、没有分析统计、没有遥测、没有账号，也不上报崩溃。不会收集关于你的任何信息，也不会有任何东西离开这台 Mac –– 现在不会，以后的版本也不会。这一点不用你信我的话：整个应用是开源的，那种用来收集数据的代码根本不存在。"
+source_hash = "cabae4cfbe223ecb074cab6cf917c93bcb5fda4a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permPledgeLink]
+value = "在 GitHub 上查看源码"
+source_hash = "4a9067f61022af01e513aed9e0e7b22b28d2b3e1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permPledgeTitle]
+value = "这里的每一项权限都只是为了让某个功能能用 –– 没有别的用途。"
+source_hash = "747fce3f0ce9c6dcfc6589ccde34966749a67e91"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permRestart]
+value = "重启 hop"
+source_hash = "9e000106c3afa466fcd17dc3b545a0a0d68f45fd"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permRestartBody]
+value = "macos 在应用启动时授予权限，所以刚刚给出的权限要重启 hop 后才生效 – 窗口会回到这个页面"
+source_hash = "10e81c6081d02ae7a2fa08eea4b3242350e48132"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permRestartTitle]
+value = "重新启动"
+source_hash = "16f766f2f5d7ff50934fb25604a14e9fd4126771"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permRevoke]
+value = "撤销访问"
+source_hash = "e85a0f49805493651283e529fd2846d40ef3ea1c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permScreenBody]
+value = "文字识别、屏幕截图，以及实时画面上的放大镜和模糊。"
+source_hash = "2f2e00ce5917dc726ea513f2dd43bed862a43d8a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permScreenTitle]
+value = "录屏"
+source_hash = "65b829abc972c310eae2652cfc50fadd01946d86"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permTab]
+value = "应用权限"
+source_hash = "7bf9bca769f5e903d142bb9fd69ef0d08451558e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.permWhenUsed]
+value = "使用时再询问"
+source_hash = "a4d265bdce91a98ac1042bd60dbc34df36f9d180"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.presetsLabel]
+value = "时间预设"
+source_hash = "4b0205d2cd9e575efb89f4147506512f0c03e4c0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.purposeAnnotate]
+value = "在实时屏幕上作画"
+source_hash = "6db7701f13be67e07a3b4849a000aee527c59d30"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.purposeApps]
+value = "把常开的程序放在一个网格里"
+source_hash = "cf864a747b810386a4b4f3f3761c96e0c542b0e1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.purposeArchive]
+value = "打包和解压压缩包"
+source_hash = "bd837aea251e011499c3dd9f884c589322fc5022"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.purposeAwake]
+value = "让 mac 保持清醒"
+source_hash = "ce33750e83627fd61ab8b471347be85966181fb9"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.purposeClipboard]
+value = "保存复制过的内容，随时再贴一次"
+source_hash = "36f977de8c0e12d1f9cddf466a07b18f5108ca7e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.purposeColor]
+value = "取屏幕上任意一点的颜色"
+source_hash = "012aa23a8e6a6481f76256a6c987791862a4c1fb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.purposeConvert]
+value = "把文件转成另一种格式"
+source_hash = "85efb4d3481fa4b7ecbaf396ea78e3ef7457e00a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.purposeKeyboard]
+value = "锁住键盘，方便擦拭"
+source_hash = "28f006a8ad043808482b3e9958ab7a510ed4e65e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.purposeNetwork]
+value = "决定哪些程序可以联网、连到哪里"
+source_hash = "8f22176b8ac8febdc1c077bfac38171bd8b2b6b6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.purposeOcr]
+value = "识别屏幕上的文字和二维码"
+source_hash = "5b2fcd6e91deac7acef92b47aa1a8598f8e19a99"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.purposeShot]
+value = "截取屏幕并加标注"
+source_hash = "3ad4838873770291109b79c237e392a8531bf187"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.purposeSound]
+value = "选择音频设备并控制音量"
+source_hash = "e8793f0a589e4360d2415b55c4d65aca91037a5f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.purposeSpeedtest]
+value = "测量当前的网速"
+source_hash = "ff2fdb274194f21097a41b0ac3329079e8611f34"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.purposeSystem]
+value = "盯着负载、内存、磁盘和电量"
+source_hash = "22dc5c056971817fb90542efd4f2239109d6eb2a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.purposeTimer]
+value = "倒计时，时间到了会提醒"
+source_hash = "7f1d551c0da42ed9be1ef368b7dc8cd6bc1b8920"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.purposeTodos]
+value = "记着要做的事"
+source_hash = "2d4ea298e0ddd4c29d564892a002ed0520a32e4e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.purposeTorrent]
+value = "下载种子并做种回馈"
+source_hash = "3b245e6917071c303ed982c53d90c2d76562af95"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.purposeTracker]
+value = "统计任务花掉的时间"
+source_hash = "46fe4e4d5ce151ebd289b11f8ace7f24586e2dca"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.purposeUninstall]
+value = "卸载应用，连同它留下的东西"
+source_hash = "a4facc65ece91350d0162aaa555308efca35b1b7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.purposeVpn]
+value = "打开或关掉你的隧道"
+source_hash = "468d81486b162e59a7423e7650e9438b6ab78335"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.purposeWindows]
+value = "把窗口摆到你想要的位置"
+source_hash = "8fd157ea69c00db89850c15f10725bb4ac2510c0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.quitCancel]
+value = "取消"
+source_hash = "4fd0653c4f2aef3b19a3c145bbdc5f4740715a09"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.quitConfirm]
+value = "退出"
+source_hash = "f59118712ff45e3f8132cdd3ecfcfc6d3d2fa490"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.quitConfirmBody]
+value = "计时器或禁止睡眠仍在运行 – 退出将全部停止。"
+source_hash = "cdfa3370b198719108adb62facd6da7095b423c7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.quitConfirmTitle]
+value = "退出 hop?"
+source_hash = "f73e6f77e080d1114af7d427467010a277bd0667"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.redAlertBatteryLabel]
+value = "包括电量不足"
+source_hash = "28cf577b478f58e2f62e4344f0305063e69246c9"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.redAlertLabel]
+value = "菜单栏问题提醒"
+source_hash = "67e0964277203fa59a51e711216b9c9de4e7d7da"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.remindDone]
+value = "完成"
+source_hash = "e5fd9cfe0e8039111d54b588e77b2bb0cad41c3a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.remindSnooze]
+value = "稍后提醒"
+source_hash = "c54d681058b0919a5e03c0df4546cc12d3926faf"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.resetDefaults]
+value = "恢复默认"
+source_hash = "78087b106334b8b80e0f79f20d20b1a459e0149f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.resetThresholds]
+value = "重置阈值"
+source_hash = "5b97936366444894a2592cc7a03cd4507a952d0d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.restLabel]
+value = "休息"
+source_hash = "27ad1672d8c97d748c9f1d8d465abfbf6bffeb72"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.safeModeHint]
+value = "启动多次失败––目前仅可更新"
+source_hash = "8cb2d63b86aaf0ebd1321065d91f2f5e924ad333"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.safeModeTitle]
+value = "安全模式"
+source_hash = "191d98539d2d10869e482e7ca51d20f62b788268"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.scrubTicksLabel]
+value = "滑动咔哒声"
+source_hash = "ba56024c0911fbddc83f5b78cc6bee39478bacf1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.searchLabel]
+value = "搜索"
+source_hash = "3559d7accf00360971961ca18989adc0614089c0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.settingsArchiveCompleted]
+value = "次日清除已完成"
+source_hash = "e470c319c4170a01a0d33897e26dfafe9f9c7bd3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.settingsAuto]
+value = "自动"
+source_hash = "0d612c12d2ac33625bf3e0351b6f5e4f73829fa8"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.settingsClipToFile]
+value = "显示“存为文件”选项"
+source_hash = "cd60b9f623bd85d2f3749de8814006132ad180b2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.settingsClipToFileAsk]
+value = "每次询问名称和位置"
+source_hash = "1c6b004e20cf1cd787654362624015d5e2e7ae8e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.settingsClipToFileFormat]
+value = "文件格式"
+source_hash = "67eab186613d7f497ced543a4271df00ae9e6a8d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.settingsClipToFileNote]
+value = "不开启时，文件保存到桌面"
+source_hash = "a195b9780f1fc13c9571d15fe3c7cde51e5ec5af"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.settingsFirstWeekday]
+value = "每周开始于"
+source_hash = "7d5160c407d3b5e3e977d15b19db03635b839e0c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.settingsImportantOnTop]
+value = "重要任务置顶"
+source_hash = "6a1406c1acaf0ac069055ffad7b450779aaad213"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.settingsNetworkAsk]
+value = "询问新连接"
+source_hash = "16d995bcd802ae574e19bcca91090ad137b767bf"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.settingsNetworkAskNote]
+value = "没有规则覆盖的连接会在屏幕右上角等待你的回答，最多 30 秒；没有回答则放行"
+source_hash = "93b8ac9c6160f6f6a93c6abd62044de8bf755c6e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.settingsOcrWindow]
+value = "打开显示已复制文本的窗口"
+source_hash = "c1d30661f717bb82be6f7fbc91959a6d00de4c5f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.settingsRemindBanner]
+value = "横幅"
+source_hash = "37f93a070955b8890d976577e68f269920fbc73c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.settingsRemindMark]
+value = "菜单栏标记"
+source_hash = "660311ea7bb8fa7485f0e7c3396b63197f5cfbf7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.settingsRemindSound]
+value = "声音"
+source_hash = "5e2e97c3c7ba3035c6e6fc3a17e1bc22029c0c3e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.settingsSearchEmpty]
+value = "没有匹配的设置 — 换个词试试"
+source_hash = "85ab86fb773b913838267cd59ce7f3dc3df72bc5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.settingsSearchPlaceholder]
+value = "搜索设置"
+source_hash = "e14251324e4a9ed5868523164a1012dd1b99c6fc"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.settingsTabLayout]
+value = "模块与标签"
+source_hash = "6bd77eeb4f6fda624795436c04860b2ab6d092ad"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.settingsTitle]
+value = "设置"
+source_hash = "3cc1d5a427a45820b04fe30f78a972b784952460"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.settingsToolsOneRow]
+value = "转换器和压缩包放在一行"
+source_hash = "4f7fbc5d985702b9e18a7ff2246e0518e2076ee8"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.settingsVpnHoldOff]
+value = "关掉后保持关闭，直到我自己打开"
+source_hash = "9b4cdde0713ae77dc73f2f28223fc5d089f90d18"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.settingsVpnHoldOffNote]
+value = "关闭会把 vpn 移出网络配置组，于是没有东西能再启动它：按需规则不行，厂商的后台助手也不行。再次打开，或打开客户端窗口，都会把它放回去。关掉这一项，就只停止隧道。"
+source_hash = "0ed142bf705310b046c42cc7f8a92beec4b9d216"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.settingsVpnMark]
+value = "在菜单栏图标上显示 vpn 状态"
+source_hash = "e997e6956c5874466171e9e6a437d39dca0b5adf"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.setupReplayButton]
+value = "重播"
+source_hash = "341d953e69ddd55c00efbd80725833c7a992bc6a"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.setupReplayLabel]
+value = "设置"
+source_hash = "80437a44a661d141174209119d54125a59a64b2a"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.setupReplayNote]
+value = "从第一屏重新打开首次运行向导。无任何重置：向导按当前状态读写工具，因此重播是回顾而非清除。"
+source_hash = "e4817d1dc4277923dfd4c7aeb2116c08694b1580"
+origin = "ai"
+reviewed = false
+model = "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+updated_at = "2026-12-07T04:36:25Z"
+
+[entries.shapeLasso]
+value = "套索"
+source_hash = "bf5e972943f0e90adb0d9bfa939dcc72ce410bec"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shareBody]
+value = "把 hop 发给用得上的人"
+source_hash = "cfb50a235c6058a8fa0c81d79085c9c238012a1f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shareButton]
+value = "分享"
+source_hash = "aab90dfe8c6f152a4fb071f5f4f9df804626e6ab"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shareCopied]
+value = "已复制"
+source_hash = "3b3488380c9f9d375d64c00829ebfca68fb613e3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shareCopyLink]
+value = "复制链接"
+source_hash = "31c15aab32b686422739cab054d9af56f802b32a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shareMessage]
+value = "Hop 是一款免费的 Mac 菜单栏应用：计时器、剪贴板历史、系统监视器、文件转换器，还有更多小工具，都在一个图标里。"
+source_hash = "79af1fe31ab3d6260734998f28b747e400a0172b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shareStar]
+value = "在 GitHub 上点星"
+source_hash = "d5b8907948cf145f171d18c95a47e300c3265a65"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shareTitle]
+value = "分享 hop"
+source_hash = "2a67de02ffce02e15303a23a3a6fb2547d1b9346"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shotArea]
+value = "区域"
+source_hash = "699e8ae92ca31d0753b1eacb9fbc3f555d78fbd6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shotCloseBody]
+value = "上面画的内容尚未保存也未复制。"
+source_hash = "68893e46f2c553e6f83658e080673c23344a2e9f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shotCloseConfirm]
+value = "关闭"
+source_hash = "da38860cb875cb64092e402d80d9fe29c4865b18"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shotCloseTitle]
+value = "关闭这张截图？"
+source_hash = "597ddca453b471a8b29e4f0f5045c5d19ed0a576"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shotDelayLabel]
+value = "延迟"
+source_hash = "ab464f0252045aaf075411f0f1a6aed0797306c1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shotDelayOff]
+value = "关闭"
+source_hash = "da7a68734367828e30b94927f4c2b43ed2c0f652"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shotFolderLabel]
+value = "保存到"
+source_hash = "faddd31265e62cd0312f82a7295bfaf681aa9155"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shotFormatLabel]
+value = "格式"
+source_hash = "785987648f85190cfde9eadc69fc7c46fe8a7433"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shotHintCancel]
+value = "取消"
+source_hash = "4fd0653c4f2aef3b19a3c145bbdc5f4740715a09"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shotHintRepeat]
+value = "上次区域"
+source_hash = "56318b8ec4b1ce6035881158e16ad9acabd5b628"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shotHintWindow]
+value = "窗口"
+source_hash = "320ad267d8d969f285eda5c184f5455bd29c8c95"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shotLabel]
+value = "截屏"
+source_hash = "754d2e97bafe87cf79fea733afb2a09bab2db7e3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shotOneWindow]
+value = "单窗口多标签"
+source_hash = "8d222c565714ee65fb754437adacf849c2e36ef4"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shotPointerLabel]
+value = "包含指针"
+source_hash = "d199d0b5f84d4bc455fec26750152cdaf0a49d38"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shotRepeat]
+value = "重复区域"
+source_hash = "f152705f16a95573f990cfc0df7df8f4673307fb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shotScreen]
+value = "屏幕"
+source_hash = "35b19fa87f2e1737880f09f8ebb26557068a156d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shotSharedColour]
+value = "所有工具同一颜色"
+source_hash = "5bfeaa9cd1cc8d2288924df3dfbda2c4cc3a08b8"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.shotWindow]
+value = "窗口"
+source_hash = "320ad267d8d969f285eda5c184f5455bd29c8c95"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.showAwakeLabel]
+value = "显示防休眠"
+source_hash = "be7712ba423537f5e7523ce32c810268eb1cfda4"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.showClipboardLabel]
+value = "显示剪贴板"
+source_hash = "9279d219709738587162c3f01adfc1e9310b52ec"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.showConvertLabel]
+value = "显示转换器"
+source_hash = "93ff5b1e3ad9e0d40fa742adb01347f369d1622b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.showCyclesLabel]
+value = "显示工作-休息循环"
+source_hash = "9193831da108e921ab216cd67f3ab297a3047514"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.showPresetsLabel]
+value = "显示预设"
+source_hash = "c3d301f7ca9ac90390b9eeea291e4e593537df1f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.showSpeedtestLabel]
+value = "显示测速"
+source_hash = "f2bba11ee37ea926b2dfeb60fb24353b44ce7143"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.showTimerLabel]
+value = "显示计时器"
+source_hash = "6065122dcff19f1b2494c4feb5cea79881cfc753"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.showTorrentLabel]
+value = "显示种子"
+source_hash = "39265e36a871325b272386cda6841df54dbbe92e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.showWindowsLabel]
+value = "显示窗口管理"
+source_hash = "73358c57b3820fbcf175f8b7a59d97255ac4117d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.silent]
+value = "静音"
+source_hash = "b32285bf14101379e596fd61f24637951f17e78f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundAddApplication]
+value = "添加应用"
+source_hash = "2b677d4ac14be33983b65d96e437e9d5b98d8fd5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundAppIdle]
+value = "无音频"
+source_hash = "00fd56ca6b17930a7b3086daf16a42a95d78285a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundAppMoveDown]
+value = "下移"
+source_hash = "0567c177a646989ba615ecb6e39175dc2435b7de"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundAppMoveUp]
+value = "上移"
+source_hash = "3a7f3c940ba066a157e60749cb542a5e58fc4987"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundAppNotRunning]
+value = "未运行"
+source_hash = "9acc8910460cd13d9cd7d6833edd6e41e683ec58"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundAppPin]
+value = "置顶应用"
+source_hash = "269d120a76016663bf7237fb3604ab3d5b3d915b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundAppPlaying]
+value = "正在播放"
+source_hash = "4a7e51f6afb5147f9e3332bafc2d5cdc696402c3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundAppRouteFailed]
+value = "输出不可用"
+source_hash = "cc79f1ef83414d1b37b009ac8f0fbf4b15fe274f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundAppUnpin]
+value = "取消置顶"
+source_hash = "2446f34c2bc2c218c42c4895af0fba3431efac13"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundAppVolumeHint]
+value = "100% 保持 Mac 的整体音量；较低值仅降低此应用的音量。"
+source_hash = "ab7781cf1c34738ad02de246d29ef75acdfc962f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundAppWaiting]
+value = "等待输出设备"
+source_hash = "7bf3652d90268d5d9b6c8c84b62fbfdc2ff6ac7f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundBanner]
+value = "声音+横幅"
+source_hash = "160111921ea12b86ebb4eee7da317790943ca8a4"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundCallCloseHint]
+value = "关闭此窗口会关闭混音器并停止采集麦克风音频。"
+source_hash = "e869375c642180dd8d72001cbb9e2d5a4181ff9e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundCallFailed]
+value = "无法开启混音器。请重试。"
+source_hash = "22a314426c0032686a1d4432cf4203217063b14b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundCallHint]
+value = "在应用中将 Hop Mix 选为麦克风。"
+source_hash = "e0136d9ef391a068e8744d2df1ed5e6b48830bef"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundCallMix]
+value = "混音器"
+source_hash = "ae064717fe1fa7f54244aeffc56320d4ddedc029"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundCallStart]
+value = "启用 Hop Mix"
+source_hash = "bc196f024845901d832b2cad233daec1c214a58b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundCallStop]
+value = "停止 Hop Mix"
+source_hash = "d825684c8160fdb8779965fd7494d4bb10d15a15"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundCheckMic]
+value = "测试麦克风"
+source_hash = "ef40858f80979f8f46d128034e9fdc787e66527a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundCurrentMicOnly]
+value = "仅将此麦克风静音；使用其他麦克风的应用不受影响"
+source_hash = "43ee4c4b37d55719328a5f5dba3332f2741eb905"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundDefaultHint]
+value = "系统默认会使用macOS中选择的设备。"
+source_hash = "10634e68316bd42bf9a669529cab544af3b23353"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundDisabled]
+value = "已关闭"
+source_hash = "07596f183f5e91b1778d5e47b2752b8d42aa763d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundEnabled]
+value = "已开启"
+source_hash = "3ea3f9802accf8817bacd6f3df46a73b93ccddec"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundFailed]
+value = "无法更改设备设置，请重试"
+source_hash = "fbb125b2971000f0f6bf538f6080428b9e44e909"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundHiddenSources]
+value = "已隐藏来源"
+source_hash = "046afd221e9a474d05e3e37a967394f0bb93d8a2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundInput]
+value = "输入"
+source_hash = "140f86aae51ab9e1cda9b4254fe98a74eb54c1a1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundInputChanged]
+value = "麦克风已更改，测试已停止"
+source_hash = "63f0e7ac4d8f94ebfeba5d421262bf0d4a950e57"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundInputIncluded]
+value = "已包含"
+source_hash = "0d639cd4f35329f0aa638bd263e58d283434eb0b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundLabel]
+value = "声音"
+source_hash = "5e2e97c3c7ba3035c6e6fc3a17e1bc22029c0c3e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundLevel]
+value = "麦克风电平"
+source_hash = "5751ac38e696f23071584bd7d4a39d8245b18d9e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundListen]
+value = "试听录音"
+source_hash = "d9dbcb5fa42ffffc1f45627f9e7bb58590a347aa"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundMacVolume]
+value = "Mac 音量"
+source_hash = "e3fb16b8d874d6fd3c980900ec8070732249ae73"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundMenuBarMark]
+value = "菜单栏图标上的音频状态"
+source_hash = "2ab473e95e80cd3c162cc6b99db6bf6b1d99b115"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundMicMuteKey]
+value = "麦克风静音"
+source_hash = "23ccd3fc107e6c98b5f50778f3bf9a32aa0ccdc7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundMicrophone]
+value = "麦克风"
+source_hash = "17d396020d8a4d80d4d4f29227e3b7e2a610ece1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundMixerApps]
+value = "应用音量"
+source_hash = "00320bc636a21bca9ecaa81baa0b9fbbfe0bae2b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundMixerBackground]
+value = "在后台运行"
+source_hash = "dc4fe3532aab81252c9a6bc3d11a698ce8d237ba"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundMixerBass]
+value = "低音"
+source_hash = "62abc4b47858de8ac80a7b5fc41638968276e5f3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundMixerEmpty]
+value = "播放音频以在此显示应用"
+source_hash = "b844bfc5232db0787ff39ebe735aaa8f362ab8c8"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundMixerGain]
+value = "音量"
+source_hash = "d387fc8d57b2e3dccc525701c8a6c2c147ff9ed6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundMixerHint]
+value = "在后台运行"
+source_hash = "dc4fe3532aab81252c9a6bc3d11a698ce8d237ba"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundMixerInputs]
+value = "输入通道"
+source_hash = "96f7bd00fe840731480107862456bc4f6575310c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundMixerPermission]
+value = "在 macOS 设置中允许 Hop 访问系统音频"
+source_hash = "f18fafdb9de7ad30f441fa6c35e8b284f9148ba7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundMixerRequirement]
+value = "混音器需要 macOS 14.2 或更高版本"
+source_hash = "cb9d53364d776e09cf91710611cf2c7ae6250ecf"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundMixerStart]
+value = "开启"
+source_hash = "9905c33933602ae804e94f7731ecb5faaf4d6770"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundMixerStarting]
+value = "正在启动…"
+source_hash = "fe392644a2cd8d206cc80592a5cf5196a98b1a59"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundMixerStop]
+value = "关闭"
+source_hash = "ccf09e2d4b7f84df49380235f0a6ee7510c3b240"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundMixerVirtualHint]
+value = "在应用中选择 Hop Mix 以使用这些输入"
+source_hash = "2ff95195e54dd64080ea7e9acfb07e6ecab12df4"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundMute]
+value = "静音"
+source_hash = "c38ad78f4410fc5c927a7a97b487c2e2832a7bd1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundMuteUnavailable]
+value = "此设备不支持静音"
+source_hash = "071fcbc694a4842cbb39048169e0113459c45226"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundMuted]
+value = "已静音"
+source_hash = "e4b074a036fcdaa716be36f4e93f268ffe1befb9"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundNoDevice]
+value = "没有可用设备"
+source_hash = "f47c94228c81d6b1cf670e9182167cdfb3a9c9fc"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundOnly]
+value = "仅声音"
+source_hash = "35eddd2001de0974a6242074b5e788462dc3713f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundOpen]
+value = "打开声音控制"
+source_hash = "07429814e7e061b9a8f01e736643cbe79ae3d8b9"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundOtherSources]
+value = "其他来源"
+source_hash = "6e0f13307c5d2e789f6c5d3e80d1396fc9f93869"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundOutput]
+value = "输出"
+source_hash = "1029d67644815d428f554e390aa966d57a0b29b8"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundPermission]
+value = "请在 macOS 设置中允许访问麦克风以测试电平"
+source_hash = "f59afc92ac83b008005b4bf9d40ecf2ac3a466f8"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundQuickMixOff]
+value = "混音：关"
+source_hash = "62341d58846d2fe460329f7a775db75b92c09087"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundQuickMixOn]
+value = "混音：开"
+source_hash = "99471aeacd833245444fd23350a6dcbadc50cdc6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundQuickMixStarting]
+value = "混音：…"
+source_hash = "e2e48bb5e99f4a4df203b80d3b606a8efd487801"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundResetApplications]
+value = "重置应用音频"
+source_hash = "58acd2ceaa469279bc3e9c539be9ac92ba6676e1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundSampleHint]
+value = "最多录制10秒，关闭窗口后删除。"
+source_hash = "60c3f0bbe90b76c8326c6375648794796a4f10c6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundSourceHide]
+value = "隐藏"
+source_hash = "89018becd983db31a64d78c7dc16fdae8b5c6658"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundSourcePin]
+value = "固定"
+source_hash = "582f0fde78c9f4ba547edf5b70f9feb518cce5a6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundSourceRestore]
+value = "显示"
+source_hash = "9fb29051f2217270a7b253a39f820310d85a78f0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundSourceUnpin]
+value = "取消固定"
+source_hash = "972f41d2ec8918aafe5dbec31a7c2e25d2bec62a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundStopMic]
+value = "停止测试"
+source_hash = "cc8cbd0b25b225903ada94b7953ad0d115d75dbe"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundStopPlayback]
+value = "停止播放"
+source_hash = "2dde9388d0ae49643a3ca85e6aab1cd166cffa24"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundSystemDefault]
+value = "系统默认"
+source_hash = "57047332eb6a62769fc29e3e3fa4f55cb50016b1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundUnmute]
+value = "取消静音"
+source_hash = "c2abdaf0de20938070cbc806880ceda6595618fc"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundVirtualDevice]
+value = "虚拟"
+source_hash = "af84d91fde168566c7dc18f3121ea2fbe651af1f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundVolume]
+value = "音量"
+source_hash = "d387fc8d57b2e3dccc525701c8a6c2c147ff9ed6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundVolumeUnavailable]
+value = "音量由设备控制"
+source_hash = "8cc8ee3b467f81a1da8328ab7076e891cf7d51ca"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.soundsLabel]
+value = "声音"
+source_hash = "51c24c5db57499971bc36d2c66d185c48c5d248b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.speedResponsiveness]
+value = "响应"
+source_hash = "0ec6d150549780250a9772c06b619bcc46a0e560"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.speedtestFail]
+value = "无法测量"
+source_hash = "2b3524b6c39d1d87f24bdf6cd17944d201b93361"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.speedtestLabel]
+value = "网速"
+source_hash = "55e7969d6efa65bced4c8617dc6fc85ac63f10d6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.speedtestRowLabel]
+value = "网络"
+source_hash = "4d0fb475b242228032cbdf6d53924d2538df037b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.speedtestRun]
+value = "测一下"
+source_hash = "0e43727e13db7503547fe6ff995f948399378a3b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.speedtestStop]
+value = "停止测速"
+source_hash = "32b416d29dc5dbe3b1b8deee78d2a933ddae9522"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.spotBottomLeft]
+value = "左下"
+source_hash = "8cf5e846738f359083656c32742d21ec90c8de84"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.spotBottomRight]
+value = "右下"
+source_hash = "6dd426edeb9554ad5b5a54108a0e0849c4f80756"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.spotCentre]
+value = "居中"
+source_hash = "2bd5fb5dde0bda1e70978f37bc5b9b982cad1395"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.spotTopLeft]
+value = "左上"
+source_hash = "bd2c65ba48f664c714aee0c988ab21cf2962f7bb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.spotTopRight]
+value = "右上"
+source_hash = "c72457b4f249556cb58a7d12dd2554e24c570308"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.statAdapter]
+value = "适配器"
+source_hash = "7fe7fcbbf6586bb9560b0192ae21701cc0f7f19d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.statBattery]
+value = "电池"
+source_hash = "3f3c58ae42b9b422897ffc175014a2a4fcf16d7b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.statCharge]
+value = "充电"
+source_hash = "5ea9c348e59fe73a4b15cb287e33e4546dcef782"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.statCharging]
+value = "充电中"
+source_hash = "511bbc23a67d09ac797f7846f3c75a153ec78f2a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.statCycles]
+value = "次循环"
+source_hash = "d4c0183e024c2bf55e78e79f6bd452a97ece2d16"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.statDisk]
+value = "磁盘"
+source_hash = "a07bdcbcbb025d14688be45f90b3b7128d4f9170"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.statDraw]
+value = "耗电"
+source_hash = "76a4e12c213db0acb3ebeb6524fba72cbdcba716"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.statFree]
+value = "可用"
+source_hash = "4ff88aaddbd209d8026924c2cc2836b408698823"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.statHealth]
+value = "健康"
+source_hash = "834b34f16f451e00f268dd5c8c81d16e3c020275"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.statMemory]
+value = "内存"
+source_hash = "81c5d49be9505089d8d248ea96f6d077fd0ab9bd"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.statNetwork]
+value = "网络"
+source_hash = "c112e88173d4d3c5c1409a17bee4837673523991"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.statPower]
+value = "电源"
+source_hash = "b573f24e55d6b7547cb53bd67b8f50a5256006ff"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.statReboot]
+value = "运行"
+source_hash = "6772c61c438ad4ab8964f628de685f4879c55f55"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.stopwatchLabel]
+value = "秒表"
+source_hash = "558d8c6ebab805cb46187e85a36b1a7749c89691"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.styleCompact]
+value = "紧凑"
+source_hash = "4f44e2cffa8f7b516c9e499285c951d788431a28"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.styleDots]
+value = "点阵"
+source_hash = "c40c11dd0a8e42dbff00f8fc4b7c0ca77535e091"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.styleLarge]
+value = "大"
+source_hash = "5296d5cced2aa1cf19afd9cf498d89f0d85481f2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.styleText]
+value = "数字"
+source_hash = "1cc8d40e2ad6a337a6ab8c75ecec0b05071a07fb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.styleUnits]
+value = "带单位"
+source_hash = "f800c8377b66a5012b88baf80ced69593281911e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.supportBotWord]
+value = "机器人"
+source_hash = "c71e7261d37a4f6ae4cfb0cbd79081310a237e67"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.systemSettingsTitle]
+value = "系统设置"
+source_hash = "ac3d987d58501e9ee667bc03d606331d597aeafb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tabChangeIcon]
+value = "更换图标"
+source_hash = "dde1fd9e591984bb35583550e39af621abc4f677"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tabClipboard]
+value = "剪贴板"
+source_hash = "e2ab8561c5a8f9967e62486c44211c63bcf7d002"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tabDelete]
+value = "删除标签"
+source_hash = "ff698ee35da3dfbb348a99afa71aa489519cfb47"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tabDeleteConfirm]
+value = "删除这个标签页？它的模块会移到左侧标签页的末尾"
+source_hash = "0989fe4ac9f0540d582b02b32bb4d6b31b2335e9"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tabEmptyHint]
+value = "空白空间 – 把模块移到这里"
+source_hash = "d98d7cf09b9433baec6676d244231be05f78ac87"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tabMaxHint]
+value = "最多四个标签页:删除一个才能新建"
+source_hash = "0338cbc775a6c422be97fdb10ee4552b7ca043d7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tabNew]
+value = "新建标签"
+source_hash = "4c63af450589f3d96e4a961844f47005d711bfe1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tabOrderLabel]
+value = "标签顺序（拖动）"
+source_hash = "0b1481e618220cf3e4a1c245c8f1c324d024d6d5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tabSystem]
+value = "系统监视器"
+source_hash = "5bb63a078673f1f523d26944bc5bae93395ed386"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tabTimer]
+value = "主页"
+source_hash = "b28b7af69320201d1cf206ebf28373980add1451"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tempUnitLabel]
+value = "温度单位"
+source_hash = "ccd392f54ac921744cc71c000406fdb0877d2136"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.thBatt]
+value = "电池 %"
+source_hash = "55bd7418194d58813fdd34b689830c2424fdb562"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.thBattNote]
+value = "越低越差"
+source_hash = "4555b69a016be0a03899290287e30232c67bdcd2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.thDisk]
+value = "磁盘占用 %"
+source_hash = "ffea8124d00f1be7c16778e193d7f3abe95b62c7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.thGeneralNote]
+value = "行高亮阈值：黄色 / 红色"
+source_hash = "3acee443a5612c1aca1134e5ba7f49bf89b8cf18"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.thGpu]
+value = "gpu %"
+source_hash = "06898143ba65c020b333499515ac906add293dc2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.thLoad]
+value = "cpu %"
+source_hash = "efa60a1a2c2b0c0c63683bcef20a9a909c2ab64b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.thSwap]
+value = "交换区占内存 %"
+source_hash = "07af1bf250daf3f59c91a0d1ec0be5dd556a5646"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.themeAuto]
+value = "自动"
+source_hash = "0d612c12d2ac33625bf3e0351b6f5e4f73829fa8"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.themeDark]
+value = "深色"
+source_hash = "3d09ba44760d450f0971fb182d8911721f6e01fa"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.themeLabel]
+value = "主题"
+source_hash = "dc151a5a2b81059b41f6ee78dbae34c114ce1528"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.themeLight]
+value = "浅色"
+source_hash = "dfccc06f14414bff5a59be7fc90abf4404b47fc8"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.thermalNote]
+value = "温度：颜色跟随 macOS 的散热状态，而不是固定数值"
+source_hash = "c32cae4cc0dd1ab9d22c1bd3e78914eab3e1bb5d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.timerStyle]
+value = "计时器大小"
+source_hash = "72862092967403bfd69d76fa831e26b0ae7f0b55"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipAddMinutes]
+value = "加五分钟，运行中也可以"
+source_hash = "c2cfe27e3c1a905a187450bea82e60d9f701566d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipAdjustTime]
+value = "调整时间"
+source_hash = "87547da8fa4015801509726ad5e7dd6b421262c6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipAwakeFor]
+value = "让 mac 保持清醒 {n}"
+source_hash = "16d4a8381dfe22f1f178621d67bf4231ca757cb3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipAwakeForever]
+value = "让 mac 一直保持清醒，直到你关掉"
+source_hash = "418c25909dbd68689046cb02bbafa0dcbf8c3fb0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipBrowseArchive]
+value = "选择要打包或解压的文件或文件夹"
+source_hash = "82ce3a5c14132171e2ffbf88486a5dea3e229330"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipBrowseConvert]
+value = "选择要转换的文件或文件夹"
+source_hash = "00ed4eecb1419e10fab2ae2479dfac80b715f596"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipBrowseImage]
+value = "选择一张图片并读取其中的文字"
+source_hash = "7dd63681d6d289bf8105a37481f628f20088dbfb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipClearSearch]
+value = "清空搜索"
+source_hash = "ea16a1dfbb976ed3764f1c8f0ea438fd26aff797"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipClipClear]
+value = "忘掉剪贴板历史里的所有条目"
+source_hash = "0e246375fb335800d0d115ec2d2842e0f73eca7d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipCollapse]
+value = "收起"
+source_hash = "86d3bfb618a7b1cdf79d8b755c077e40a4b5de5d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipCollapseList]
+value = "收起列表"
+source_hash = "4ccec8b77497e113c6500723d32c4c0a15db0fc6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipCommitRun]
+value = "结束这一段"
+source_hash = "8d647acb7506e865018b297c243cf9ab4f708b02"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipCopy]
+value = "复制"
+source_hash = "f84e2e2dadd87384fb55f25886926b777e8378f1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipCycleTemplate]
+value = "工作 {w} 分钟，休息 {r} 分钟，共 {n} 轮"
+source_hash = "18049074be6b6f8a5a274f9fa3ebf3cfbe4df82e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipDigits]
+value = "拖动数字，或点一组直接输入 – 现在 {n}"
+source_hash = "dee8041fd52e2a6b19145a9eab1be5b933b241f6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipExpand]
+value = "展开"
+source_hash = "0bf04e42d3807913b6f7c1b76508534bf5b1ebaa"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipExpandList]
+value = "展开列表"
+source_hash = "6712f5b46983b684de5dfe2825fb9929944d2a43"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipHasNote]
+value = "这条任务有备注"
+source_hash = "b86cf1b9ceabbdc3d8aaf8d95583ab75851e7bec"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipLockFor]
+value = "锁定键盘 {n} 分钟"
+source_hash = "0ff9a8cb7b92bed886b9852a94d1fd31be7d1d54"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipLockForever]
+value = "锁定键盘，直到你自己停止"
+source_hash = "64deb5eaff75a4768a9a1620b76e96fbd5d8b042"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipOpenArchives]
+value = "打开压缩包窗口"
+source_hash = "930aebaeba80e37767b9a2bef894b8922278b991"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipOpenFolder]
+value = "打开文件夹"
+source_hash = "efb5fdfd5c1a5c744a333455a53cd13b93937a5e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipOpenVpnApp]
+value = "打开该 vpn 的应用"
+source_hash = "ecf3c7b3061f85d4dd8d44d49b46f65cb2a0a5cb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipPasteInto]
+value = "粘贴到下方窗口"
+source_hash = "df7f3d751e26f97d838bd345be5c58017fa4e97e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipPlayPause]
+value = "开始或暂停"
+source_hash = "6dbf40a9aa6744d38fdfcf432f9f85ec44163b2d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipPlayPauseNow]
+value = "暂停倒计时"
+source_hash = "a6ffa8221359ad8f56f038b208af398e4f84fbc9"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipPlayResume]
+value = "继续倒计时"
+source_hash = "5a9165e9708b5fbedb9ee37de5c04401dde11818"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipPlayStart]
+value = "启动计时器"
+source_hash = "0042456ca7dc7c60e34d8f3bf0243fa64e57814a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipPreset]
+value = "设为这个时间"
+source_hash = "07c904a8fc32f332d37a254068f405b6c6aa61b6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipPresetSet]
+value = "把计时器设为 {n} 分钟"
+source_hash = "e1f89f2c45cdd66d719c8f35e9c47ab198a49b6f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipResetTimer]
+value = "重置时间"
+source_hash = "9834fe441161020719b1329c083eae9d7f45cd7d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipResetTo]
+value = "重置为 {n}"
+source_hash = "60964cb4749109af9715fa8b7808386d4a2e5242"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipRestoreTime]
+value = "取回上次的时间"
+source_hash = "ed449e93f59fa8ba5d1092f0bb43b82b336603c9"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipRestoreTo]
+value = "回到之前的计时：{n}"
+source_hash = "a4cdddec4ab1bbfbae6c6985b36b5f1e194effe9"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipRunSpeedtest]
+value = "测量网速"
+source_hash = "f8574719ee7b51bed237d232d12794a9eaf0b4fa"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipSnapBottomHalf]
+value = "下半屏"
+source_hash = "72ba8b8e6268e46e6c549fe845ebc568f4556ede"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipSnapBottomLeft]
+value = "左下角"
+source_hash = "8cf5e846738f359083656c32742d21ec90c8de84"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipSnapBottomRight]
+value = "右下角"
+source_hash = "6dd426edeb9554ad5b5a54108a0e0849c4f80756"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipSnapBottomThird]
+value = "下三分之一"
+source_hash = "af678b37d311adf3e3e0774f4357ff4ac103d389"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipSnapCenter]
+value = "居中"
+source_hash = "2bd5fb5dde0bda1e70978f37bc5b9b982cad1395"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipSnapCenterHalf]
+value = "居中一半"
+source_hash = "82ada86930d000978e96f0a1c4bbd73d145c991a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipSnapCenterThird]
+value = "中间三分之一"
+source_hash = "b2114a1c8df43a1347726aef6b8f1a9320d7d028"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipSnapLeftHalf]
+value = "左半屏"
+source_hash = "b104384bdfe353023f29fb74207d577046560952"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipSnapLeftThird]
+value = "左三分之一"
+source_hash = "13fc3ea75fad336b8c5e58483d7fc245729157ba"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipSnapLeftTwoThirds]
+value = "左边三分之二"
+source_hash = "12d33ed1ee43526f283141cd512997591339bc21"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipSnapMaximize]
+value = "全屏"
+source_hash = "d12a28766d84e3135dde3b007a283d76e69772c2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipSnapRightHalf]
+value = "右半屏"
+source_hash = "6bee0d64e8e8fc57d7918bbcfc8b1c5839ad6be0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipSnapRightThird]
+value = "右三分之一"
+source_hash = "47527c2df519c3a68ac826874d49e43334d276b9"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipSnapRightTwoThirds]
+value = "右边三分之二"
+source_hash = "8ad63a623ed30d10f94fe82bb1262d7889aa1940"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipSnapTopHalf]
+value = "上半屏"
+source_hash = "05a90735788105b91667528c0bf08754c38d7dc7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipSnapTopLeft]
+value = "左上角"
+source_hash = "bd2c65ba48f664c714aee0c988ab21cf2962f7bb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipSnapTopRight]
+value = "右上角"
+source_hash = "c72457b4f249556cb58a7d12dd2554e24c570308"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipSnapTopThird]
+value = "上三分之一"
+source_hash = "4d2af4dab2c8d6027bc55acca66ee94e73c60783"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipStartTask]
+value = "开始计时"
+source_hash = "abdae640a992497b42c447f192ef848cb5a0770b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipStopTask]
+value = "停止计时"
+source_hash = "57fcee959476c3f833bc5f80e1eea336f56bc3d1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.tipTakeMinutes]
+value = "减五分钟，运行中也可以"
+source_hash = "0670afd775672baea10ccdaecb71698c4079089a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.todoDeleteHint]
+value = "删除 · ⌘ 点击立即删除"
+source_hash = "9eba67039de08a353b1c200528bdbb8ddd2afbdb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.todoDoneLabel]
+value = "完成"
+source_hash = "e5fd9cfe0e8039111d54b588e77b2bb0cad41c3a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.todoImportantLabel]
+value = "重要"
+source_hash = "5b4009518b37fa938c24229e203dce4fd5757cca"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.todoNotePlaceholder]
+value = "描述"
+source_hash = "cb329146a0dd0d566b0628744d67936558741ffa"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.todoRemindClear]
+value = "清除"
+source_hash = "168cbb2ea52b9e34d271accecfa7d7951e948a99"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.todoRemindLabel]
+value = "提醒"
+source_hash = "aa6f937291fa7350f52329b532ba4f401ca557e2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.todoRemindPickDate]
+value = "选择日期"
+source_hash = "4cd43f6d3341883cf58fcfe0e7637ce4a9e9f413"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.todoRemindToday]
+value = "今天"
+source_hash = "2dd2bed725678b4f963f27d5e847a4f21db31cd1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.todoRemindTomorrow]
+value = "明天"
+source_hash = "2dac81d65dd44b5d6ac0dd7afdf25b1527f6f0f7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.todoRepeatLabel]
+value = "重复"
+source_hash = "c0ac4842418e34583859262c033965cfd49454e0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.todosLabel]
+value = "待办"
+source_hash = "5dd482649ad08cdafef27a20810e6eac7f083008"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.todosNew]
+value = "新建任务"
+source_hash = "b753243d9e815503186669602fe8d50734adccf0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.toolsShortArchive]
+value = "压缩包"
+source_hash = "4dc157c6cdf041fb2ac5e0aca08c6ecb42cca178"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.toolsShortConvert]
+value = "转换"
+source_hash = "2c3199988097e4bb3103e8c34b8dfe8796545d8f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.toolsShortUninstall]
+value = "卸载"
+source_hash = "84bbfdf0d9e56680ca68c3d3a9f5fe25e912fe3b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentAdd]
+value = "添加种子"
+source_hash = "3b20a0c84ce5be50a656efdc1905fb42ce0fb5cd"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentAddHint]
+value = ".torrent 文件，或剪贴板中的 magnet 链接"
+source_hash = "b32ba2bb37327a56abe9660e4c951d25b0861dcd"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentAdvancedInfo]
+value = "详细信息"
+source_hash = "fd0cd01cb107206c141538f55e88c72a57aee4c6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentAll]
+value = "全选"
+source_hash = "f52f04faf10e82994f731e24d8aa607d35b5c8bc"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentDefaultAsk]
+value = "默认使用 Hop 打开 .torrent 文件？"
+source_hash = "c9e74748089526c9781a5957cf0b54aac8d38b68"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentDefaultDo]
+value = "设为默认"
+source_hash = "444982d054f695ff2e768b027d6276715e8574db"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentDefaultLater]
+value = "暂不"
+source_hash = "81a1064e8992fd79f542bcb78d02b8c61a3bede4"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentDownload]
+value = "下载"
+source_hash = "817248fb77fb5c2cef3f2c732ad257cb1fb9c5e4"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentDrop]
+value = "拖入 .torrent 或粘贴 magnet"
+source_hash = "5a184a0002b00855fca1e453faf2b343240c465b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentEnable]
+value = "启用种子下载"
+source_hash = "79e80543d96a316bad6b62d11b4acc42a731271a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentEngineNote]
+value = "需要一个额外的库，约 26 MB，设置结束后 hop 会自动下载"
+source_hash = "63f408bea63850fe65daced3beeed1a44aa4d1e2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentEta]
+value = "剩余"
+source_hash = "4e3b829410608130547609a3e6ba89513d8013d5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentFetching]
+value = "正在获取文件列表…"
+source_hash = "757a0cd1ace75f0376b6aebb5ec393eb70f5751e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentFileDeleteHelp]
+value = "不再下载此文件，已下载的部分移到废纸篓"
+source_hash = "d105329ae017ceaa8c9fe82b9c51e7c7d85d9d64"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentFileKeepHelp]
+value = "不再下载此文件，已下载的部分留在磁盘上"
+source_hash = "de330b1eed48105cc00931e5f5686df015934b7b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentFileRemoveHelp]
+value = "移除此文件"
+source_hash = "921e9f65ae703100781c222b16b5cffd187131ec"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentFilesRemoved]
+value = "文件已删除 · 恢复以重新下载"
+source_hash = "c7554c21bd95a5386ea0a95c2d36e2df60143cae"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentFilesSummary]
+value = "%1$@/%2$@ 个文件"
+source_hash = "c8d7260cac35b394408e297a9ed22d866812643e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentFolderLabel]
+value = "下载文件夹"
+source_hash = "35a25ddd9844abd1e5c6450c854027dd8ec853fb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentGetting]
+value = "正在获取引擎"
+source_hash = "550fb9ff943f5a5b3936cb716922e553990aedf3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentLabel]
+value = "种子"
+source_hash = "9c51d50c90ab1a7a262490d7566d85be60c104d3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentMakeDefault]
+value = "将 Hop 设为 .torrent 默认程序"
+source_hash = "249c0871447200ec0a4a0a4ab8f9fa14b279bd6f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentNeedsFree]
+value = "需要 %1$@ · 可用 %2$@"
+source_hash = "f8e64a53f6db4468c0bf78a26c957812947a84cf"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentNone]
+value = "取消全选"
+source_hash = "009476395eb3cb131c6ec8efaded1647237dd7cd"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentPaste]
+value = "粘贴 magnet"
+source_hash = "de595b6e5ba13cf44856fec0593a28dc8679177d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentPause]
+value = "暂停"
+source_hash = "ef8d29955a725c39916a4626f3921a0104242439"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentPeers]
+value = "节点"
+source_hash = "4ba3854d6d8261bcf3b345a7a3527e1f8d66a323"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentRateHint]
+value = "0 – 不限速"
+source_hash = "39a3709f8be5123e04b2cba95da42c82ed800fb8"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentRateLabel]
+value = "限速"
+source_hash = "ae8668eebb5976077c1454761e6b2e5e075484d9"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentRatio]
+value = "分享率"
+source_hash = "4b6339ba29a58280666ece8da09648d80a99ebd1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentReadFailed]
+value = "无法读取此种子"
+source_hash = "47396d03a5d071bfe940f497c0f07d99b7175a2f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentRemove]
+value = "移除"
+source_hash = "db99845855b2ecbfecca9a095062b96c3e27703f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentRemoveAll]
+value = "删除全部内容，包括已下载的文件"
+source_hash = "7306289f00eb829a9aef2ddfdde1b479f36a56ab"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentRemoveConfirm]
+value = "同时删除文件？"
+source_hash = "f72ce303af8126d1f5a13845e589d5773e2975db"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentRemoveDelete]
+value = "连同下载内容删除"
+source_hash = "74b361ba6b8a244b5f993c4d6dcaef7da612b7cf"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentRemoveDeleteHelp]
+value = "种子从列表移除，已下载的内容从磁盘删除"
+source_hash = "b9cfbfdc3994b4a4cfc43ffa8b50e66c2f32aaf1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentRemoveHelp]
+value = "移除种子"
+source_hash = "4462228ccfdffd2d1db1069cb368df5ac3bc3d2d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentRemoveKeep]
+value = "保留文件"
+source_hash = "babbd2086f5a9f095cbf852aa29f7eb101094776"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentRemoveKeepHelp]
+value = "种子从列表移除，已下载的文件留在磁盘上"
+source_hash = "e0fa2895b889fe2080b9126a4e27363c6803c887"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentRemoveSource]
+value = "删除种子文件"
+source_hash = "5e56559c33ea2f63e3146122eeff5f6bbc929e5e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentRemoveTorrent]
+value = "从列表移除"
+source_hash = "8a3fe9c90b72dc9b2051dcb59f0233cc71ee645c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentResume]
+value = "继续"
+source_hash = "a2b41bbaa70d5e60853e1011e31a6488e8eac1ac"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentReveal]
+value = "在访达中显示"
+source_hash = "9ca3fd6c97c27af02f671597ab4c4a90c5f61add"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentShortAll]
+value = "全部删除"
+source_hash = "d32ab1daabcf0664e151d437006e5711eca69a9e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentShortList]
+value = "移除"
+source_hash = "db99845855b2ecbfecca9a095062b96c3e27703f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentShortSource]
+value = "删除种子"
+source_hash = "78fe2300cbb2b33ac79897938d85368dd962ef20"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentShowWhenEmpty]
+value = "空闲时显示添加卡片"
+source_hash = "e4e149e71f4187a92be568bfc5a6a5770cd18fbe"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentSourceDeleteFailed]
+value = "无法删除种子文件"
+source_hash = "e41a5c5559e5d900a23612e3b5bc0d4574f8ac48"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentSourceUnavailable]
+value = "未记录原始 .torrent 文件"
+source_hash = "1a7a668b52d23a27e27da70350385a62f3c4a2d5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentStopRatio]
+value = "分享率 1.0 时停止"
+source_hash = "e8e48b2190eb0060a2506287b33ec454f668de69"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.torrentVerifying]
+value = "正在验证"
+source_hash = "90a089d86608399fe94d7074ed047889c0d6abc1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.trackerAdjustment]
+value = "修正"
+source_hash = "cf8e087283940796c2e82705c3d9dbf3ec239224"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.trackerBarTime]
+value = "菜单栏显示任务时间"
+source_hash = "f9c342bf8a55e5708778b82bad29cf686f87820b"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.trackerDelete]
+value = "删除"
+source_hash = "9485989ff514b5106b7738850fd73c23e8c1e3f7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.trackerEditHint]
+value = "拖动或点击以调整总计"
+source_hash = "4a87519e087825ca3bf00fb3f0f0a54535c3ceff"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.trackerHistory]
+value = "记录"
+source_hash = "66f79d8a6327c82c9033e6d65ff03322a3766c87"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.trackerHistoryAdd]
+value = "添加时间"
+source_hash = "98b608b067860cba19ce3b5a4e3b972f82f5e5ab"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.trackerLabel]
+value = "时间跟踪"
+source_hash = "de29c8c7b32a1018f560aaac4c870604b23ea6c8"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.trackerLongRun]
+value = "仍在计时 – 超过 8 小时。忘记停止了吗？"
+source_hash = "35fa17bf591e294c2c7cf417b06c0df64967e64c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.trackerNewProject]
+value = "新建项目"
+source_hash = "f577430e548ed7b13d125b25a08c3dd6df064168"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.trackerNewTask]
+value = "新建任务"
+source_hash = "b753243d9e815503186669602fe8d50734adccf0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.trackerOverrunBanner]
+value = "一个任务计时已经运行超过 8 小时"
+source_hash = "01c0d4ca071871f93b523d4a6765d61da2f4fb98"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.trackerOverrunDismiss]
+value = "知道了"
+source_hash = "7a85f4764bbd6daf1c3545efbbf0f279a6dc0beb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.trackerPeriodToday]
+value = "今天"
+source_hash = "2dd2bed725678b4f963f27d5e847a4f21db31cd1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.trackerPeriodTotal]
+value = "总计"
+source_hash = "5a537e209151ae5fcccd6326b34b5622bcfb0578"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.trackerPeriodWeek]
+value = "本周"
+source_hash = "c0ee32d825d6ddb4025ab74af0609969ecc419c8"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.trackerYesterday]
+value = "昨天"
+source_hash = "1aa96b8f44f6515a65f3c132ce1b8842a9bd9e87"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallAccessNote]
+value = "macOS 可能会询问是否允许访问其他应用的数据：这是为了找到它们的残留"
+source_hash = "99f4196a4072ff4d3044d248fc11d0ca973c5752"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallAllCaches]
+value = "应用本身留在原处，走的只是它们的缓存"
+source_hash = "94fc8f0bec5e1598f75c95f34f95d63f48f89ce5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallAnother]
+value = "换一个应用"
+source_hash = "0b3863932f8b1419247eb841f6ceb9ca4ae6538a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallBack]
+value = "返回"
+source_hash = "61bb8d29b5be7db307cb29005bff087ebe300454"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallByName]
+value = "按名称匹配"
+source_hash = "f7d1179a3eb6ad5cc5a67d18e7e58d31c7602e80"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallCacheNote]
+value = "只清理 macOS 自己称为缓存的文件夹 – 系统随时可能清空它们，撑不住这一点的应用本来就有问题"
+source_hash = "574a82c3652475cd9a270bb656e474065ad34309"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallCacheWord]
+value = "缓存"
+source_hash = "b03592806efabfeeb709f5a70a7c172669b00538"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallCantQuit]
+value = "应用没有退出 – 什么都没有删除"
+source_hash = "2bac09a83eab26a294a16fcc3ccc1f95eaae8f66"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallClearCache]
+value = "清理缓存"
+source_hash = "27e34097f0c7f73710093ccc0681d2650c45507c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallDone]
+value = "已移到废纸篓"
+source_hash = "0b79d6d29598b2e2c7c18bcd530c3a772dce69c0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallDrop]
+value = "把应用拖到这里，或按 +"
+source_hash = "2ef79d3e5ddfae503d74dca8b52e58ef5ed2de98"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallEmptyTrash]
+value = "清空废纸篓"
+source_hash = "527cc3b1f1404c9816270a1f5368fa1e7fa59ccf"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallFailed]
+value = "无法移动"
+source_hash = "07a28f46756e2ced49ec8ef26023106584cb6fd5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallGoneBadge]
+value = "应用已不在"
+source_hash = "190704f2a92f4e9d141fd2a3b46ddc4d6fdae2bb"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallHeavySection]
+value = "我们不动的大块数据：那里缓存和数据在同一个文件夹，只有应用自己知道哪些可以丢"
+source_hash = "1347b3632b36e09eddc6d18600be6684ba581d36"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallInstallersNote]
+value = "下载、桌面和文档里的 dmg 与 pkg 文件 – 不替您预先勾选"
+source_hash = "89511bf2984e0358dcab5e06abd2258361ce2232"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallLabel]
+value = "卸载应用"
+source_hash = "47bd6bb548856536bf639271623faaeefe873244"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallLeftExtension]
+value = "系统与网络扩展、vpn 配置 – 由系统对话框移除，不由我们"
+source_hash = "d225c2a78f71166cb43bf67bb720aa7ba0492224"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallLeftKeychain]
+value = "钥匙串条目 – 猜错会让人丢掉一个密码，所以不动它们"
+source_hash = "25ba5dce75d368b54a5cf0ce6c76ffc2acfeeedc"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallLeftLogs]
+value = "系统日志 – 由 macOS 写入，所有应用共用"
+source_hash = "da0333787a6a84362223809b708eea28a72c8e26"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallLeftReceipts]
+value = "/var/db/receipts 里的安装记录 – 那是系统自己的记录，不属于应用"
+source_hash = "e46edcfae4a4d75f8700c7d6df8a5b4d8b174f9e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallLeftSpotlight]
+value = "spotlight 索引 – 它会自己重建，没有属于我们的文件可删"
+source_hash = "af3bdc76e98b62691c0a3227ad72764be56f2786"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallLeftovers]
+value = "应用已经不在，数据还在 – 一个月内没有任何东西写入过"
+source_hash = "3ef7d6f95fa2217109fa71737d8a7d55805ec65a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallMixedNote]
+value = "不动：容器里缓存和数据放在一起，只有应用自己的清理才能安全进去"
+source_hash = "2f545ba0e5fc636d6b48bdef95e86e2ece0398dc"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallModeApp]
+value = "删除应用"
+source_hash = "b5f156a5f9eb64c6402da6e203f479e8cf1aa46e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallModeCache]
+value = "清理缓存"
+source_hash = "9c4b8a82ba31d3abadabac4832cde1d7be42a463"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallModeClean]
+value = "清理缓存"
+source_hash = "27e34097f0c7f73710093ccc0681d2650c45507c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallModeInstallers]
+value = "安装包"
+source_hash = "b243a59ea8e4a7799b75e9dd55954cab5d92e3ff"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallNeedsAdmin]
+value = "需要密码"
+source_hash = "f404674027a0472731e9dacec04c155d09c3bda7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallNeedsFullDisk]
+value = "容器、自动保存和 cookies 受 macOS 保护：给 Hop 完全磁盘访问权限，它们也能清掉"
+source_hash = "cf2e4ab4b6a9b316cf826f30b39829bbee6949de"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallNoInstallers]
+value = "没有找到安装包"
+source_hash = "13606a038daf6545802b9c06160bc9c23f178d15"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallNothingFound]
+value = "没有留下痕迹"
+source_hash = "67bb60e8761a4d4e974c491d75d444a4be4b48d9"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallOpenFullDisk]
+value = "打开完全磁盘访问权限"
+source_hash = "4a72f8062ccd4269328a20f271fcbb3ed963e7f8"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallPartApp]
+value = "应用"
+source_hash = "7d1043473d55bfa90e8530d35801d4e381bc69f0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallPartData]
+value = "数据"
+source_hash = "a17c9aaa61e80a1bf71d0d850af4e5baa9800bbd"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallPick]
+value = "选择应用"
+source_hash = "9ab59da7c3772a83f42ad79e0c9f18a27b51cad7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallPickApp]
+value = "或从这些应用里选一个"
+source_hash = "49f2ebe84218fc6a5b42aa9ea6e922cd8d2e6304"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallRemove]
+value = "移到废纸篓"
+source_hash = "fc61d9100b3c0317197252426e93ad44b15412e5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallRemoveAdmin]
+value = "移到废纸篓 · 密码"
+source_hash = "773870ea07f7ce23aaf5907a79cc30e6c7d1f3b4"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallRemoveInstallers]
+value = "移到废纸篓"
+source_hash = "fc61d9100b3c0317197252426e93ad44b15412e5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallRemoveLeftovers]
+value = "删除残留"
+source_hash = "8e226a56fa8e24c15dcd9bad43d4fe65fbb5f6c7"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallRemovedApps]
+value = "应用已删除，但安装记录和数据还在"
+source_hash = "f78d199face6f82a6cfbbd82124f9dbdeb33e191"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallRescan]
+value = "重新扫描"
+source_hash = "8f0326ae29e44f3fd0758a685e44a920b0b52b4f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallScanning]
+value = "正在查看磁盘…"
+source_hash = "9eb69462c77cd00154080ea7eba0ead72d78eb1d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallSelectAll]
+value = "全选"
+source_hash = "d87c448044defb778f33158d8ccf94a20531d600"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallShared]
+value = "共用文件夹"
+source_hash = "0ab775fd28c282c256be90fe246327a5f69b9ef3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallSortName]
+value = "按名称"
+source_hash = "2c5bb516b1987dabf813c98e4515eda07d81aaa5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallSortSize]
+value = "按大小"
+source_hash = "5e3f04f999831235b9b402a22b7e7de4ce80d90f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallStayed]
+value = "还剩下什么，以及为什么"
+source_hash = "27014aac0e4042738ee96f73de15a776e3db48e5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallTrashNote]
+value = "一切都进废纸篓，所以出错的代价是还原，而不是文件本身"
+source_hash = "1f891348a8cc487899d4797fec2210877aeec04d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.uninstallTrashSection]
+value = "废纸篓"
+source_hash = "266c7d3d3201d66844e78ee8a0e35d9a15389985"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.unitBs]
+value = "B/s"
+source_hash = "e541619f33f6506d175213b13b726535b34ea902"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.unitDay]
+value = "天"
+source_hash = "3c363836cf4e16666669a25da280a1865c2d2874"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.unitGB]
+value = "GB"
+source_hash = "505a44facaa3e758845f6e101f4e21f9d99acf63"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.unitHour]
+value = "时"
+source_hash = "27d5482eebd075de44389774fce28c69f45c8a75"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.unitKBs]
+value = "KB/s"
+source_hash = "6acb988d18ed1db0d3b34bef39c582f5cf69a44e"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.unitKbps]
+value = "Kbps"
+source_hash = "a919d0416a0a99d984e04105f4783a4e49b34854"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.unitMBs]
+value = "MB/s"
+source_hash = "44acadb15d84b455944d09b89caa68c298e02138"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.unitMbps]
+value = "Mbps"
+source_hash = "576c9b593a3820495f3179673411340efc0d26f1"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.unitMin]
+value = "分"
+source_hash = "6b0d31c0d563223024da45691584643ac78c96e8"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.unitSec]
+value = "秒"
+source_hash = "a0f1490a20d0211c997b44bc357e1972deab8ae3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.unitW]
+value = "W"
+source_hash = "e2415cb7f63df0c9de23362326ad3c37a9adfc96"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.upToDate]
+value = "已是最新版本"
+source_hash = "ef4635556c5e09944f6134a64c4cbf2df5f4220f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.updDeferred]
+value = "更新已推迟：Hop 正忙"
+source_hash = "060c214d3f4ba8649ee535d33f8a68bc7228976c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.updDownloading]
+value = "下载中…"
+source_hash = "6a752144b0b8b1af0d41b0b987fc8d184148978d"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.updFailed]
+value = "更新失败"
+source_hash = "2a42f350772abe8aede76135ceb8e3cd66823178"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.updInstalling]
+value = "安装中…"
+source_hash = "459bae7bcfac5b6f5e02fe480c12cfc02a9c233f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.updateAvailable]
+value = "有新版本 %@"
+source_hash = "0d1edf6d27592dc30ac17b2577a58dc1a88a6b36"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.updateLater]
+value = "以后"
+source_hash = "3f14ecc8cc777b55f1f51ad82992e4c80a4b4c8f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.updateNow]
+value = "立即更新"
+source_hash = "3afc03fcbef31be94c72310124ebb8be17d7c7d5"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.updatesLabel]
+value = "更新"
+source_hash = "f0f9776696ad22d22eaac21090596c8ff9908a80"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.versionLabel]
+value = "版本"
+source_hash = "c692273deb2772da307ffe37041fef77bf4baa97"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.visibleRowsLabel]
+value = "可见行数"
+source_hash = "176d17186cc6a5f7c528f4df390d786087e03ac2"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.volumeLabel]
+value = "音量"
+source_hash = "d387fc8d57b2e3dccc525701c8a6c2c147ff9ed6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.vpnEmpty]
+value = "系统设置里没有 vpn 配置"
+source_hash = "1fb6b952ef39ca07a88b15eb73ac28d03e79d5f0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.vpnLabel]
+value = "vpn"
+source_hash = "3fe17355b464b770fb8015adbfedf33303bed7c6"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.vpnOpenApp]
+value = "打开应用"
+source_hash = "13d2ebf6a1096b42e0dd9528e4b2753012c1020a"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.vpnSwitchOff]
+value = "关闭这个 vpn 并保持关闭"
+source_hash = "cad3558bdd8819ab18f9d7d622ab7e04714499fd"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.vpnSwitchOn]
+value = "打开这个 vpn"
+source_hash = "17aa115dab26c1db1a9605db68c34a52115b2412"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.windowsGrid]
+value = "完整"
+source_hash = "52e6d8ab88471af82da12a0eae7aab01357e3881"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.windowsHotkeysLabel]
+value = "用快捷键调整窗口大小"
+source_hash = "d1d4a09eb39c64c809e09991dd44ff60ad0392b4"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.windowsInDock]
+value = "在程序坞中显示 hop 图标"
+source_hash = "6769671d9f548c0b769a35bcf4ac07f4b8a8159f"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.windowsInDockNote]
+value = "有窗口打开时图标出现，点击可把窗口找回来。关掉后 hop 只是离开程序坞：菜单栏图标、快捷键和后台运行的一切都照旧。"
+source_hash = "aa90d6e55565c0bcfcbc9d4d23a823d13654ee6c"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.windowsLabel]
+value = "窗口布局"
+source_hash = "33d767d75956ad134068513720271de24f7be8e3"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.windowsLayoutLabel]
+value = "窗口布局"
+source_hash = "cf8a9c1e304988225a1904ee3008d95331343c08"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.windowsRow]
+value = "精简"
+source_hash = "a0f4ea7d91495df92bbac2e2149dfb850fe81396"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
+
+[entries.workLabel]
+value = "工作"
+source_hash = "e274eeff768c6396088ec6eb091f4bf4d47ab1e0"
+origin = "human"
+reviewed = false
+updated_at = "2026-12-07T04:24:56Z"
