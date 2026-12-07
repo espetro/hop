@@ -39,6 +39,24 @@ extension AgentValue {
     public var array: [AgentValue]? { if case .array(let value) = self { return value }; return nil }
     public var object: [String: AgentValue]? { if case .object(let value) = self { return value }; return nil }
     public var isNull: Bool { if case .null = self { return true }; return false }
+
+    /// Converts a JSON-serializable `Any` value to `AgentValue`.
+    public static func fromAny(_ value: Any) -> AgentValue {
+        switch value {
+        case let text as String: return .string(text)
+        case let number as NSNumber:
+            // JSONSerialization produces NSNumber for all numbers and booleans.
+            // We need to distinguish Bool from numeric types.
+            if number === kCFBooleanTrue || number === kCFBooleanFalse {
+                return .bool(number.boolValue)
+            }
+            return .number(number.doubleValue)
+        case let flag as Bool: return .bool(flag)
+        case let list as [Any]: return .array(list.map { fromAny($0) })
+        case let dict as [String: Any]: return .object(dict.mapValues { fromAny($0) })
+        default: return .null
+        }
+    }
 }
 
 /// The scalar and collection constraints an agent input schema can express.

@@ -23,6 +23,8 @@ final class AgentBridge {
 
     private let directory: URL
     private weak var model: AppModel?
+    /// The verb catalog the confirmed protocol dispatches through.
+    var verbCatalog: AppAgentVerbCatalog?
     /// Opening the panel belongs to the status item, not the model — wired at launch.
     var onOpenPanel: (() -> Void)?
     private var commandWatcher: FileWatcher?
@@ -44,6 +46,7 @@ final class AgentBridge {
     func start(model: AppModel) {
         guard !Snapshot.active else { return }
         self.model = model
+        verbCatalog = AppAgentVerbCatalog(model: model, bridge: self)
         try? FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
         if !FileManager.default.fileExists(atPath: commandsURL.path) {
             // create it empty so an agent can find the path before ever writing,
