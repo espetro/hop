@@ -70,7 +70,8 @@ BINARY="$(/usr/bin/python3 -B scripts/build-budget.py swift build --scratch-path
 WORKER_BINARY="${BINARY%/Hop}/HopAudioWorker"
 HARDWARE_BINARY="${BINARY%/Hop}/HopHardwareHelper"
 PLUGIN_BINARY="${BINARY%/Hop}/HopPluginRuntime"
-for EXECUTABLE in "$BINARY" "$WORKER_BINARY" "$HARDWARE_BINARY" "$PLUGIN_BINARY"; do
+TOOL_SIDECAR_BINARY="${BINARY%/Hop}/HopToolSidecar"
+for EXECUTABLE in "$BINARY" "$WORKER_BINARY" "$HARDWARE_BINARY" "$PLUGIN_BINARY" "$TOOL_SIDECAR_BINARY"; do
     if [[ ! -f "$EXECUTABLE" ]]; then
         echo "❌ swift build did not produce $EXECUTABLE"
         exit 1
@@ -92,7 +93,7 @@ if [[ -n "$STALE" ]]; then
     exit 1
 fi
 if [[ $DEV != 1 ]]; then
-    for EXECUTABLE in "$BINARY" "$WORKER_BINARY" "$HARDWARE_BINARY" "$PLUGIN_BINARY" "$HOPCTL_BINARY"; do
+    for EXECUTABLE in "$BINARY" "$WORKER_BINARY" "$HARDWARE_BINARY" "$PLUGIN_BINARY" "$HOPCTL_BINARY" "$TOOL_SIDECAR_BINARY"; do
         ARCHS="$(lipo -archs "$EXECUTABLE")"
         if [[ "$ARCHS" != *arm64* || "$ARCHS" != *x86_64* ]]; then
             echo "❌ $EXECUTABLE is not universal ($ARCHS)"
@@ -152,6 +153,10 @@ PLUGIN_XPC="$APP/Contents/XPCServices/HopPluginRuntime.xpc"
 mkdir -p "$PLUGIN_XPC/Contents/MacOS"
 cp "$PLUGIN_BINARY" "$PLUGIN_XPC/Contents/MacOS/HopPluginRuntime"
 cp scripts/HopPluginRuntime-Info.plist "$PLUGIN_XPC/Contents/Info.plist"
+TOOL_XPC="$APP/Contents/XPCServices/HopToolSidecar.xpc"
+mkdir -p "$TOOL_XPC/Contents/MacOS"
+cp "$TOOL_SIDECAR_BINARY" "$TOOL_XPC/Contents/MacOS/HopToolSidecar"
+cp scripts/HopToolSidecar-Info.plist "$TOOL_XPC/Contents/Info.plist"
 cp scripts/com.antonshakirov.minimo.hardware.plist "$APP/Contents/Library/LaunchDaemons/com.antonshakirov.minimo.hardware.plist"
 cp docs/third-party/ClamDown-LICENSE.txt "$APP/Contents/Resources/ClamDown-LICENSE.txt"
 for icon in "${DOC_ICONS[@]}"; do
@@ -174,6 +179,8 @@ if [[ $DEV == 1 ]]; then
     plutil -replace CFBundleIdentifier -string "com.antonshakirov.minimo.dev.hardware-helper" "$HARDWARE_APP/Contents/Info.plist"
     plutil -replace CFBundleIdentifier -string "com.antonshakirov.minimo.dev.plugin-runtime" "$PLUGIN_XPC/Contents/Info.plist"
     plutil -replace HopPluginParentIdentifier -string "com.antonshakirov.minimo.dev" "$PLUGIN_XPC/Contents/Info.plist"
+    plutil -replace CFBundleIdentifier -string "com.antonshakirov.minimo.dev.tool-runtime" "$TOOL_XPC/Contents/Info.plist"
+    plutil -replace HopToolParentIdentifier -string "com.antonshakirov.minimo.dev" "$TOOL_XPC/Contents/Info.plist"
     python3 - "$APP/Contents/Library/LaunchDaemons" <<'PYHARDWARE'
 import pathlib, plistlib, sys
 directory = pathlib.Path(sys.argv[1])
@@ -234,6 +241,9 @@ hop_sign_app "$HARDWARE_APP" "$IDENTITY" "$TIMESTAMP" scripts/HopHardwareHelper.
 PLUGIN_TEAM="$(codesign -dvv "$HARDWARE_APP" 2>&1 | sed -n 's/^TeamIdentifier=//p')"
 plutil -replace HopPluginSigningTeam -string "$PLUGIN_TEAM" "$PLUGIN_XPC/Contents/Info.plist"
 hop_sign_app "$PLUGIN_XPC" "$IDENTITY" "$TIMESTAMP" scripts/HopPluginRuntime.entitlements
+# the tool sidecar answers the same parent app, so it carries the same team id
+plutil -replace HopToolSigningTeam -string "$PLUGIN_TEAM" "$TOOL_XPC/Contents/Info.plist"
+hop_sign_app "$TOOL_XPC" "$IDENTITY" "$TIMESTAMP" scripts/HopToolSidecar.entitlements
 hop_sign_app "$APP" "$IDENTITY" "$TIMESTAMP" "$APP_ENTITLEMENTS"
 codesign --verify --deep --strict "$APP"
 
