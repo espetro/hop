@@ -117,7 +117,9 @@ for icon in "${DOC_ICONS[@]}"; do
 done
 
 if [[ $DEV == 1 ]]; then
-    APP_NAME="Hop Dev"
+    # HOP_DEV_APP_NAME lets a fork ship the dev bundle under the plain "Hop"
+    # name: the .dev bundle id still keeps its own settings and permissions.
+    APP_NAME="${HOP_DEV_APP_NAME:-Hop Dev}"
 else
     APP_NAME="Hop"
 fi
@@ -166,8 +168,8 @@ if [[ $DEV == 1 ]]; then
     # separate identity: no conflicts with the main version over settings
     # or the login item; the canonical bundle id of the main Hop never changes
     plutil -replace CFBundleIdentifier -string "com.antonshakirov.minimo.dev" "$APP/Contents/Info.plist"
-    plutil -replace CFBundleName -string "Hop Dev" "$APP/Contents/Info.plist"
-    plutil -replace CFBundleDisplayName -string "Hop Dev" "$APP/Contents/Info.plist"
+    plutil -replace CFBundleName -string "$APP_NAME" "$APP/Contents/Info.plist"
+    plutil -replace CFBundleDisplayName -string "$APP_NAME" "$APP/Contents/Info.plist"
     plutil -replace HopHardwareDiagnosticsVersion -integer 1 "$APP/Contents/Info.plist"
     plutil -replace HopDevRemovalVersion -integer 1 "$APP/Contents/Info.plist"
     # SPEC: docs/spec.md — Agent bridge: a shared hop:// scheme let macOS route agent links to Hop Dev.

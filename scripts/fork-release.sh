@@ -1,11 +1,13 @@
 #!/bin/zsh
 # Fork release: ./scripts/fork-release.sh [--install]
 # Tags <version>-<yyyymmdd>-<iteration> on the fork, builds the app (dev
-# bundle, release-optimized, ad hoc signed — this machine has no Developer ID,
-# so the hardware service and network filter are not embedded), zips it as the
-# release artifact, pushes the tag, and creates the GitHub release on the fork.
-# --install also refreshes ~/Applications/Hop.app with the build (the first
-# install keeps the previous app as Hop-upstream-backup.app).
+# bundle id for its own settings and permissions, but presented as plain
+# "Hop" — HOP_DEV_APP_NAME — release-optimized, ad hoc signed: this machine
+# has no Developer ID, so the hardware service and network filter are not
+# embedded), zips it as the release artifact, pushes the tag, and creates
+# the GitHub release on the fork. --install also refreshes
+# ~/Applications/Hop.app with the build (the first install keeps the
+# previous app as Hop-upstream-backup.app).
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -24,9 +26,9 @@ git rev-parse --verify --quiet "refs/tags/$TAG" >/dev/null && { echo "tag $TAG e
 # Release-optimized dev build (~40s at -Osize per the spec's measurement),
 # ad hoc signed, this machine only. Never --install here: the upstream install
 # path guards /Applications and demands notarisation the fork cannot do.
-HOP_RELEASE_BUILD=1 HOP_BUILD_OUTPUT=dist ./scripts/build-app.sh --dev
+HOP_DEV_APP_NAME=Hop HOP_RELEASE_BUILD=1 HOP_BUILD_OUTPUT=dist ./scripts/build-app.sh --dev
 
-APP="dist/Hop Dev.app"
+APP="dist/Hop.app"
 [[ -d "$APP" ]] || { echo "❌ $APP not produced"; exit 1; }
 ZIP="dist/Hop-${TAG}.zip"
 rm -f "$ZIP"
