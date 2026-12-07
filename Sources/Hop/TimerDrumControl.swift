@@ -106,7 +106,7 @@ struct TimerDrumControl: View {
                     commit()
                 } label: {
                     Text("\(preset)")
-                        .font(Theme.mono(10))
+                        .font(Theme.font(.caption))
                         .foregroundStyle(snappedMinutes == preset ? Theme.textPrimary : Theme.textTertiary)
                         .contentShape(Rectangle())
                 }

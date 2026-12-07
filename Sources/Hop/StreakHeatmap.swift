@@ -106,7 +106,7 @@ struct StreakHeatmap: View {
             }
             if current > 0 || longest > 0 {
                 Text("\(current) · \(longest)")
-                    .font(Theme.mono(10))
+                    .font(Theme.font(.caption))
                     .foregroundStyle(Theme.textTertiary)
                     .monospacedDigit()
                     .help("current streak · longest streak, in days")
