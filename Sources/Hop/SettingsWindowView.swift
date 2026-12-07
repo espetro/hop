@@ -184,19 +184,58 @@ struct SettingsSidebar: View {
         }
     }
 
+    /// Extra words the fixed pages answer to. They are search vocabulary,
+    /// not UI text, so they stay in English on purpose: a query typed in any
+    /// language still finds "microphone" under Permissions. Titles and module
+    /// purposes stay localized through `keywords(id:title:lang:)`.
+    private static let sectionKeywords: [String: String] = [
+        "general": "general preferences app language appearance theme icon dock launch",
+        "menu-bar": "menu bar status item icon hidden show always",
+        "layout": "layout spaces panel position size order modules",
+        "hotkeys": "hotkeys shortcuts keyboard keys chords conflicts command control option shift",
+        "permissions": "permissions accessibility screen recording microphone camera input monitoring automation",
+        "plugins": "plugins extensions add-ons install remove",
+        "automation": "automation agent cli mcp api scripts hopctl commands artificial intelligence",
+        "updates": "updates update upgrade version check release notes",
+        "guide": "guide handbook help documentation learn tutorial",
+        "about": "about version credits license information",
+    ]
+
     /// The words a page answers to: its own title, what it says about itself
     /// and what it holds. A query is matched against this whole string, so
     /// "shortcut" finds the hotkeys page and "clipboard" finds the clipboard
-    /// module's page, whichever language the window is in.
-    private func keywords(for item: Item) -> String {
-        var parts = [item.title]
-        if item.id.hasPrefix(SettingsSelection.modulePrefix) {
-            let key = String(item.id.dropFirst(SettingsSelection.modulePrefix.count))
+    /// module's page, whichever language the window is in. A module page also
+    /// carries its handbook text — the same words the command palette's
+    /// handbook entries answer to — so searching for what a module does finds
+    /// its settings page too.
+    static func keywords(id: String, title: String, lang: AppLanguage) -> String {
+        var parts = [title]
+        if id.hasPrefix(SettingsSelection.modulePrefix) {
+            let key = String(id.dropFirst(SettingsSelection.modulePrefix.count))
             if let purpose = ModulePresentation.purposeKey(key) {
                 parts.append(L10n.t(purpose, lang))
             }
+            for docKey in ModulePresentation.howKeys(key) {
+                parts.append(L10n.t(docKey, lang))
+            }
+        } else if let extra = sectionKeywords[id] {
+            parts.append(extra)
         }
         return parts.joined(separator: " ")
+    }
+
+    private func keywords(for item: Item) -> String {
+        Self.keywords(id: item.id, title: item.title, lang: lang)
+    }
+
+    /// The pages that answer the query, best answer first — the same ranking
+    /// the command palette applies, so the top sidebar row is the page the
+    /// query meant rather than whichever happens to sit higher in the list.
+    /// An empty query keeps the sidebar's own order.
+    private func ranked(_ items: [Item]) -> [Item] {
+        guard let query, !query.wrappedValue.isEmpty else { return items }
+        return SearchMatcher.rank(items, query: query.wrappedValue,
+                                  title: { $0.title }, text: { keywords(for: $0) })
     }
 
     /// Whether a page survives the query. An empty query keeps everything.
@@ -221,17 +260,6 @@ struct SettingsSidebar: View {
     /// command palette searches the same pages the window's own search field
     /// does, so a query means the same thing in both places.
     static func pages(lang: AppLanguage) -> [Page] {
-        func keywords(_ id: String, _ title: String) -> String {
-            var parts = [title]
-            if id.hasPrefix(SettingsSelection.modulePrefix) {
-                let key = String(id.dropFirst(SettingsSelection.modulePrefix.count))
-                if let purpose = ModulePresentation.purposeKey(key) {
-                    parts.append(L10n.t(purpose, lang))
-                }
-            }
-            return parts.joined(separator: " ")
-        }
-
         var pages: [Page] = [
             ("general", "gearshape", L10n.t(.aboutTabGeneral, lang)),
             ("menu-bar", "menubar.rectangle", L10n.t(.barTitle, lang)),
@@ -244,7 +272,7 @@ struct SettingsSidebar: View {
             ("guide", "book", L10n.t(.guideTab, lang)),
             ("about", "info.circle", L10n.t(.aboutTitle, lang)),
         ].map { Page(id: $0.0, icon: $0.1, title: $0.2,
-                     keywords: keywords($0.0, $0.2)) }
+                     keywords: keywords(id: $0.0, title: $0.2, lang: lang)) }
 
         for group in ModuleCatalog.settingsGroups(in: PanelView.storedModuleOrder()) {
             for id in group.modules {
@@ -252,7 +280,8 @@ struct SettingsSidebar: View {
                 let title = L10n.t(key, lang)
                 let section = "\(SettingsSelection.modulePrefix)\(id)"
                 pages.append(Page(id: section, icon: ModulePresentation.icon(id),
-                                  title: title, keywords: keywords(section, title)))
+                                  title: title,
+                                  keywords: keywords(id: section, title: title, lang: lang)))
             }
         }
         return pages
@@ -262,7 +291,7 @@ struct SettingsSidebar: View {
     /// page left in it does not appear: its caption would label nothing.
     private var visibleGroups: [(title: String, items: [Item])] {
         ModuleCatalog.settingsGroups(in: PanelView.storedModuleOrder()).compactMap { group in
-            let items = modules(in: group).filter { shows($0) }
+            let items = ranked(modules(in: group))
             guard !items.isEmpty else { return nil }
             return (Self.groupTitle(group.id, lang: lang), items)
         }
@@ -297,7 +326,7 @@ struct SettingsSidebar: View {
                 SettingsGroupLabel(title: t(.settingsTitle))
                     .padding(.leading, 10)
                     .padding(.bottom, 6)
-                ForEach(sections.filter { shows($0) }) { row($0) }
+                ForEach(ranked(sections)) { row($0) }
 
                 ForEach(visibleGroups, id: \.title) { group in
                     SettingsGroupLabel(title: group.title)
@@ -313,6 +342,36 @@ struct SettingsSidebar: View {
                         .fixedSize(horizontal: false, vertical: true)
                         .padding(.leading, 10)
                         .padding(.top, 10)
+                }
+                if query != nil {
+                    // the settings field only searches this window's pages;
+                    // the palette is the same engine over everything — actions,
+                    // handbook sections, module docs — so the row says so and
+                    // shows the chord nobody can otherwise discover
+                    Button {
+                        NotificationCenter.default.post(
+                            name: .init("hop.toggleCommandPalette"), object: nil)
+                    } label: {
+                        HStack(spacing: 8) {
+                            Image(systemName: "magnifyingglass")
+                                .font(.system(size: 11))
+                                .frame(width: 16)
+                            Text(t(.paletteSearchEverywhere))
+                                .font(Theme.font(.callout))
+                                .foregroundStyle(Theme.textSecondary)
+                            Spacer(minLength: 0)
+                            Text("⌘K")
+                                .font(Theme.font(.caption))
+                                .foregroundStyle(Theme.textTertiary)
+                        }
+                        .padding(.horizontal, 8)
+                        .padding(.vertical, 7)
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+                    .padding(.top, 10)
+                    .help(t(.paletteSearchEverywhere))
+                    .hoverHighlight(6)
                 }
             }
             .padding(10)

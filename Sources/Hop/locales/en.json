@@ -508,6 +508,7 @@
  "onboardStart": "start",
  "paletteEmpty": "nothing matches — try another word",
  "palettePlaceholder": "type a command or search…",
+ "paletteSearchEverywhere": "search everything",
  "paletteTitle": "command palette",
  "pauseMediaHint": "stops whatever is playing (music, video) when the timer rings",
  "pauseMediaLabel": "pause media when done",

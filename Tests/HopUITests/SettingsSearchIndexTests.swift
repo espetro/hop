@@ -47,4 +47,22 @@ final class SettingsSearchIndexTests: XCTestCase {
         let found = SettingsSearchIndex.filter(entries, query: "clipboard")
         XCTAssertEqual(found.map(\.section), ["module.clipboard", "module.clipboardHistory"])
     }
+
+    func testFilterPutsTheBetterMatchFirst() {
+        // "hotkeys" answers both tokens in its title; "keyboard" only one.
+        // The sidebar used to keep file order regardless — now the page the
+        // query meant sits on top, same as the command palette.
+        let entries = [entry("module.keyboard", "keyboard", "hot keys panel"),
+                       entry("hotkeys", "hotkeys", "keyboard shortcut")]
+        let found = SettingsSearchIndex.filter(entries, query: "hot key")
+        XCTAssertEqual(found.map(\.section), ["hotkeys", "module.keyboard"])
+    }
+
+    func testRankReturnsScoresBestFirst() {
+        let entries = [entry("a", "general", "about"), entry("b", "about", "version")]
+        let ranked = SettingsSearchIndex.rank(entries, query: "about")
+        XCTAssertEqual(ranked.map(\.section), ["b", "a"])
+        XCTAssertNotNil(SettingsSearchIndex.score(entries[1], query: "about"))
+        XCTAssertNil(SettingsSearchIndex.score(entries[0], query: "zzz"))
+    }
 }

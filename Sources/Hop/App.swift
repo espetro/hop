@@ -35,6 +35,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private var settingsWindow: NSWindow?
     private var palette: CommandPaletteController?
     private var paletteKeyMonitor: Any?
+    private var paletteObserver: NSObjectProtocol?
     private var converterWindow: ConverterWindow?
     private let shotWindows = ShotEditorWindows()
     private var archiveWindow: ConverterWindow?
@@ -374,6 +375,13 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             }
             self.palette?.toggle()
             return nil
+        }
+        // the settings sidebar's "search everything" row reaches the palette
+        // through this notification — the view has no handle on the app
+        paletteObserver = NotificationCenter.default.addObserver(
+            forName: .init("hop.toggleCommandPalette"), object: nil, queue: .main
+        ) { [weak self] _ in
+            MainActor.assumeIsolated { self?.palette?.toggle() }
         }
 
         let model = self.model
@@ -844,6 +852,14 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         guard safeUpdater == nil else { return }
         if let section { model.settingsSectionRequest = section.id }
         showSettingsWindow()
+    }
+
+    /// ⌘K from the app menu — the same palette the key monitor toggles; the
+    /// menu item exists so the chord is advertised where a person looks for
+    /// it, and so the palette opens from the menu when no Hop window is key.
+    func appMenuTogglePalette() {
+        guard safeUpdater == nil else { return }
+        palette?.toggle()
     }
 
     /// ⌘Q from the app menu. SPEC: docs/spec.md — "Dock presence", ⌘Q with a window open.
@@ -2078,6 +2094,12 @@ struct HopApp: App {
                     appDelegate.appMenuOpenSettings()
                 }
                 .keyboardShortcut(",")
+            }
+            CommandGroup(after: .appSettings) {
+                Button(L10n.t(.paletteSearchEverywhere, L10n.current).capitalizedFirst) {
+                    appDelegate.appMenuTogglePalette()
+                }
+                .keyboardShortcut("k")
             }
             CommandGroup(replacing: .appTermination) {
                 Button(L10n.t(.menuCloseWindows, L10n.current).capitalizedFirst) {

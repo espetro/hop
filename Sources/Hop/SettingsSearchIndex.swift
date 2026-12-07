@@ -36,10 +36,23 @@ enum SettingsSearchIndex {
             .init(title: entry.title, text: entry.keywords), query: query)
     }
 
-    /// The pages that answer to the query, in the order they were given. The
-    /// order is the sidebar's own: the first match is the page a person would
-    /// have picked by hand.
+    /// How well a page answers the query, or nil when it does not answer at
+    /// all — the same score the command palette ranks by.
+    static func score(_ entry: SettingsSearchEntry, query: String) -> Int? {
+        SearchMatcher.score(
+            .init(title: entry.title, text: entry.keywords), query: query)
+    }
+
+    /// The pages that answer to the query, best answer first. Ties keep the
+    /// order they were given — the caller's order is the sidebar's own, so
+    /// equally good matches still read top to bottom the way the window does.
+    static func rank(_ entries: [SettingsSearchEntry], query: String) -> [SettingsSearchEntry] {
+        SearchMatcher.rank(entries, query: query,
+                           title: { $0.title }, text: { $0.keywords })
+    }
+
+    /// The pages that answer to the query, best first.
     static func filter(_ entries: [SettingsSearchEntry], query: String) -> [SettingsSearchEntry] {
-        entries.filter { matches($0, query: query) }
+        rank(entries, query: query)
     }
 }
