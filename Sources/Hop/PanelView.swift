@@ -1663,14 +1663,18 @@ struct PanelView: View {
         // timer display behind it.
         if editingCycleIndex != nil {
             if let ch = press.characters.first, ch.isNumber, let d = ch.wholeNumberValue {
-                cycleEditor.typeDigit(d)
-                writeCycleTemplate(cycleEditor.template)
+                var next = cycleEditor
+                next.typeDigit(d)
+                cycleEditor = next
+                writeCycleTemplate(next.template)
                 return .handled
             }
             switch press.key {
             case .delete:
-                cycleEditor.backspace()
-                writeCycleTemplate(cycleEditor.template)
+                var next = cycleEditor
+                next.backspace()
+                cycleEditor = next
+                writeCycleTemplate(next.template)
                 return .handled
             case .escape:
                 cycleEditor.clearSelection()
