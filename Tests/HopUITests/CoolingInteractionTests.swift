@@ -226,4 +226,36 @@ final class CoolingInteractionTests: XCTestCase {
         XCTAssertEqual(opened, 1)
         XCTAssertTrue(service.requests.isEmpty)
     }
+
+    func testInstallActionFollowsFanCapabilityAndServiceUse() async throws {
+        withCleanState()
+        let fan = HopHardwareKit.FanReading(id: 0, rpm: 2400, minimum: 1200, maximum: 6300, manual: false)
+        for (allowsFanControls, controllable, lidActive, expected) in [
+            (true, true, false, true),
+            (false, true, false, false),
+            (true, false, false, false),
+            (false, false, true, true),
+        ] {
+            let service = Service()
+            service.state = .missing
+            service.value.fans = controllable ? [fan] : []
+            service.value.supportsControl = controllable
+            service.value.fanAvailability = controllable ? .controllable : .unavailable
+            service.value.lid = lidActive
+            service.value.active = lidActive
+            let controller = CoolingController(service: service, knownFanless: false)
+            await controller.refresh()
+            Snapshot.active = false
+            let host = NSHostingView(rootView: CoolingView(controller: controller, lang: .en,
+                                                           allowsFanControls: allowsFanControls).frame(width: 500))
+            let window = NSWindow(contentRect: NSRect(x: 0, y: 0, width: 500, height: 650),
+                styleMask: [.borderless], backing: .buffered, defer: false)
+            window.isReleasedWhenClosed = false; window.contentView = host
+            host.layoutSubtreeIfNeeded()
+            XCTAssertEqual(button("hop.cooling.service.install", in: host) != nil, expected,
+                           "allowsFanControls=\(allowsFanControls), controllable=\(controllable), lidActive=\(lidActive)")
+            window.close(); controller.close()
+            Snapshot.active = true
+        }
+    }
 }

@@ -102,7 +102,12 @@ struct CoolingView: View {
                     .foregroundStyle(controller.snapshot.restorationPending ? Theme.accentOrange : Theme.textSecondary)
                     .fixedSize(horizontal: false, vertical: true)
             }
-            if !controller.serviceEnabled, controller.fanAvailability != .fanless || !allowsFanControls {
+            if HardwareServiceHint.showsInstallInCoolingWindow(
+                serviceEnabled: controller.serviceEnabled,
+                approvalRequired: controller.approvalRequired,
+                fanControlsOffered: offersFanControls,
+                serviceInUse: controller.serviceInUse
+            ) {
                 VStack(alignment: .leading, spacing: 8) {
                     Text(t(controller.approvalRequired ? .hardwareApprovalHint : .hardwareInstallHint))
                         .font(Theme.font(.caption)).foregroundStyle(Theme.textSecondary)

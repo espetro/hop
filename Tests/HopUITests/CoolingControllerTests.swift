@@ -605,12 +605,95 @@ final class CoolingControllerTests: XCTestCase {
         XCTAssertTrue(controller.hasReadings)
     }
 
+    func testMissingServiceBannerFollowsModuleAndObservedFanCapability() async throws {
+        let (controller, service) = try fixture()
+        service.state = .missing
+        controller.reconcilePermissions(enabledModules: [], requestOnEnable: false)
+        XCTAssertNil(controller.permissionIssue)
+        XCTAssertEqual(service.registrationAttempts, 0)
+
+        controller.reconcilePermissions(enabledModules: ["awake"], requestOnEnable: false)
+        XCTAssertNil(controller.permissionIssue, "ordinary keep-awake needs no administrator service")
+        XCTAssertEqual(service.registrationAttempts, 0)
+
+        controller.reconcilePermissions(enabledModules: ["system"], requestOnEnable: false)
+        XCTAssertEqual(controller.permissionIssue, .missing,
+                       "before readings exist, a Mac not known to be fanless may need fan setup")
+        XCTAssertEqual(service.registrationAttempts, 0)
+
+        service.hardware.reading.fans = []
+        controller.open()
+        defer { controller.close() }
+        await controller.refresh()
+        XCTAssertTrue(controller.hasReadings)
+        XCTAssertEqual(controller.fanAvailability, .unavailable)
+        XCTAssertNil(controller.permissionIssue, "readings that confirm no controllable fans hide the banner")
+
+        service.hardware.reading.fans = [.init(id: 0, rpm: 1200, minimum: 1000, maximum: 6000, manual: false)]
+        await controller.refresh()
+        XCTAssertEqual(controller.fanAvailability, .controllable)
+        XCTAssertEqual(controller.permissionIssue, .missing)
+
+        controller.reconcilePermissions(enabledModules: ["awake"], requestOnEnable: false)
+        XCTAssertNil(controller.permissionIssue)
+    }
+
+    func testMissingServiceBannerIsHiddenOnAKnownFanlessMac() throws {
+        let (fanless, service) = try fixture(knownFanless: true)
+        service.state = .missing
+        fanless.reconcilePermissions(enabledModules: ["system", "awake"], requestOnEnable: false)
+        XCTAssertFalse(fanless.fanControlPossible)
+        XCTAssertNil(fanless.permissionIssue)
+    }
+
+    func testAwakeOnlyLidSessionRegistersMissingServiceAndClearsUseWhenStopped() async throws {
+        let (controller, service) = try fixture()
+        service.state = .missing
+        controller.reconcilePermissions(enabledModules: ["awake"], requestOnEnable: false)
+        XCTAssertFalse(controller.serviceInUse)
+        XCTAssertNil(controller.permissionIssue)
+
+        try await controller.setLid(true, until: nil)
+        XCTAssertEqual(service.registrationAttempts, 1)
+        XCTAssertTrue(controller.serviceInUse)
+        XCTAssertTrue(controller.lidInUse)
+        XCTAssertNil(controller.permissionIssue)
+
+        try await controller.setLid(false, until: nil)
+        XCTAssertFalse(controller.serviceInUse)
+        XCTAssertFalse(controller.lidInUse)
+        XCTAssertNil(controller.permissionIssue)
+    }
+
+    func testLidSessionKeepsMissingBannerWhileHelperIsMissing() async throws {
+        let (controller, service) = try fixture()
+        service.state = .missing
+        controller.reconcilePermissions(enabledModules: ["awake"], requestOnEnable: false)
+        try await controller.setLid(true, until: nil)
+        XCTAssertNil(controller.permissionIssue)
+
+        controller.open()
+        defer { controller.close() }
+        service.state = .missing
+        await controller.refresh()
+        XCTAssertTrue(controller.serviceInUse)
+        XCTAssertEqual(controller.permissionIssue, .missing,
+                       "an active closed-lid lease whose helper vanished still needs setup")
+
+        service.state = .enabled
+        try await controller.setLid(false, until: nil)
+        await controller.refresh()
+        XCTAssertFalse(controller.serviceInUse)
+        XCTAssertNil(controller.permissionIssue)
+    }
+
     /// Lets the controller's background-style tasks (install, permission request) finish.
     private func settle() async { for _ in 0..<50 { await Task.yield() } }
 
     private func fixture(persistenceSucceeds: Bool = true, openSettings: @escaping () -> Void = {},
                          observing: NotificationCenter? = nil,
-                         napGuard: AppNapGuard? = nil) throws -> (CoolingController, ClientService) {
+                         napGuard: AppNapGuard? = nil,
+                         knownFanless: Bool = false) throws -> (CoolingController, ClientService) {
         let defaults = UserDefaults.standard
         let keys = ["hardwareUpdateTransaction", "hardwareUpdateUnregistered"]
         let saved = keys.map { defaults.object(forKey: $0) }
@@ -622,7 +705,7 @@ final class CoolingControllerTests: XCTestCase {
         let controller = CoolingController(service: service,
             lockFactory: { try AppProcessLock(directory: directory, name: "hardware") },
             persistPreferences: { persistenceSucceeds }, openSettings: openSettings,
-            notificationCenter: observing ?? .default, napGuard: napGuard)
+            notificationCenter: observing ?? .default, napGuard: napGuard, knownFanless: knownFanless)
         addTeardownBlock { @MainActor in
             controller.close(); service.exitApp()
             for (key, value) in zip(keys, saved) {

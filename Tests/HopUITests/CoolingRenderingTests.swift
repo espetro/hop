@@ -297,6 +297,43 @@ final class CoolingRenderingTests: XCTestCase {
         XCTAssertEqual(window.contentRect(forFrameRect: window.frame).height, limit, accuracy: 1)
     }
 
+    func testPermissionsAdminRowAppearsOnlyWhileTheHardwareServiceCanBeUsed() async {
+        let wasSnapshot = Snapshot.active
+        let savedTabs = UserDefaults.standard.object(forKey: SettingsKey.panelTabs)
+        Snapshot.active = true
+        defer {
+            Snapshot.active = wasSnapshot
+            if let savedTabs { UserDefaults.standard.set(savedTabs, forKey: SettingsKey.panelTabs) }
+            else { UserDefaults.standard.removeObject(forKey: SettingsKey.panelTabs) }
+        }
+        func adminRowVisible(systemOn: Bool, fanless: Bool = false, fanControllable: Bool = false,
+                             state: CoolingServiceState = .missing, adaptive: Set<String>? = nil) async -> Bool {
+            UserDefaults.standard.set(PanelTabsModel(
+                tabs: [PanelTab(icon: "house", moduleKeys: ["system", "awake"])],
+                hidden: systemOn ? ["awake"] : ["system", "awake"]).encoded(), forKey: SettingsKey.panelTabs)
+            let service = RenderCoolingService(fanControllable ? "enabled" : "unsupported")
+            service.state = state
+            let controller = CoolingController(service: service, knownFanless: fanless)
+            await controller.refresh()
+            let view = PermissionsView(lang: .en, enabledModules: adaptive, cooling: controller)
+            let visible = view.items.contains { $0.id == "admin" }
+            controller.close()
+            return visible
+        }
+        let hiddenByDefault = await adminRowVisible(systemOn: false)
+        let fanlessMonitor = await adminRowVisible(systemOn: true, fanless: true)
+        let unreadableMonitor = await adminRowVisible(systemOn: true)
+        let fanCapableMonitor = await adminRowVisible(systemOn: true, fanControllable: true)
+        let pendingApproval = await adminRowVisible(systemOn: false, state: .approval)
+        let adaptiveAwakeOnly = await adminRowVisible(systemOn: true, adaptive: ["awake"])
+        XCTAssertFalse(hiddenByDefault)
+        XCTAssertFalse(fanlessMonitor)
+        XCTAssertFalse(unreadableMonitor)
+        XCTAssertTrue(fanCapableMonitor)
+        XCTAssertTrue(pendingApproval)
+        XCTAssertFalse(adaptiveAwakeOnly)
+    }
+
     func testCoolingRendersModesAndApprovalInBothThemes() throws {
         let defaults = UserDefaults.standard
         let saved = defaults.object(forKey: Theme.themeKey)

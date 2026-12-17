@@ -200,6 +200,21 @@ final class CoolingController: ObservableObject {
             || (pendingFanPolicy.map { $0.mode != .automatic } ?? false)
     }
 
+    var fanControlPossible: Bool {
+        HardwareServiceHint.fanControlPossible(
+            fanModuleEnabled: hardwareModules.contains("system"),
+            knownFanless: knownFanless,
+            hasReadings: hasReadings,
+            fanControllable: fanAvailability == .controllable)
+    }
+
+    var lidInUse: Bool {
+        desired.lid || snapshot.lid || pendingLidTarget == true || snapshot.restorationPending
+    }
+
+    var serviceInUse: Bool { reliesOnService || releasePending }
+    var servicePresent: Bool { serviceEnabled || approvalRequired }
+
     func reconnect() {
         guard !preview, !inFlight, !busy else { return }
         service.invalidate()
@@ -219,7 +234,9 @@ final class CoolingController: ObservableObject {
             issue = .unavailable
         } else {
             switch serviceState {
-            case .missing: issue = .missing
+            case .missing:
+                issue = HardwareServiceHint.showsMissingBanner(
+                    fanControlPossible: fanControlPossible, serviceInUse: serviceInUse) ? .missing : nil
             case .approval: issue = .approval
             case .unavailable: issue = .unavailable
             // SPEC: docs/spec.md — Protected lid sessions (reconnects on its own)
@@ -484,6 +501,7 @@ final class CoolingController: ObservableObject {
         service.invalidate()
         desired = .init(); lidDeadline = nil
         releasePending = true
+        updatePermissionIssue()
         startTimer()
     }
 
@@ -584,6 +602,7 @@ final class CoolingController: ObservableObject {
                 hasReadings = true
             }
         }
+        updatePermissionIssue()
         stopTimerIfIdle()
     }
 
