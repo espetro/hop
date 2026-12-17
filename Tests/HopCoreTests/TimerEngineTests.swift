@@ -391,12 +391,14 @@ final class CycleTests: XCTestCase {
         engine.startCycle(work: 1500, rest: 300, rounds: 2)
 
         XCTAssertEqual(engine.state, .running)
-        XCTAssertEqual(engine.cycle, .init(isWork: true, round: 1, rounds: 2))
+        XCTAssertEqual(engine.cycle, .init(isWork: true, round: 1, rounds: 2,
+                                            next: .init(isWork: false, duration: 300)))
         XCTAssertEqual(engine.remaining, 1500, accuracy: 0.001)
 
         advance(1501); engine.tick() // work ends → rest
         XCTAssertEqual(engine.state, .running)
-        XCTAssertEqual(engine.cycle, .init(isWork: false, round: 1, rounds: 2))
+        XCTAssertEqual(engine.cycle, .init(isWork: false, round: 1, rounds: 2,
+                                            next: .init(isWork: true, duration: 1500)))
         XCTAssertEqual(phaseChanges, [false])
 
         advance(301); engine.tick() // rest ends → work 2
@@ -428,6 +430,73 @@ final class CycleTests: XCTestCase {
         engine.startCycle(work: 60, rest: 30, rounds: 3)
         engine.setPreset(minutes: 10)
         XCTAssertNil(engine.cycle)
+    }
+
+    func testTheCycleSaysWhatComesNext() {
+        engine.startCycle(work: 1500, rest: 300, rounds: 2)
+        XCTAssertEqual(engine.cycle?.next, CyclePhase(isWork: false, duration: 300))
+        advance(1501); engine.tick()
+        XCTAssertEqual(engine.cycle?.next, CyclePhase(isWork: true, duration: 1500))
+        advance(301); engine.tick()
+        // the last round has no rest after it
+        XCTAssertNil(engine.cycle?.next)
+    }
+}
+
+final class TimerCueTests_Engine: XCTestCase {
+    private var clock: Date!
+    private var engine: TimerEngine!
+
+    override func setUp() {
+        super.setUp()
+        clock = Date(timeIntervalSinceReferenceDate: 5_000_000)
+        engine = TimerEngine(duration: 600, now: { self.clock })
+    }
+
+    func testStartIsHeardOnce() {
+        var starts = 0
+        engine.onStart = { starts += 1 }
+        engine.start()
+        XCTAssertEqual(starts, 1)
+    }
+
+    func testResumeIsHeardToo() {
+        var starts = 0
+        engine.onStart = { starts += 1 }
+        engine.start()
+        engine.pause()
+        engine.resume()
+        XCTAssertEqual(starts, 2)
+    }
+
+    func testAPhaseRollingOnIsNotAStart() {
+        var starts = 0
+        engine.onStart = { starts += 1 }
+        engine.startCycle(work: 60, rest: 30, rounds: 3)
+        XCTAssertEqual(starts, 0) // the cycle was started by the test, not by a user
+    }
+
+    func testTheBeatComesOnceASecondWhileRunning() {
+        var beats: [Date] = []
+        engine.onBeat = { beats.append($0) }
+        engine.start()
+        clock = clock.addingTimeInterval(0.3); engine.tick()
+        clock = clock.addingTimeInterval(0.3); engine.tick()
+        clock = clock.addingTimeInterval(0.3); engine.tick()
+        clock = clock.addingTimeInterval(0.3); engine.tick()
+        XCTAssertEqual(beats.count, 1)
+        clock = clock.addingTimeInterval(1); engine.tick()
+        XCTAssertEqual(beats.count, 2)
+    }
+
+    func testTheBeatStopsWhenTheTimerStops() {
+        var beats = 0
+        engine.onBeat = { _ in beats += 1 }
+        engine.start()
+        clock = clock.addingTimeInterval(1); engine.tick()
+        engine.pause()
+        clock = clock.addingTimeInterval(1); engine.tick()
+        XCTAssertEqual(beats, 1)
     }
 }
 
@@ -484,13 +553,15 @@ final class PreparedCycleTests: XCTestCase {
         let engine = TimerEngine(duration: 600, now: { clock })
         engine.prepareCycle(work: 1500, rest: 300, rounds: 3)
         XCTAssertEqual(engine.state, .idle)
-        XCTAssertEqual(engine.cycle, .init(isWork: true, round: 1, rounds: 3))
+        XCTAssertEqual(engine.cycle, .init(isWork: true, round: 1, rounds: 3,
+                                            next: .init(isWork: false, duration: 300)))
         XCTAssertEqual(engine.remaining, 1500) // the display shows the work phase
 
         engine.toggle() // play
         XCTAssertEqual(engine.state, .running)
         clock = clock.addingTimeInterval(1501)
         engine.tick()
-        XCTAssertEqual(engine.cycle, .init(isWork: false, round: 1, rounds: 3))
+        XCTAssertEqual(engine.cycle, .init(isWork: false, round: 1, rounds: 3,
+                                            next: .init(isWork: true, duration: 1500)))
     }
 }

@@ -85,6 +85,8 @@ final class AppModel: ObservableObject {
     let barChanged = PassthroughSubject<Void, Never>()
     private var redraw = PanelRedraw()
     private var lastClockSignature: TimerEngine.Signature?
+    /// When the running timer last ticked, so the next tick knows its place.
+    private var lastRunningTick: Date?
 
     /// Incremented on every theme change: .id(themeVersion) recreates views
     /// that SwiftUI would otherwise not redraw (their inputs did not change).
@@ -305,6 +307,36 @@ final class AppModel: ObservableObject {
             // is opened (acknowledged), reset, or a new start.
             Alerts.fire(mode: AlertMode.current, categoryID: ReminderScheduler.timerCategoryID)
             self?.plugins.timerFinished()
+        }
+        // The start says the timer began; the finish says it is over. A user
+        // who silenced the finish gets no start chirp either — the finish
+        // setting is the louder of the two opinions about the timer.
+        engine.onStart = { [weak self] in
+            guard let self else { return }
+            // the beat of the new run starts from its beginning: the tick
+            // waits for the boundary it crosses, it does not sound at once
+            self.lastRunningTick = Date()
+            let cue = TimerCuePolicy.startCue(requested: TimerSettings.startCue,
+                                              finish: AlertMode.current.cue)
+            switch cue {
+            case .silent:
+                break
+            case .soundOnly:
+                Sounds.startCue()
+            case .soundAndBanner:
+                Sounds.startCue()
+                Alerts.noticeIfAllowed(title: L10n.t(.timerStartedTitle, L10n.current),
+                                       body: TimeFormatting.display(self.engine.duration))
+            }
+        }
+        // A running timer that ticks while it runs, if the user wants one.
+        engine.onBeat = { [weak self] moment in
+            guard let self else { return }
+            guard TimerTickPolicy.shouldTick(TimerSettings.runningTick,
+                                             at: moment,
+                                             lastTick: self.lastRunningTick) else { return }
+            self.lastRunningTick = moment
+            Sounds.runningTick()
         }
         NotificationCenter.default.addObserver(forName: ModuleActivation.timerPlusFiveRequested, object: nil, queue: .main) { [weak self] _ in
             // +5 on the expiry banner: a fresh five-minute countdown, not an
