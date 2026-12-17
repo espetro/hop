@@ -37,10 +37,10 @@ struct PermissionsView: View {
     /// SPEC: docs/spec.md — "Permissions (settings window)", the 2s re-read.
     @State private var poll = 0
     /// SPEC: docs/spec.md — "Permissions (settings window)", system reads stay off the main thread.
-    @ObservedObject private var cooling = CoolingController.shared
+    @ObservedObject var cooling: CoolingController = .shared
     @ObservedObject private var login = LaunchAtLogin.shared
 
-    private struct Item: Identifiable {
+    struct Item: Identifiable {
         let id: String
         let symbol: String
         let title: L10nKey
@@ -56,7 +56,8 @@ struct PermissionsView: View {
     }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 12) {
+        _ = poll
+        return VStack(alignment: .leading, spacing: 12) {
             ForEach(items) { item in
                 row(item)
             }
@@ -129,6 +130,9 @@ struct PermissionsView: View {
                 await MainActor.run { notificationsGranted = granted }
             }
         }
+        .onReceive(NotificationCenter.default.publisher(for: ModuleActivation.didChange)) { _ in
+            poll &+= 1
+        }
     }
 
     private var microphoneGranted: Bool? {
@@ -161,8 +165,7 @@ struct PermissionsView: View {
         }
     }
 
-    private var items: [Item] {
-        _ = poll
+    var items: [Item] {
         let all: [Item] = [
             Item(id: "network", symbol: "arrow.down.circle", title: .permNetworkTitle,
                  body: .permNetworkBody, granted: nil, settingsURL: nil),
@@ -199,8 +202,14 @@ struct PermissionsView: View {
                  settingsURL: nil,
                  grant: { Task { await login.set(true) } }),
         ]
-        guard let enabledModules else { return all }
-        return all.filter { includedInAdaptive($0.id, enabled: enabledModules) }
+        let visible = HardwareServiceHint.showsAdminPermissionRow(
+            fanControlPossible: cooling.fanControlPossible,
+            lidInUse: cooling.lidInUse,
+            servicePresent: cooling.servicePresent,
+            legacyLidRule: KeepAwakeController.lidRuleInstalled)
+            ? all : all.filter { $0.id != "admin" }
+        guard let enabledModules else { return visible }
+        return visible.filter { includedInAdaptive($0.id, enabled: enabledModules) }
     }
 
     /// SPEC: docs/spec.md — "A permission that goes missing says so", the restart.

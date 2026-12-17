@@ -1549,6 +1549,9 @@ modules sits exactly in the middle: top inset = bottom inset = 16pt.
   current manual readback from every owned fan and full control capability.
   Native buttons have no blue focus ring. Open Settings appears only while
   approval is required; an approved service does not retain that action.
+  The cooling window offers service installation only while controllable fans
+  are offered, approval is pending, or the service is in use; opening it from
+  Keep Awake with lid mode off and no controllable fans does not ask to install.
   A fanless or unsupported Mac shows the capability explanation and temperature,
   without a mode grid or Apply action. Old inactive cutoff messages from another
   session do not appear as a current error; restoration and current failures stay
@@ -5920,7 +5923,9 @@ Found on 2026-09-17: a film downloaded, moved out of Downloads and removed with
   at login. Each body is one sentence: a paragraph per permission read as a
   wall, and the page is scanned rather than studied. A seventh row — `restart` —
   joins them once something has been asked for in this run; see the restart under
-  "A permission that goes missing says so".
+  "A permission that goes missing says so". The administrator row appears only
+  while the hardware service is in use or could be used (see "Hardware service
+  and legacy lid rules"); adaptive onboarding still leaves it out.
 
 ### Hardware service and legacy lid rules
 
@@ -5975,6 +5980,19 @@ Found on 2026-09-17: a film downloaded, moved out of Downloads and removed with
   This check adds no idle polling and never registers or rearms hardware controls.
   No automatic permission check rearms fan/lid control or bypasses update fences.
   Snapshots and onboarding do not request or open system permission UI.
+- **Missing-service prompts follow actual need** (`HardwareServiceHint`,
+  `HardwareServiceHintTests`, `CoolingControllerTests`,
+  `CoolingInteractionTests`). The panel banner, the
+  cooling window's install block, and the Permissions administrator row ask for
+  the helper only while it is in use or could be used. It is in use when a manual
+  fan policy or release is pending, or a closed-lid session is requested, active,
+  or restoring; it could be used when the monitor module is on and the Mac is not
+  known to be fanless (once local readings arrive, only if fans are controllable).
+  Ordinary Keep Awake holds a power assertion without the helper, so Keep Awake
+  alone with lid mode off shows no install prompt; arming lid mode registers the
+  service on demand. Pending service approval always keeps the prompt reachable,
+  and the Permissions administrator row also stays while a legacy
+  `/etc/sudoers.d/hop-pmset` rule exists so Revoke remains reachable.
 - Ending a protected lid lease restores fan settings and the sleep override before
   re-evaluating the current lid state. If the lid is still closed and macOS reports
   that closing it should cause sleep, the service requests normal system sleep;
