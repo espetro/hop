@@ -69,6 +69,18 @@ enum Sounds {
         play("Glass")
     }
 
+    /// The timer starting: its own sound, so "it began" does not sound like
+    /// "it ended". A short tink, not the glass that means the time is up.
+    static func startCue() {
+        play("Tink")
+    }
+
+    /// A running timer that ticks while it runs. Quiet by design: it says
+    /// "still going", not "look at me".
+    static func runningTick() {
+        play("Pop", gain: 0.25)
+    }
+
     /// A batch of files finished converting. Its own sound rather than the
     /// timer's: the alarm means "your time is up" and a converted folder does
     /// not. Loud enough to be heard over a browser.

@@ -95,6 +95,7 @@ enum L10nKey: String, CaseIterable {
     case tabTimer, tabSystem, tabEmptyHint, tabChangeIcon, tabDelete, tabNew, tabMaxHint, moduleMoveTo, back, settingsTitle, systemSettingsTitle
     case dragToSet, awakeOff, minUnit
     case menuBarCountdown, launchAtLogin, onFinish, language, languageAuto
+    case onStart, timerTickLabel, tickOff, tickEveryMinute, tickEverySecond, timerStartedTitle
     case soundBanner, soundOnly, silent
     case memPressureNote, thermalNote
     case thLoad, thGpu, thDisk, thBatt, thBattNote, colYellow, colRed, resetDefaults
@@ -166,6 +167,7 @@ enum L10nKey: String, CaseIterable {
     case stopwatchLabel, showPresetsLabel, showCyclesLabel
     case awakeKeepDisplayNote
     case cyclesLabel, workLabel, restLabel, cycleTemplatesLabel
+    case roundsLabel, cycleEditLabel, tipCycleEdit, cycleEditHint
     case themeLabel, themeDark, themeLight, onboardStart
     case soundsLabel, volumeLabel, muteAllLabel, muteAllNote, awakeCuesLabel, scrubTicksLabel, alarmStopLabel
     case resetThresholds

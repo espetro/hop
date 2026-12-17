@@ -1,4 +1,5 @@
 import Foundation
+import HopCore
 
 /// The app's identifier for Application Support directories and Launch
 /// Services registration: the real bundle id when one exists (production
@@ -45,6 +46,12 @@ enum SettingsKey {
     /// Show the active tracker task's ticking "today" time in the menu bar; off by default.
     static let trackerTimeInBar = "trackerTimeInBar"
     static let alertMode = "alertMode"
+    /// What the timer says when it starts: nothing, a sound, a sound and a
+    /// banner. Its own setting, because "start" and "finish" are two
+    /// different moments.
+    static let timerStartCue = "timerStartCue"
+    /// How often a running timer ticks: never, every minute, every second.
+    static let timerRunningTick = "timerRunningTick"
     static let monitorCoolingVisible = "monitorCoolingVisible"
     static let appLanguage = "appLanguage" // "auto" or an AppLanguage code
     /// Red "!" on the left of the icon when the monitor hits the red zone; off by default.
@@ -249,5 +256,31 @@ enum AlertMode: String, CaseIterable, Identifiable {
     static var current: AlertMode {
         let raw = UserDefaults.standard.string(forKey: SettingsKey.alertMode) ?? ""
         return AlertMode(rawValue: raw) ?? .soundAndBanner
+    }
+
+    /// The finish setting read as a start cue: the same three answers.
+    var cue: TimerCue {
+        switch self {
+        case .soundAndBanner: return .soundAndBanner
+        case .soundOnly: return .soundOnly
+        case .silent: return .silent
+        }
+    }
+}
+
+/// The timer's own two settings, read from the defaults the panel writes.
+/// SPEC: docs/spec.md — "Timer".
+enum TimerSettings {
+    /// What the timer says when it starts. A sound only, unless the user
+    /// asks for more or for less.
+    static var startCue: TimerCue {
+        let raw = UserDefaults.standard.string(forKey: SettingsKey.timerStartCue) ?? ""
+        return TimerCue(rawValue: raw) ?? .soundOnly
+    }
+
+    /// How often a running timer ticks. Never, unless the user asks.
+    static var runningTick: TimerTickCadence {
+        let raw = UserDefaults.standard.string(forKey: SettingsKey.timerRunningTick) ?? ""
+        return TimerTickCadence(rawValue: raw) ?? .off
     }
 }
