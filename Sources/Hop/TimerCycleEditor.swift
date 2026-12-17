@@ -75,6 +75,8 @@ struct CycleTemplateEditor: View {
                 guard steps != applied else { return }
                 dragSteps[field] = steps
                 var next = editor
+                // a grabbed figure is the figure being written: it lights up
+                next.select(field)
                 next.step(field, by: steps - applied)
                 editor = next
                 onChange(next.template)

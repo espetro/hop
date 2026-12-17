@@ -313,6 +313,9 @@ final class AppModel: ObservableObject {
         // setting is the louder of the two opinions about the timer.
         engine.onStart = { [weak self] in
             guard let self else { return }
+            // the beat of the new run starts from its beginning: the tick
+            // waits for the boundary it crosses, it does not sound at once
+            self.lastRunningTick = Date()
             let cue = TimerCuePolicy.startCue(requested: TimerSettings.startCue,
                                               finish: AlertMode.current.cue)
             switch cue {

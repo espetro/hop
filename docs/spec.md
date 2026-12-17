@@ -1314,6 +1314,7 @@ modules sits exactly in the middle: top inset = bottom inset = 16pt.
   ("Tink", against the finish's "Glass"). **The finish setting has the last
   word**: a user who silenced the finish gets no start chirp either
   (`HopCore.TimerCuePolicy.startCue`). The rules are in HopCore and tested.
+  A resumed timer says it is going again — the pause was a pause, not an end.
 - **A running timer can tick**: never (default), every minute or every
   second. The tick is a quiet "Pop" at a quarter of the gain of a real
   sound, so a minute-by-minute tick is a sign of life and not an alarm.
