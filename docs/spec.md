@@ -1257,6 +1257,33 @@ modules sits exactly in the middle: top inset = bottom inset = 16pt.
 - Work-rest cycle presets: "work/rest×rounds" (e.g. 25/5×4);
   the section header is "work-rest cycles"; cards and digits are the same
   size as the time presets (font 11, NumericField 44×24).
+- **The cycle's stage is said out loud, under the display**: which phase is
+  running, which round it is and what comes next ("work 2/4 → rest 5:00").
+  The stage is not part of the templates, so it stays visible even when the
+  cycles row is switched off; it is the only thing that names the phase
+  while a cycle runs (the templates row only says what COULD be started).
+  The colour follows the phase: yellow armed, green work, cyan rest, orange
+  paused. The rules live in `HopCore.CyclePlan` and `HopCore.CycleTemplate`,
+  the phase's own length in `CyclePhase`.
+- **A cycle is written in the panel, not only in the settings.** Each cycle
+  template wears a pencil; the pencil opens an inline editor under the row
+  with three numbers — work, rest, rounds — written the way a time is
+  written: a dragged figure (six points of travel per step) or typed digits
+  that slide in from the right, the field being written lit yellow. A typed
+  digit replaces the number and the range clamps the value without touching
+  the digits behind the clamp (work 1…180, rest 0…60, rounds 1…12). The
+  editor writes to the same `cycleTemplates` storage as the settings, and
+  writes the template back in place, so a cycle being edited does not jump
+  to another place in the row. The rules are `HopCore.CycleEditor`, tested
+  without a view; the panel only draws them. While the editor is open the
+  digits belong to it: Esc ends the edit, Return ends it too, and the
+  keyboard capture covers the editor (the panel keeps focus).
+- **The presets are chips, not marks on a scale.** The row of bare figures
+  under the display read as one long ruler with the time somewhere in the
+  middle, so the presets and the cycle templates wear the same chip
+  treatment as every other choice in the panel. The digits remain the only
+  hand-set duration — no minute strip is added back (the strip was removed
+  in 05e9d93a and released in 2.6.1).
 - Time input: scrubbing on the display and per-digit-group entry. Scrubbing
   works in ALL display styles (dots/text/units) identically: the digit-group
   zone is computed from the display's actual width (`TimerDigits`, tested), with
@@ -1280,6 +1307,18 @@ modules sits exactly in the middle: top inset = bottom inset = 16pt.
   during a countdown.
 - ±5 ("min" capsules) work while running; "−5" while running drives to
   0 → finish; `targetDate` is @Published, the UI doesn't wait for the ticker.
+- **The start has its own cue.** The timer said it was over but never that
+  it had begun, and a long run gave no sign of being alive. The start now
+  offers the same three answers as the finish (silent / sound only / sound
+  + banner, default sound only) under its own setting, with its own sound
+  ("Tink", against the finish's "Glass"). **The finish setting has the last
+  word**: a user who silenced the finish gets no start chirp either
+  (`HopCore.TimerCuePolicy.startCue`). The rules are in HopCore and tested.
+- **A running timer can tick**: never (default), every minute or every
+  second. The tick is a quiet "Pop" at a quarter of the gain of a real
+  sound, so a minute-by-minute tick is a sign of life and not an alarm.
+  The beat that crosses a boundary sounds; the ones inside it do not
+  (`HopCore.TimerTickPolicy.shouldTick`).
 - Finish: signal per setting (sound+banner / sound / silent). Every banner in
   the app goes through `Alerts.fire`, and every caller supplies BOTH a title and
   a body. The helper still owns a default pair for the timer, but a caller that

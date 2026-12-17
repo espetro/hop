@@ -3,10 +3,12 @@ import Foundation
 /// How loud a cue is: nothing, a sound, a sound and a banner. The timer
 /// setting offers the same three for the start and for the finish, so the
 /// two read the same way in the panel. Tests: `TimerCueTests`.
-public enum TimerCue: String, CaseIterable, Sendable {
+public enum TimerCue: String, CaseIterable, Identifiable, Sendable {
     case silent
     case soundOnly
     case soundAndBanner
+
+    public var id: String { rawValue }
 }
 
 /// Which cue the timer makes, and when.
@@ -22,10 +24,12 @@ public enum TimerCuePolicy {
 }
 
 /// How often a running timer ticks.
-public enum TimerTickCadence: String, CaseIterable, Sendable {
+public enum TimerTickCadence: String, CaseIterable, Identifiable, Sendable {
     case off
     case minute
     case second
+
+    public var id: String { rawValue }
 }
 
 /// When a running timer ticks.

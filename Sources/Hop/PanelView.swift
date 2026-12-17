@@ -39,6 +39,8 @@ struct PanelView: View {
     @AppStorage(MarkupSettings.holdChordKey) private var holdChordStored = ""
     @AppStorage(SettingsKey.trackerTimeInBar) private var trackerTimeInBar = false
     @AppStorage(SettingsKey.alertMode) private var alertModeRaw = AlertMode.soundAndBanner.rawValue
+    @AppStorage(SettingsKey.timerStartCue) private var timerStartCueRaw = TimerCue.soundOnly.rawValue
+    @AppStorage(SettingsKey.timerRunningTick) private var timerRunningTickRaw = TimerTickCadence.off.rawValue
     @AppStorage(MediaPauser.settingKey) private var pauseMedia = false
     @AppStorage(SettingsKey.appLanguage) private var languageRaw = "auto"
 
@@ -151,6 +153,9 @@ struct PanelView: View {
     @AppStorage("cycleTemplates") private var cycleTemplatesRaw = "25/5x4,52/17x3,90/15x2"
     @AppStorage("showPresetsRow") private var showPresetsRow = true
     @AppStorage("showCyclesRow") private var showCyclesRow = true
+    /// The cycle being written in the panel, and which template it writes.
+    @State private var cycleEditor = CycleEditor(template: CycleTemplate(work: 25, rest: 5, rounds: 4))
+    @State private var editingCycleIndex: Int?
     @AppStorage(FileConverter.formatKey) private var convFormat = "jpeg"
     @AppStorage(FileConverter.scaleKey) private var convScale = 1.0
     @AppStorage(FileConverter.qualityKey) private var convQuality = 55
@@ -1639,6 +1644,7 @@ struct PanelView: View {
     /// keyboard back to the app underneath.
     private func syncKeyboardCapture() {
         let captured = editUnit != nil || trackerEditing || trackerDragging || todosEditing || clipboardSearching
+            || editingCycleIndex != nil
         model.panelKeyboardCaptured = captured
         if !captured { model.panelFocusChanged?() }
     }
@@ -1651,6 +1657,34 @@ struct PanelView: View {
         // it must NOT drive the timer or the converter. Bailing here lets the key
         // fall through to the TextField's own paste / onSubmit.
         guard !trackerEditing, !todosEditing, !clipboardSearching else { return .ignored }
+
+        // The cycle being written owns the digits while it is open: the
+        // numbers of a cycle go in where the cycle is written, not into the
+        // timer display behind it.
+        if editingCycleIndex != nil {
+            if let ch = press.characters.first, ch.isNumber, let d = ch.wholeNumberValue {
+                cycleEditor.typeDigit(d)
+                writeCycleTemplate(cycleEditor.template)
+                return .handled
+            }
+            switch press.key {
+            case .delete:
+                cycleEditor.backspace()
+                writeCycleTemplate(cycleEditor.template)
+                return .handled
+            case .escape:
+                cycleEditor.clearSelection()
+                editingCycleIndex = nil
+                syncKeyboardCapture()
+                return .handled
+            case .return:
+                editingCycleIndex = nil
+                syncKeyboardCapture()
+                return .handled
+            default:
+                return .ignored
+            }
+        }
 
         // Cmd+V / Cmd+Shift+V feed the clipboard into the converter, exactly
         // like a drop onto its row. Gated to the converter being on the ACTIVE
@@ -2691,53 +2725,155 @@ struct PanelView: View {
     // MARK: - Work-rest cycles
 
     private var cyclesRow: some View {
-        HStack(spacing: 8) {
-            // templates on the left: "work/rest ×rounds"
-            HStack(spacing: 12) {
-                ForEach(Array(cycleTemplates.enumerated()), id: \.offset) { _, template in
-                    Button {
-                        // same as presets: hint while a countdown is active
-                        if model.engine.state == .running || model.engine.state == .paused {
-                            nudgeStopFirst()
-                            return
+        VStack(spacing: 6) {
+            HStack(spacing: 8) {
+                // templates on the left: "work/rest ×rounds"
+                HStack(spacing: 12) {
+                    ForEach(Array(cycleTemplates.enumerated()), id: \.offset) { index, template in
+                        HStack(spacing: 3) {
+                            Button {
+                                // same as presets: hint while a countdown is active
+                                if model.engine.state == .running || model.engine.state == .paused {
+                                    nudgeStopFirst()
+                                    return
+                                }
+                                chosenPreset = nil
+                                model.engine.prepareCycle(
+                                    work: TimeInterval(template.work * 60),
+                                    rest: TimeInterval(template.rest * 60),
+                                    rounds: template.rounds
+                                )
+                            } label: {
+                                // a cycle wears a chip too: the row of bare
+                                // figures read as one long scale
+                                Text("\(template.work)/\(template.rest) ×\(template.rounds)")
+                                    .font(Theme.mono(11, weight: .medium))
+                                    .foregroundStyle(Theme.textTertiary)
+                                    .lineLimit(1)
+                                    .fixedSize()
+                                    .padding(.horizontal, 9)
+                                    .frame(height: 24)
+                                    .background(Theme.chipBg, in: RoundedRectangle(cornerRadius: 5))
+                                    .overlay(
+                                        RoundedRectangle(cornerRadius: 5)
+                                            .stroke(Theme.divider, lineWidth: 1)
+                                    )
+                                    .contentShape(Rectangle())
+                            }
+                            .buttonStyle(.plain)
+                            // "25/5 ×4" is a shorthand nobody is born knowing
+                            .help(t(.tipCycleTemplate)
+                                .replacingOccurrences(of: "{w}", with: "\(template.work)")
+                                .replacingOccurrences(of: "{r}", with: "\(template.rest)")
+                                .replacingOccurrences(of: "{n}", with: "\(template.rounds)"))
+                            // the pencil writes the template where it stands:
+                            // the cycle is edited in the panel, not in the settings
+                            Button {
+                                beginCycleEditing(at: index)
+                            } label: {
+                                Image(systemName: "pencil")
+                                    .font(.system(size: 8, weight: .semibold))
+                                    .foregroundStyle(Theme.textTertiary)
+                                    .frame(width: 14, height: 14)
+                                    .contentShape(Rectangle())
+                            }
+                            .buttonStyle(.plain)
+                            .help(t(.tipCycleEdit))
                         }
-                        chosenPreset = nil
-                        model.engine.prepareCycle(
-                            work: TimeInterval(template.work * 60),
-                            rest: TimeInterval(template.rest * 60),
-                            rounds: template.rounds
-                        )
-                    } label: {
-                        HoverLabel(text: "\(template.work)/\(template.rest) ×\(template.rounds)")
-                            .lineLimit(1)
-                            .fixedSize()
-                            .padding(.vertical, 3)
-                            .contentShape(Rectangle())
                     }
-                    .buttonStyle(.plain)
-                    // "25/5 ×4" is a shorthand nobody is born knowing
-                    .help(t(.tipCycleTemplate)
-                        .replacingOccurrences(of: "{w}", with: "\(template.work)")
-                        .replacingOccurrences(of: "{r}", with: "\(template.rest)")
-                        .replacingOccurrences(of: "{n}", with: "\(template.rounds)"))
                 }
+                Spacer(minLength: 4)
             }
-            Spacer(minLength: 4)
-            // cycle status on the right; color = state:
-            // yellow — armed, green — work, cyan — rest, orange — paused
-            if let cycle = model.engine.cycle {
-                let color: Color = switch model.engine.state {
-                case .idle, .finished: Theme.editing
-                case .paused: Theme.accentOrange
-                case .running: cycle.isWork ? Theme.accentGreen : Theme.accentCyan
-                }
+            if editingCycleIndex != nil {
+                cycleEditorRow
+            }
+        }
+    }
+
+    /// The template being written: three numbers, written the way the timer
+    /// display is written — a dragged figure or typed digits.
+    private var cycleEditorRow: some View {
+        HStack(spacing: 8) {
+            CycleTemplateEditor(
+                editor: $cycleEditor,
+                workLabel: t(.workLabel),
+                restLabel: t(.restLabel),
+                roundsLabel: t(.roundsLabel),
+                onChange: { template in writeCycleTemplate(template) }
+            )
+            Text(t(.cycleEditHint))
+                .font(Theme.font(.micro))
+                .foregroundStyle(Theme.textTertiary)
+                .lineLimit(1)
+                .fixedSize()
+        }
+        .padding(.vertical, 4)
+        .padding(.horizontal, 6)
+        .background(Theme.rowBg, in: RoundedRectangle(cornerRadius: 5))
+    }
+
+    /// Start writing a template: the numbers start from what the template
+    /// holds, and the work field takes the focus.
+    private func beginCycleEditing(at index: Int) {
+        guard cycleTemplates.indices.contains(index) else { return }
+        let template = cycleTemplates[index]
+        cycleEditor = CycleEditor(template: CycleTemplate(work: template.work,
+                                                          rest: template.rest,
+                                                          rounds: template.rounds))
+        cycleEditor.select(.work)
+        editingCycleIndex = index
+        syncKeyboardCapture()
+    }
+
+    /// Write the edited template back where it came from, in place: a cycle
+    /// the user is writing does not jump to another place in the row.
+    private func writeCycleTemplate(_ template: CycleTemplate) {
+        guard let index = editingCycleIndex, cycleTemplates.indices.contains(index) else { return }
+        var list = cycleTemplates
+        list[index] = (template.work, template.rest, template.rounds)
+        cycleTemplatesRaw = list
+            .map { "\($0.work)/\($0.rest)x\($0.rounds)" }
+            .joined(separator: ",")
+    }
+
+    /// The stage of the cycle, under the display: what is running now, which
+    /// round it is and what comes next. It shows even when the cycles row is
+    /// switched off — the stage is not part of the templates.
+    @ViewBuilder
+    private var cycleStageRow: some View {
+        if let cycle = model.engine.cycle {
+            let color: Color = switch model.engine.state {
+            case .idle, .finished: Theme.editing
+            case .paused: Theme.accentOrange
+            case .running: cycle.isWork ? Theme.accentGreen : Theme.accentCyan
+            }
+            HStack(spacing: 6) {
                 Text("\(t(cycle.isWork ? .workLabel : .restLabel)) \(cycle.round)/\(cycle.rounds)")
                     .font(Theme.font(.caption, weight: .bold))
                     .foregroundStyle(color)
-                    .lineLimit(1)
-                    .fixedSize()
+                if let next = cycle.next {
+                    Image(systemName: "arrow.right")
+                        .font(.system(size: 8, weight: .bold))
+                        .foregroundStyle(Theme.textTertiary)
+                    Text("\(t(next.isWork ? .workLabel : .restLabel)) \(cycleClock(next.duration))")
+                        .font(Theme.font(.caption))
+                        .foregroundStyle(Theme.textTertiary)
+                        .lineLimit(1)
+                        .fixedSize()
+                }
             }
+            .frame(maxWidth: .infinity, alignment: .center)
         }
+    }
+
+    /// A phase's length as a clock: "5:00", "1:30:00".
+    private func cycleClock(_ seconds: TimeInterval) -> String {
+        let total = max(0, Int(seconds.rounded()))
+        let h = total / 3600
+        let m = (total % 3600) / 60
+        let s = total % 60
+        if h > 0 { return String(format: "%d:%02d:%02d", h, m, s) }
+        return String(format: "%d:%02d", m, s)
     }
 
     // MARK: - Compact timer (default)
@@ -2874,13 +3010,23 @@ struct PanelView: View {
             chosenPreset = minutes
             model.engine.setPreset(minutes: minutes)
         } label: {
-            HoverLabel(
-                text: "\(minutes)",
-                size: 11,
-                weight: isActive ? .bold : .medium,
-                color: isActive ? Theme.textPrimary : Theme.textTertiary
-            )
-            .contentShape(Rectangle())
+            // a preset is a choice, not a mark on a scale: it wears a chip
+            // like every other choice in the panel, so the row of bare
+            // numbers no longer reads as a ruler
+            Text("\(minutes)")
+                .font(Theme.mono(11, weight: isActive ? .bold : .medium))
+                .foregroundStyle(isActive ? Theme.textPrimary : Theme.textTertiary)
+                .padding(.horizontal, 9)
+                .frame(height: 24)
+                .background(
+                    isActive ? Theme.chipBg : .clear,
+                    in: RoundedRectangle(cornerRadius: 5)
+                )
+                .overlay(
+                    RoundedRectangle(cornerRadius: 5)
+                        .stroke(isActive ? Theme.controlStroke : Theme.divider, lineWidth: 1)
+                )
+                .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
         // the number itself, not "a preset": hovering 90 should say what 90 does
@@ -3785,6 +3931,9 @@ struct PanelView: View {
                     transport
                 }
             }
+            // the stage of the cycle stands under the display on its own: it
+            // says what is running, not what could be started
+            cycleStageRow
             if !model.engine.isStopwatch, showPresetsRow || showCyclesRow {
                 VStack(spacing: 3) {
                     if showPresetsRow {
@@ -4800,6 +4949,26 @@ struct PanelView: View {
                 Spacer()
                 ForEach(AlertMode.allCases) { mode in
                     alertModeButton(mode)
+                }
+            }
+
+            HStack {
+                Text(t(.onStart))
+                    .font(Theme.font(.body))
+                    .foregroundStyle(Theme.textPrimary)
+                Spacer()
+                ForEach(TimerCue.allCases) { cue in
+                    startCueButton(cue)
+                }
+            }
+
+            HStack {
+                Text(t(.timerTickLabel))
+                    .font(Theme.font(.body))
+                    .foregroundStyle(Theme.textPrimary)
+                Spacer()
+                ForEach(TimerTickCadence.allCases) { cadence in
+                    tickCadenceButton(cadence)
                 }
             }
 
@@ -6571,6 +6740,44 @@ struct PanelView: View {
             Image(systemName: mode.icon)
                 .font(.system(size: 13))
                 .frame(minWidth: 15)
+        }
+    }
+
+    /// The start cue: the same three answers as the finish, with their own
+    /// setting. A banner needs the notification permission, so it asks for it
+    /// the same way the finish does.
+    private func startCueButton(_ cue: TimerCue) -> some View {
+        SettingChip(active: timerStartCueRaw == cue.rawValue, action: {
+            timerStartCueRaw = cue.rawValue
+            if cue == .soundAndBanner {
+                Alerts.requestPermissionIfPossible()
+            }
+        }) {
+            Image(systemName: cue.icon)
+                .font(.system(size: 13))
+                .frame(minWidth: 15)
+        }
+    }
+
+    /// The three start cues wear the finish's icons: they are the same
+    /// answers, and a user who learned one has learned both.
+    private func cueIcon(_ cue: TimerCue) -> String {
+        switch cue {
+        case .soundAndBanner: return "bell.and.waves.left.and.right"
+        case .soundOnly: return "speaker.wave.2"
+        case .silent: return "bell.slash"
+        }
+    }
+
+    /// How often a running timer ticks: never, every minute, every second.
+    private func tickCadenceButton(_ cadence: TimerTickCadence) -> some View {
+        let label: L10nKey = switch cadence {
+        case .off: .tickOff
+        case .minute: .tickEveryMinute
+        case .second: .tickEverySecond
+        }
+        return SettingChip(t(label), active: timerRunningTickRaw == cadence.rawValue) {
+            timerRunningTickRaw = cadence.rawValue
         }
     }
 

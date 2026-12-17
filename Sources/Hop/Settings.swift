@@ -268,6 +268,29 @@ enum AlertMode: String, CaseIterable, Identifiable {
     }
 }
 
+extension TimerCue {
+    /// The glyph that names the cue in the settings row: the same three the
+    /// finish uses, so the two read alike.
+    var icon: String {
+        switch self {
+        case .soundAndBanner: return "bell.and.waves.left.and.right"
+        case .soundOnly: return "speaker.wave.2"
+        case .silent: return "bell.slash"
+        }
+    }
+}
+
+extension TimerTickCadence {
+    /// What the cadence is called in the settings row.
+    var labelKey: L10nKey {
+        switch self {
+        case .off: return .tickOff
+        case .minute: return .tickEveryMinute
+        case .second: return .tickEverySecond
+        }
+    }
+}
+
 /// The timer's own two settings, read from the defaults the panel writes.
 /// SPEC: docs/spec.md — "Timer".
 enum TimerSettings {
