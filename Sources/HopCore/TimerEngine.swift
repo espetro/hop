@@ -22,6 +22,17 @@ public final class TimerEngine: ObservableObject {
         public let isWork: Bool
         public let round: Int
         public let rounds: Int
+        /// The phase that comes after this one — `nil` when the cycle ends here.
+        /// The panel says what comes next; without it a reader has to count the
+        /// rounds themselves.
+        public let next: CyclePhase?
+
+        public init(isWork: Bool, round: Int, rounds: Int, next: CyclePhase? = nil) {
+            self.isWork = isWork
+            self.round = round
+            self.rounds = rounds
+            self.next = next
+        }
     }
 
     @Published public private(set) var state: State = .idle
@@ -93,11 +104,17 @@ public final class TimerEngine: ObservableObject {
     }
     /// Fired between cycle phases (the next phase starts on its own).
     public var onPhaseChange: ((_ nextIsWork: Bool) -> Void)?
+    /// Fired when the timer starts running — a start the user asked for, not a
+    /// phase of a cycle rolling on. The cue that says so lives in the app.
+    public var onStart: (() -> Void)?
+    /// Fired on every beat of a running timer, once a second. The tick that
+    /// says the timer is running is the app's; the beat is the engine's.
+    public var onBeat: ((_ moment: Date) -> Void)?
 
     private var stopwatchStartRef: Date?
     private var stopwatchAccumulated: TimeInterval = 0
 
-    private var phaseQueue: [(isWork: Bool, duration: TimeInterval)] = []
+    private var phaseQueue: [CyclePhase] = []
     private var totalRounds = 0
     private var currentRound = 0
 
@@ -174,19 +191,16 @@ public final class TimerEngine: ObservableObject {
         exitStopwatch()
         stash = nil
         stopTicker()
-        phaseQueue = []
+        let phases = CyclePlan.phases(work: work, rest: rest, rounds: rounds)
+        phaseQueue = phases
         let count = max(1, rounds)
-        for index in 0..<count {
-            phaseQueue.append((true, max(1, work)))
-            if index < count - 1, rest > 0 {
-                phaseQueue.append((false, rest))
-            }
-        }
         totalRounds = count
         currentRound = 0
         duration = max(1, work)
         state = .idle
-        cycle = CycleState(isWork: true, round: 1, rounds: count) // "armed"
+        // "armed": the first work phase is next, and the rest after it.
+        cycle = CycleState(isWork: true, round: 1, rounds: count,
+                           next: phases.dropFirst().first)
     }
 
     /// Start the cycle immediately (used in tests/automation).
@@ -202,7 +216,8 @@ public final class TimerEngine: ObservableObject {
         }
         let phase = phaseQueue.removeFirst()
         if phase.isWork { currentRound += 1 }
-        cycle = CycleState(isWork: phase.isWork, round: currentRound, rounds: totalRounds)
+        cycle = CycleState(isWork: phase.isWork, round: currentRound, rounds: totalRounds,
+                           next: phaseQueue.first)
         duration = phase.duration
         targetDate = now().addingTimeInterval(phase.duration)
         pausedRemaining = nil
@@ -288,11 +303,13 @@ public final class TimerEngine: ObservableObject {
             stopwatchStartRef = now()
             state = .running
             startTicker()
+            onStart?()
             return
         }
         if !phaseQueue.isEmpty, state == .idle || state == .finished {
             // armed cycle: play starts the first phase
             startNextPhase()
+            onStart?()
             return
         }
         // the stash only protects against an accidental preset click:
@@ -308,6 +325,7 @@ public final class TimerEngine: ObservableObject {
         pausedRemaining = nil
         state = .running
         startTicker()
+        onStart?()
     }
 
     public func pause() {
@@ -339,6 +357,7 @@ public final class TimerEngine: ObservableObject {
         pausedRemaining = nil
         state = .running
         startTicker()
+        onStart?()
     }
 
     public func reset() {
@@ -364,6 +383,7 @@ public final class TimerEngine: ObservableObject {
         guard Self.publishes(at: moment, since: heartbeat, fineGrained: state == .finished)
         else { return }
         heartbeat = moment
+        if state == .running { onBeat?(moment) }
     }
 
     /// Whether this tick changes anything anyone can see.
